@@ -57,3 +57,7 @@ Two initial transfers introduced CRLF differences; these were corrected in GitHu
 - `ziwei_2027_reciprocity_verified.csv`
 
 The six final Git blob hashes were independently calculated from ZIP entry bytes and compared with GitHub's fetched blob SHAs. Three files required restoration of original CRLF line endings before their hashes matched. This is an incremental checkpoint, not completion of full archive custody.
+
+## Foundational artifact deposit, 2026-12-12
+
+**21 of 52 original artifacts now committed and Git blob hash-verified; 31 pending.** Four additional original-byte deposits: `ziwei_four_layers_verified_crosswalk.csv`, `ziwei_auxiliary_comparison.csv`, `ziwei_annual_palace_overlays_2026_2027.csv`, and `ziwei_auxiliary_audit.py`. The original Python source was preserved unchanged, including its historical assumptions and output paths. All four GitHub blob SHA-1 hashes match the recovered ZIP entries.
