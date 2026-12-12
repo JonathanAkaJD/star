@@ -6,6 +6,7 @@ on:
       - 'audit/phase47-compare.py'
       - 'audit/phase47-mars.py'
       - 'audit/phase47-mars-counterfactual.py'
+      - 'audit/phase47-provenance-dynamic.py'
       - 'audit/phase47-iztro.mjs'
       - '.github/workflows/phase47-third.yml'
   workflow_dispatch:
@@ -41,11 +42,13 @@ jobs:
         run: python audit/phase47-mars.py
       - name: Verify single-rule corrected-table counterfactual
         run: python audit/phase47-mars-counterfactual.py
+      - name: Audit source genealogy and dynamic traversal capability
+        run: python audit/phase47-provenance-dynamic.py
       - name: Archive third-source observations
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add evidence/phase47-third-source.json evidence/phase47-palace-adjudication.json evidence/phase47-mars-root-cause.json evidence/phase47-mars-counterfactual.json
+          git add evidence/phase47-third-source.json evidence/phase47-palace-adjudication.json evidence/phase47-mars-root-cause.json evidence/phase47-mars-counterfactual.json evidence/phase47-provenance-dynamic-gate.json
           if ! git diff --cached --quiet; then
             git commit -m 'Archive Phase XLVII third-engine observations'
             # Another documentation commit may land while this audit runs.
@@ -63,3 +66,4 @@ jobs:
             evidence/phase47-palace-adjudication.json
             evidence/phase47-mars-root-cause.json
             evidence/phase47-mars-counterfactual.json
+            evidence/phase47-provenance-dynamic-gate.json
