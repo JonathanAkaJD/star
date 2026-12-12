@@ -32,9 +32,15 @@ This is the cumulative **about-me journal**. Append dated discoveries here and u
 
 **Evidence:** [Adjudication](../docs/phase48-hko-calendar-adjudication.md), [results](../evidence/phase48-independent-traversal.json), [successful run](https://github.com/JonathanAkaJD/star/actions/runs/48956318710).
 
+## 2026-12-12 | Resolved the third-number question for Kushi's guidebook
+
+**Finding:** In the consulted primary book, Kushi's three personal influences are **year star**, **birth season**, and **month star**. The season is not a third number. The July 16, 1991 numeric birth profile remains **9 Fire / 9 Fire**; no third fixed natal number is required by that book. This is a source-scoped conclusion, not a claim about all Nine Star Ki schools or every Kushi lecture.
+
+**Evidence:** [Kushi third-number source audit](kushi-third-number-investigation.md).
+
 ## Next personal research questions
 
-1. Find the **exact Kushi book/table/edition** for the 1991 month number and third-number method.
+1. Catalogue the Kushi guidebook edition and, separately, check whether any other Kushi primary source presents an expanded third-number method.
 2. Confirm Western natal, BaZi and Vedic placements from named calculation sources and recorded conventions.
 3. Expand the traditional interpretation of the Zi Wei natal chart, distinguishing Xu and Hai.
 4. Record **the subject's own reactions** to interpretations as reflections, without claiming that agreement validates the system.
