@@ -44,6 +44,12 @@ This is the cumulative **about-me journal**. Append dated discoveries here and u
 
 **Evidence:** [Full natal reading](ziwei-natal-reading.md), [palace comparison](../evidence/phase47-palace-adjudication.json).
 
+## 2026-12-12 | Mapped birth-year transformations to natal palaces
+
+**Finding:** The 1991 辛 year assigns 巨门化禄, 太阳化权, 文曲化科 and 文昌化忌. The first three move between named palaces when changing Xu to Hai; **文昌化忌 remains in 田宅 (Property Palace)** in both. These are natal transformation assignments, not the monthly Ke pattern.
+
+**Evidence:** [Birth-year transformation map](ziwei-birth-transformations.md), [third-source observations](../evidence/phase47-third-source.json).
+
 ## Next personal research questions
 
 1. Catalogue the Kushi guidebook edition and, separately, check whether any other Kushi primary source presents an expanded third-number method.
