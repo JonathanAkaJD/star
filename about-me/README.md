@@ -9,7 +9,8 @@ This is the **human-facing companion** to Star's technical archive: what each sy
 3. [Kushi's third-number question resolved](kushi-third-number-investigation.md): what his actual book does and does not calculate.
 4. [My full Zi Wei natal chart](ziwei-natal-reading.md): all twelve palaces, Xu/Hai differences and interpretive limits.
 5. [My birth-year four transformations](ziwei-birth-transformations.md): 1991 Xin transformations and how their palace locations change between Xu and Hai.
-6. [Questions, discoveries and updates](discovery-log.md): a growing personal research record with evidence levels and unresolved work.
+6. [My Life Palace trines and opposition](ziwei-life-trines-opposition.md): four connected palaces under both birth-time conventions.
+7. [Questions, discoveries and updates](discovery-log.md): a growing personal research record with evidence levels and unresolved work.
 
 ## Rules for future additions
 
