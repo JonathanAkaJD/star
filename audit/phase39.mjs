@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+import {astro} from 'iztro';
+import {solar2lunar} from 'lunar-lite';
+const birth={civilDate:'1991-07-16',civilTime:'21:43',location:'Fayetteville, North Carolina, USA',timeZone:'America/New_York',utcOffsetMinutes:-240,longitudeDegrees:-78.8784,longitudeSource:'Approximate city-center longitude; not exact birth-facility coordinates'};
+const clock=21*60+43;
+const standard=clock-60;
+const solar=standard+4*(birth.longitudeDegrees-(-75));
+const fmt=n=>{const x=((Math.round(n)%1440)+1440)%1440;return String(Math.floor(x/60)).padStart(2,'0')+':'+String(x%60).padStart(2,'0')};
+const hourIndex=m=>Math.floor((((m+60)%1440)/120));
+const conventions=[{id:'civil_daylight',minutes:clock,description:'Birth certificate clock time, daylight saving in effect'},{id:'standard_clock',minutes:standard,description:'Remove one hour of daylight saving offset'},{id:'local_mean_solar',minutes:solar,description:'Standard clock plus 4 minutes per degree from 75 W standard meridian'}].map(c=>({...c,time:fmt(c.minutes),iztroHourIndex:hourIndex(c.minutes),branch:['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'][hourIndex(c.minutes)]}));
+const lunar=solar2lunar('1991-7-16');
+const lunarString=String(lunar);
+const expected='1991-6-5';
+const scenarios=conventions.map(c=>{const chart=astro.byLunar(expected,c.iztroHourIndex,'male',false,true,'zh-CN');return {convention:c.id,hour:c.iztroHourIndex,branch:c.branch,chartGenerated:!!chart,monthly2027:chart.monthlyList(2027,true).length};});
+const checks={recordedCivilHai:conventions[0].iztroHourIndex===11,standardXu:conventions[1].iztroHourIndex===10,meanSolarXu:conventions[2].iztroHourIndex===10,allChartsGenerated:scenarios.every(s=>s.chartGenerated),lunarConversionAvailable:!!lunarString};
+const report={phase:'XXXIX',status:Object.values(checks).every(Boolean)?'PASS':'FAIL',birth,conventions,lunarConversion:{solarDate:birth.civilDate,engineOutput:lunarString,priorChartLunarDate:expected,verifiedAgainstPrior:false,note:'Inspect engine output to confirm calendar conversion; do not infer equality from unparsed representation.'},scenarios,checks,interpretation:{primary:'Unresolved convention choice: civil daylight yields Hai; standard and local mean solar yield Xu.',trueSolar:'Apparent solar time requires equation-of-time calculation and an explicitly selected convention; not asserted here.',continuity:'Earlier Xu and Hai archives remain valid conditional scenarios; none is retroactively overwritten.'}};
+fs.mkdirSync('results',{recursive:true});fs.writeFileSync('results/phase39-time-conventions.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));if(report.status!=='PASS')process.exitCode=1;
