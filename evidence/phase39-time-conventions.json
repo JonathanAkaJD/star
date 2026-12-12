@@ -1,0 +1,81 @@
+{
+  "phase": "XXXIX",
+  "status": "PASS",
+  "birth": {
+    "civilDate": "1991-07-16",
+    "civilTime": "21:43",
+    "location": "Fayetteville, North Carolina, USA",
+    "timeZone": "America/New_York",
+    "utcOffsetMinutes": -240,
+    "longitudeDegrees": -78.8784,
+    "longitudeSource": "Approximate city-center longitude; not exact birth-facility coordinates"
+  },
+  "conventions": [
+    {
+      "id": "civil_daylight",
+      "minutes": 1303,
+      "description": "Birth certificate clock time, daylight saving in effect",
+      "time": "21:43",
+      "iztroHourIndex": 11,
+      "branch": "亥"
+    },
+    {
+      "id": "standard_clock",
+      "minutes": 1243,
+      "description": "Remove one hour of daylight saving offset",
+      "time": "20:43",
+      "iztroHourIndex": 10,
+      "branch": "戌"
+    },
+    {
+      "id": "local_mean_solar",
+      "minutes": 1227.4864,
+      "description": "Standard clock plus 4 minutes per degree from 75 W standard meridian",
+      "time": "20:27",
+      "iztroHourIndex": 10,
+      "branch": "戌"
+    }
+  ],
+  "lunarConversion": {
+    "solarDate": "1991-07-16",
+    "engineOutput": "1991-6-5",
+    "priorChartLunarDate": "1991-6-5",
+    "verifiedAgainstPrior": false,
+    "note": "Inspect engine output to confirm calendar conversion; do not infer equality from unparsed representation."
+  },
+  "scenarios": [
+    {
+      "convention": "civil_daylight",
+      "hour": 11,
+      "branch": "亥",
+      "chartGenerated": true,
+      "monthly2027": 12
+    },
+    {
+      "convention": "standard_clock",
+      "hour": 10,
+      "branch": "戌",
+      "chartGenerated": true,
+      "monthly2027": 12
+    },
+    {
+      "convention": "local_mean_solar",
+      "hour": 10,
+      "branch": "戌",
+      "chartGenerated": true,
+      "monthly2027": 12
+    }
+  ],
+  "checks": {
+    "recordedCivilHai": true,
+    "standardXu": true,
+    "meanSolarXu": true,
+    "allChartsGenerated": true,
+    "lunarConversionAvailable": true
+  },
+  "interpretation": {
+    "primary": "Unresolved convention choice: civil daylight yields Hai; standard and local mean solar yield Xu.",
+    "trueSolar": "Apparent solar time requires equation-of-time calculation and an explicitly selected convention; not asserted here.",
+    "continuity": "Earlier Xu and Hai archives remain valid conditional scenarios; none is retroactively overwritten."
+  }
+}
