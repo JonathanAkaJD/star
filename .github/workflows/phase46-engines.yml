@@ -25,11 +25,13 @@ jobs:
       - run: python audit/run.py
       - name: Compare independently generated chart structures
         run: python audit/phase46.py
-      - name: Commit evidence only on PASS
+      - name: Audit all shared nested chart fields and implementation lineage
+        run: python audit/phase46-deep.py
+      - name: Commit scoped findings
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add evidence/phase46-engine-comparison.json
+          git add evidence/phase46-engine-comparison.json evidence/phase46-deep-equivalence.json
           if ! git diff --cached --quiet; then
             git commit -m 'Archive Phase XLVI dual-implementation chart comparison'
             git push origin HEAD:main
@@ -40,5 +42,6 @@ jobs:
           name: phase46-engine-comparison
           path: |
             evidence/phase46-engine-comparison.json
+            evidence/phase46-deep-equivalence.json
             results/iztro-*.json
             results/x-iztro-*.json
