@@ -10,6 +10,7 @@ Star is the **private, version-controlled research record** for a personal inves
 - [Zi Wei Dou Shu evidence and findings](docs/ziwei-findings.md)
 - [Research chronology and decisions](docs/research-log.md)
 - [Historical recovery: omitted early work](docs/historical-recovery.md)
+- [Phase-by-phase reconstruction I–XLIV](docs/phases-i-xliv-reconstruction.md)
 - [Evidence index, verification and maintenance](docs/evidence-index.md)
 
 ## Evidence policy
