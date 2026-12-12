@@ -2,6 +2,10 @@
 
 Star is the **private, version-controlled research record** for a personal investigation that began with a question about Michio Kushi, birthdays, and the calculations used in Nine Star Ki. It expanded into a comparative study of traditional birth-based systems, with a reproducible Zi Wei Dou Shu computational audit.
 
+## Personal findings
+
+**[About Me: profiles, traditional interpretations, and personal discovery log](about-me/README.md)** is the dedicated, readable home for what this research says about the subject. Technical audits and raw evidence remain in their existing locations.
+
 ## Start here
 
 - [Research charter and original question](docs/research-charter.md)
