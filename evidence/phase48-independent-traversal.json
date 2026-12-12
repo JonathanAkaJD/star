@@ -1,0 +1,132 @@
+{
+  "phase": "XLVIII",
+  "status": "RESEARCH_COMPARISON_NOT_INDEPENDENCE_PROOF",
+  "method": "Traditional Dou Jun + Five Tiger stem + ICU Chinese calendar; separate source citations in docs",
+  "primary": {
+    "baselineCount": 446,
+    "independentCount": 446,
+    "missingDates": [
+      {
+        "date": "2018-11-08",
+        "stem": "癸",
+        "ke": "太阴",
+        "index": 10
+      },
+      {
+        "date": "2027-02-06",
+        "stem": "壬",
+        "ke": "左辅",
+        "index": 10
+      },
+      {
+        "date": "2030-02-03",
+        "stem": "戊",
+        "ke": "右弼",
+        "index": 1
+      }
+    ],
+    "unexpectedDates": [
+      {
+        "date": "2018-11-07",
+        "year": 2018,
+        "month": 10,
+        "leap": false,
+        "day": 1,
+        "index": 10,
+        "stem": "癸",
+        "ke": "太阴"
+      },
+      {
+        "date": "2027-02-07",
+        "year": 2027,
+        "month": 1,
+        "leap": false,
+        "day": 1,
+        "index": 10,
+        "stem": "壬",
+        "ke": "左辅"
+      },
+      {
+        "date": "2030-02-02",
+        "year": 2030,
+        "month": 1,
+        "leap": false,
+        "day": 1,
+        "index": 1,
+        "stem": "戊",
+        "ke": "右弼"
+      }
+    ],
+    "fieldMismatchCount": 0,
+    "fieldMismatches": [],
+    "exact": false
+  },
+  "comparison": {
+    "baselineCount": 446,
+    "independentCount": 446,
+    "missingDates": [
+      {
+        "date": "2018-11-08",
+        "stem": "癸",
+        "ke": "太阴",
+        "index": 11
+      },
+      {
+        "date": "2027-02-06",
+        "stem": "壬",
+        "ke": "左辅",
+        "index": 11
+      },
+      {
+        "date": "2030-02-03",
+        "stem": "戊",
+        "ke": "右弼",
+        "index": 2
+      }
+    ],
+    "unexpectedDates": [
+      {
+        "date": "2018-11-07",
+        "year": 2018,
+        "month": 10,
+        "leap": false,
+        "day": 1,
+        "index": 11,
+        "stem": "癸",
+        "ke": "太阴"
+      },
+      {
+        "date": "2027-02-07",
+        "year": 2027,
+        "month": 1,
+        "leap": false,
+        "day": 1,
+        "index": 11,
+        "stem": "壬",
+        "ke": "左辅"
+      },
+      {
+        "date": "2030-02-02",
+        "year": 2030,
+        "month": 1,
+        "leap": false,
+        "day": 1,
+        "index": 2,
+        "stem": "戊",
+        "ke": "右弼"
+      }
+    ],
+    "fieldMismatchCount": 0,
+    "fieldMismatches": [],
+    "exact": false
+  },
+  "sources": [
+    "evidence/phase43-periodicity.json"
+  ],
+  "notes": [
+    "Baseline observations are only used in comparison, never generation",
+    "Traditional leap month half-split is school-dependent",
+    "Source genealogy of rule publications is not independently authenticated",
+    "Mismatch is evidence, not a failure to hide"
+  ]
+}
