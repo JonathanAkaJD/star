@@ -1,0 +1,97 @@
+{
+  "birth": {
+    "civil": "1991-07-16 21:43 EDT",
+    "lunar": "1991-6-5",
+    "year": "辛未",
+    "xu_hour_index": 10,
+    "hai_hour_index": 11
+  },
+  "method": "Locally executed Python transcription of selected iztro location.ts formulas, not an iztro engine execution",
+  "stars": [
+    {
+      "star": "Wen Chang 文昌",
+      "xu_branch": "子 Zi",
+      "hai_branch": "亥 Hai",
+      "changes": true
+    },
+    {
+      "star": "Wen Qu 文曲",
+      "xu_branch": "寅 Yin",
+      "hai_branch": "卯 Mao",
+      "changes": true
+    },
+    {
+      "star": "Di Kong 地空",
+      "xu_branch": "丑 Chou",
+      "hai_branch": "子 Zi",
+      "changes": true
+    },
+    {
+      "star": "Di Jie 地劫",
+      "xu_branch": "酉 You",
+      "hai_branch": "戌 Xu",
+      "changes": true
+    },
+    {
+      "star": "Huo Xing 火星",
+      "xu_branch": "未 Wei",
+      "hai_branch": "申 Shen",
+      "changes": true
+    },
+    {
+      "star": "Ling Xing 鈴星",
+      "xu_branch": "申 Shen",
+      "hai_branch": "酉 You",
+      "changes": true
+    },
+    {
+      "star": "Tai Fu 台輔",
+      "xu_branch": "辰 Chen",
+      "hai_branch": "巳 Si",
+      "changes": true
+    },
+    {
+      "star": "Feng Gao 封誥",
+      "xu_branch": "子 Zi",
+      "hai_branch": "丑 Chou",
+      "changes": true
+    },
+    {
+      "star": "Zuo Fu 左輔",
+      "xu_branch": "酉 You",
+      "hai_branch": "酉 You",
+      "changes": false
+    },
+    {
+      "star": "You Bi 右弼",
+      "xu_branch": "巳 Si",
+      "hai_branch": "巳 Si",
+      "changes": false
+    },
+    {
+      "star": "San Tai 三台",
+      "xu_branch": "丑 Chou",
+      "hai_branch": "丑 Chou",
+      "changes": false
+    },
+    {
+      "star": "Ba Zuo 八座",
+      "xu_branch": "丑 Chou",
+      "hai_branch": "丑 Chou",
+      "changes": false
+    },
+    {
+      "star": "En Guang 恩光",
+      "xu_branch": "卯 Mao",
+      "hai_branch": "寅 Yin",
+      "changes": true
+    },
+    {
+      "star": "Tian Gui 天貴",
+      "xu_branch": "巳 Si",
+      "hai_branch": "午 Wu",
+      "changes": true
+    }
+  ],
+  "engine_status": "iztro and x-iztro unavailable; npm and CDN DNS failed"
+}
