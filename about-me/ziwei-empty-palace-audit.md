@@ -45,6 +45,10 @@ This is a **more precise sensitivity finding** than simply saying that one chart
 
 A school may use the opposite palace's major stars to inform the reading of an empty palace, but this **does not relocate** the stars. Nor does an empty-major-star palace establish a prediction about relationships, travel, property or wellbeing. Any school-specific borrowing rule must be cited with its treatment of opposing stars, minor stars, dignity and four transformations.
 
+## Named-lineage rule found
+
+The [Zhongzhou borrowing comparison](ziwei-borrowing-lineage-comparison.md) documents Wang Tingzhi's explicit whole-opposite-star-system rule and contrasts it with simplified major-star-only reference. The canonical chart placements remain unchanged.
+
 ## What this resolves
 
 - Exactly **two empty-major-star palaces** under each chart policy, in the compared list.
