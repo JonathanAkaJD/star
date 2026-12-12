@@ -14,7 +14,7 @@
 ## Nine Star Ki (original Michio Kushi question)
 
 - **Year/principal number: 9 Fire**, computed from 1991 as digit sum 20 → 2; 11 − 2 = **9**. July 16 is after the solar-year transition.
-- **Month/character number: provisional 9 Fire**. Earlier research attributed a July 7–August 6, 1991 interval to a Kushi table; exact edition/page and independent source confirmation remain **OPEN**.
+- **Month/character number: 9 Purple Fire, source-confirmed against Kushi's 1991 table**. Figure 10, printed p. 32, lists July 7–August 6, 1991 as 9 Purple Fire. See https://www.baytallaah.com/bookspdf/39.pdf#page=32 . This establishes the year/month pairing as **9–9 Fire**; the exact bibliographic edition can still be catalogued.
 - **Third/energetic number: NOT ESTABLISHED**. First identify which school and calculation Kushi actually described.
 
 [Working traditional synthesis](../docs/tradition-synthesis.md)
