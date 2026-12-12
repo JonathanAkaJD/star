@@ -69,3 +69,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Source-code preservation checkpoint, 2026-12-12
 
 **27 of 52 ZIP members are now present in `original-artifacts/` with matching Git blob SHA-1; 25 remain pending.** Newly deposited original JavaScript runners: `ziwei_phase32_engine_runner.mjs` (Git SHA `cd8eeaa270b8bca1ba2f434572052efdbb41bb4d`) and `ziwei_phase32_verified_runner.mjs` (Git SHA `450ce6af2d9708bd40cc4f591c7f3d3d9b07b97f`). Their GitHub fetched hashes were checked against the original ZIP entries. The outstanding set includes original engine ZIP binaries and larger CSV datasets. No release or repository visibility change.
+
+## Next original-file deposit, 2026-12-12
+
+**30/52 original artifacts are now committed and verified by comparison of GitHub blob SHA-1 with the original ZIP entry's Git blob SHA-1; 22 remain pending.** This pass added `ziwei_2028_phase28_exact_edge_calendar.csv`, `ziwei_2027_phase23_exact_edge_four_layer.csv`, and `ziwei_auxiliary_comparison.json`. The JSON trailing newline was removed to match the original bytes. These are verified raw-source deposits, not reconstructed results.
