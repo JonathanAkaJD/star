@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "1.0.0",
+  "phase": "XLI",
+  "status": "PASS",
+  "canonicalPolicy": {
+    "status": "PROJECT_PRIMARY_NOT_UNIVERSAL",
+    "birth": {
+      "date": "1991-07-16",
+      "time": "21:43",
+      "zone": "America/New_York",
+      "location": "Fayetteville, NC, USA",
+      "coordinates": -78.8784
+    },
+    "calendar": {
+      "gregorian": "1991-07-16",
+      "lunar": "1991-6-5",
+      "verifiedWith": [
+        "lunar-lite",
+        "Intl Chinese calendar",
+        "reverse conversion"
+      ]
+    },
+    "conversion": {
+      "utc": "1991-07-17T01:43:00Z",
+      "standardTime": "20:43",
+      "meanSolar": "20:27",
+      "apparentSolar": "20:22",
+      "equationOfTimeMinutes": -5.937982665290594,
+      "longitudeCorrectionMinutes": -15.513599999999997
+    },
+    "engine": {
+      "name": "iztro",
+      "version": "2.6.5",
+      "call": "astro.byLunar('1991-6-5',10,'male',false,true,'zh-CN')",
+      "hourIndex": 10,
+      "branch": "戌",
+      "lifePalaceIndex": 7
+    },
+    "scope": "Apparent solar time chosen by documented project policy; engine does not independently select this convention."
+  },
+  "comparison": {
+    "policy": "recorded_civil",
+    "clock": "21:43 EDT",
+    "engineHourIndex": 11,
+    "branch": "亥",
+    "lifePalaceIndex": 6,
+    "engineCall": "astro.byLunar('1991-6-5',11,'male',false,true,'zh-CN')"
+  },
+  "findings": {
+    "originalFiveYear": {
+      "eligible": 107,
+      "primaryExact": 1,
+      "comparisonExact": 0,
+      "dates": [
+        "2027-02-06",
+        "2028-04-25",
+        "2029-09-08"
+      ],
+      "durationDays": 945
+    },
+    "longRange": {
+      "primaryExact": 9,
+      "comparisonExact": 8,
+      "eligible": 11000
+    },
+    "duration36Months": {
+      "primary": {
+        "maxMonths": 36,
+        "eligible": 386,
+        "exact": 2,
+        "rate": 0.0051813471502590676,
+        "exactDates": [
+          [
+            "2027-02-06",
+            "2028-04-25",
+            "2029-09-08"
+          ],
+          [
+            "2035-06-06",
+            "2036-09-20",
+            "2038-01-05"
+          ]
+        ]
+      },
+      "comparison": {
+        "maxMonths": 36,
+        "eligible": 386,
+        "exact": 1,
+        "rate": 0.0025906735751295338,
+        "exactDates": [
+          [
+            "2036-03-28",
+            "2037-07-13",
+            "2038-10-28"
+          ]
+        ]
+      }
+    },
+    "coactivation": {
+      "DMonths": 26,
+      "coactivated": 26,
+      "rate": 1
+    },
+    "membership": {
+      "count": 4,
+      "exactOrder": 1
+    }
+  },
+  "sources": {
+    "XXX32": {
+      "path": "evidence/phase32-engine-results.json",
+      "sha256": "a66851c9ac0f8d51c6ba6bce63f0910a8c6488a03a97f8e87186b724c3567ad7"
+    },
+    "XXX33": {
+      "path": "evidence/phase33-convergence.json",
+      "sha256": "cf161dbc07b01b1661672de547ce00992e7f5fb95dacefe73e77d7a730297810"
+    },
+    "XXX34": {
+      "path": "evidence/phase34-baseline.json",
+      "sha256": "65d58e5e94e6f280d47033c472ad4719ea29dc737f5d6dba143aa79e5d6676d6"
+    },
+    "XXX35": {
+      "path": "evidence/phase35-rarity.json",
+      "sha256": "cf133086f9744d53cf9b2b599d0bb13e5da5a85ca6696e822bb3706312c75b8e"
+    },
+    "XXX36": {
+      "path": "evidence/phase36-structure.json",
+      "sha256": "0f7f40e7c518d0eef22ba496ae455b6f4f1553b1b281ea358745bbaade52f101"
+    },
+    "XXX37": {
+      "path": "evidence/phase37-robustness.json",
+      "sha256": "06aed77d7a4f88fb57e6c1ff8bf407372c115f37e9c9911eca9f73efb81a5667"
+    },
+    "XXX38": {
+      "path": "evidence/phase38-duration.json",
+      "sha256": "a64ef4082d6717d2cdb7dfb6ba1d50ed24e6993efaf9f9efb1bd13e77c2f1cba"
+    },
+    "XXX39": {
+      "path": "evidence/phase39-time-conventions.json",
+      "sha256": "47055c735d63a718817ff0ad2c3807498bcc2010c55566b282d1f3a1cb6bd7e8"
+    },
+    "XXX40": {
+      "path": "evidence/phase40-convention.json",
+      "sha256": "4b21c6bfb5dc7caef61b437264e742f1f96ef271a9474e1eb0f6367ecda92727"
+    }
+  },
+  "checks": {
+    "phase32": true,
+    "phase33": true,
+    "phase34": true,
+    "phase35": true,
+    "phase36": true,
+    "phase37": true,
+    "phase38": true,
+    "phase39": true,
+    "phase40": true,
+    "birthDate": true,
+    "birthClock": true,
+    "convention": true,
+    "alternative": true,
+    "originalPopulation": true,
+    "originalDates": true,
+    "duration": true,
+    "engineChart": true,
+    "stageCount": true
+  },
+  "limitations": [
+    "These are conditional combinatorial findings, not validated predictions or statistical p-values.",
+    "Historical phase outputs remain immutable and refer to their stated assumptions.",
+    "Approximate city-center longitude and NOAA equation-of-time approximation used.",
+    "Project primary time convention does not settle school-level normative disagreement.",
+    "Overlapping triples and nested duration bands are not independent samples."
+  ],
+  "changeControl": "Change primary birth-time convention only through a new versioned evidence report, retaining prior scenario outputs."
+}
