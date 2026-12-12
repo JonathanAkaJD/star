@@ -34,6 +34,8 @@ jobs:
         run: node audit/phase35.mjs
       - name: Analyze Phase XXXVI shared structure and definition sensitivity
         run: node audit/phase36.mjs
+      - name: Analyze Phase XXXVII extended windows and birth-hour robustness
+        run: node audit/phase37.mjs
       - name: Install x-iztro
         run: python -m pip install x-iztro
       - name: Run x-iztro charts
@@ -47,9 +49,10 @@ jobs:
           cp results/phase34-baseline.json evidence/phase34-baseline.json
           cp results/phase35-rarity.json evidence/phase35-rarity.json
           cp results/phase36-structure.json evidence/phase36-structure.json
+          cp results/phase37-robustness.json evidence/phase37-robustness.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add evidence/phase32-engine-results.json evidence/phase33-convergence.json evidence/phase34-baseline.json evidence/phase35-rarity.json evidence/phase36-structure.json
+          git add evidence/phase32-engine-results.json evidence/phase33-convergence.json evidence/phase34-baseline.json evidence/phase35-rarity.json evidence/phase36-structure.json evidence/phase37-robustness.json
           if ! git diff --cached --quiet; then
             git commit -m "Archive passing Zi Wei phase evidence"
             git push origin HEAD:main
