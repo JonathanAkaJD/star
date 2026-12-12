@@ -101,3 +101,7 @@ This is the cumulative **about-me journal**. Append dated discoveries here and u
 ## 2026-12-12 | Phase L Zhongzhou whole-system reading
 
 Expanded all four Xu/Hai empty-major-star readings using Phase XLIX verified auxiliary placements. Preserved resident-versus-opposite distinction, noted the Hai 火星 discrepancy, and separated transformation annotations from star-strength verification. Committed a dedicated pinned-engine CI extraction workflow for raw natal `mutagen` and `brightness` metadata. The extraction is not yet adjudicated against Zhongzhou-specific dignity rules. [Full reading](ziwei-zhongzhou-whole-system-reading.md).
+
+## 2026-12-12 | Discovery-first personal synthesis: the illuminating investigator
+
+**Finding:** The most productive comparison so far is not a claim that traditions agree, but a tension between Fire 9's *illumination*, Life Path 7's *investigation*, and Cancer/Metal Goat motifs of *belonging and cultivation*. Zi Wei adds the question of where agency, work and resources appear in a life. This yields the provisional narrative **understand → illuminate → build/protect**, explicitly offered as a question to compare with lived experience, not an established trait. Kushi's 9/9 and summer influence remain distinct. **Next personal gap:** record the subject's own concrete experiences and disagreements with these readings. [Full synthesis](personal-synthesis-illuminating-investigator.md).
