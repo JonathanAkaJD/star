@@ -26,3 +26,21 @@ A local ZIP was inspected in the active conversation container at `/mnt/data/sta
 **Local recovery verified; GitHub raw-file upload pending.** Existing `docs/` and `evidence/` records are not a substitute for this missing original-byte deposit.
 
 The archive may be downloaded from the ChatGPT conversation and the per-file checksums are retained inside it. Until a GitHub upload and fetch-back verification succeeds, do not describe the 52 originals as committed to GitHub.
+
+## Upload progress, 2026-12-12
+
+**11 of 52 original artifact files deposited and Git blob SHA checked against original ZIP bytes; 41 pending.** Files uploaded so far:
+
+- `ziwei_phase31_summary.csv`
+- `ziwei_2027_phase25_complete_traversals.csv`
+- `ziwei_phase32_candidate_verdicts.csv`
+- `ziwei_2027_2028_phase29_normalized_summary.csv`
+- `ziwei_2027_circuit_monthly_summary.csv`
+- `ziwei_2027_phase27_circuit_summary.csv`
+- `ziwei_2028_phase28_cross_year_summary.csv`
+- `ziwei_2027_phase26_traversal_filters.csv`
+- `ziwei_2027_phase22_edge_activations.csv`
+- `ziwei_2027_phase22_monthly_summary.csv`
+- `ziwei_2027_phase24_consecutive_transitions.csv`
+
+Two initial transfers introduced CRLF differences; these were corrected in GitHub and their Git blob SHAs rechecked against the original ZIP. Original nested ZIP binaries and larger CSVs remain to be deposited. No original files have been intentionally edited as research data.
