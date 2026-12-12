@@ -38,6 +38,12 @@ This is the cumulative **about-me journal**. Append dated discoveries here and u
 
 **Evidence:** [Kushi third-number source audit](kushi-third-number-investigation.md).
 
+## 2026-12-12 | From monthly recurrence to full natal interpretation
+
+**Finding:** Recovered the full twelve-palace Xu and Hai natal tables from the existing third-engine adjudication. The primary Xu Life Palace has **武曲、七杀** and Career **紫微、破军**; Hai Life Palace has **天同、天梁** and Career **天机**. The distinction is material for interpretation. Minor-star 火星 remains subject to the documented source discrepancy.
+
+**Evidence:** [Full natal reading](ziwei-natal-reading.md), [palace comparison](../evidence/phase47-palace-adjudication.json).
+
 ## Next personal research questions
 
 1. Catalogue the Kushi guidebook edition and, separately, check whether any other Kushi primary source presents an expanded third-number method.
