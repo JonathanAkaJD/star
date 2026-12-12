@@ -1,0 +1,40 @@
+name: Phase XLVII independent-source execution
+on:
+  push:
+    paths:
+      - 'audit/phase47-third.py'
+      - '.github/workflows/phase47-third.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  third-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch independently maintained candidate at pinned commit
+        run: |
+          mkdir -p results/third-party-bazi-ziwei
+          git clone --quiet https://github.com/TheCrazyAnt/bazi-ziwei.git results/third-party-bazi-ziwei
+          git -C results/third-party-bazi-ziwei checkout --quiet 955ca0b028381212495b666284d2fd0ecb39a922
+          test "$(git -C results/third-party-bazi-ziwei rev-parse HEAD)" = 955ca0b028381212495b666284d2fd0ecb39a922
+      - name: Execute three time-convention cases
+        run: python audit/phase47-third.py
+      - name: Archive third-source observations
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add evidence/phase47-third-source.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Archive Phase XLVII third-engine observations'
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: phase47-third-source
+          path: evidence/phase47-third-source.json
