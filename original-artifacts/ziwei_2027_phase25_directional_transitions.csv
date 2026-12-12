@@ -1,0 +1,9 @@
+circuit,month_from,month_to,from_edge,to_edge,from_star,to_star,from_transformation,to_transformation,from_match,to_match,both_life_centered,from_life_centered,to_life_centered
+A,2,3,Career→Children,Children→Wealth,巨门,廉贞,权,禄,cross,exact,False,True,False
+B,3,4,Career→Parents,Parents→Health,太阳,太阴,忌,忌,cross,cross,False,False,False
+C,5,6,Life→Siblings,Siblings→Property,天同,天机,禄,科,cross,cross,False,False,False
+C,6,7,Life→Siblings,Siblings→Property,天同,天机,权,忌,exact,cross,False,False,False
+C,7,8,Siblings→Property,Property→Life,天机,武曲,忌,禄,cross,cross,False,False,False
+C,8,9,Property→Life,Life→Siblings,武曲,天同,禄,忌,cross,cross,False,False,True
+D,5,6,Life→Property,Property→Health,天机,太阴,权,禄,cross,cross,False,True,False
+D,6,7,Life→Property,Property→Health,天机,太阴,科,权,exact,cross,False,False,False
