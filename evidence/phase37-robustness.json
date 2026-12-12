@@ -1,0 +1,884 @@
+{
+  "phase": "XXXVII",
+  "status": "PASS",
+  "engine": "iztro@2.6.5",
+  "sources": [
+    "evidence/phase32-engine-results.json",
+    "evidence/phase36-structure.json"
+  ],
+  "method": {
+    "birth": "Lunar 1991-6-5 male; alternative iztro hour values 10 (xu) and 11 (hai)",
+    "windows": "2027–2031, 2022–2036, 2017–2041; each sequence fully contained in window",
+    "eligibility": "Strict chronological Ke stars 左辅→天机→太阴",
+    "strictCriterion": "Stage-specific monthly Life indices 10→2→7",
+    "leap": "Primary includes engine split leap records; noLeap excludes them for sensitivity",
+    "interpretation": "Counts and fractions are descriptive conditional on chosen birth-chart inputs and year windows, not predictive p-values."
+  },
+  "scenarios": [
+    {
+      "hour": 10,
+      "primary": {
+        "years": [
+          2027,
+          2031
+        ],
+        "periods": 64,
+        "stageCounts": [
+          {
+            "star": "左辅",
+            "records": 7
+          },
+          {
+            "star": "天机",
+            "records": 6
+          },
+          {
+            "star": "太阴",
+            "records": 13
+          }
+        ],
+        "eligible": 107,
+        "exact": 1,
+        "membership": 4,
+        "exactRate": 0.009345794392523364,
+        "exactSequences": [
+          {
+            "dates": [
+              "2027-02-06",
+              "2028-04-25",
+              "2029-09-08"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          }
+        ]
+      },
+      "noLeap": {
+        "years": [
+          2027,
+          2031
+        ],
+        "periods": 60,
+        "stageCounts": [
+          {
+            "star": "左辅",
+            "records": 6
+          },
+          {
+            "star": "天机",
+            "records": 6
+          },
+          {
+            "star": "太阴",
+            "records": 12
+          }
+        ],
+        "eligible": 91,
+        "exact": 1,
+        "membership": 4,
+        "exactRate": 0.01098901098901099,
+        "exactSequences": [
+          {
+            "dates": [
+              "2027-02-06",
+              "2028-04-25",
+              "2029-09-08"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          }
+        ]
+      }
+    },
+    {
+      "hour": 10,
+      "primary": {
+        "years": [
+          2022,
+          2036
+        ],
+        "periods": 192,
+        "stageCounts": [
+          {
+            "star": "左辅",
+            "records": 19
+          },
+          {
+            "star": "天机",
+            "records": 18
+          },
+          {
+            "star": "太阴",
+            "records": 38
+          }
+        ],
+        "eligible": 2234,
+        "exact": 2,
+        "membership": 36,
+        "exactRate": 0.0008952551477170994,
+        "exactSequences": [
+          {
+            "dates": [
+              "2027-02-06",
+              "2028-04-25",
+              "2029-09-08"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2027-02-06",
+              "2028-04-25",
+              "2036-01-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          }
+        ]
+      },
+      "noLeap": {
+        "years": [
+          2022,
+          2036
+        ],
+        "periods": 180,
+        "stageCounts": [
+          {
+            "star": "左辅",
+            "records": 18
+          },
+          {
+            "star": "天机",
+            "records": 18
+          },
+          {
+            "star": "太阴",
+            "records": 36
+          }
+        ],
+        "eligible": 2109,
+        "exact": 2,
+        "membership": 36,
+        "exactRate": 0.000948316737790422,
+        "exactSequences": [
+          {
+            "dates": [
+              "2027-02-06",
+              "2028-04-25",
+              "2029-09-08"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2027-02-06",
+              "2028-04-25",
+              "2036-01-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          }
+        ]
+      }
+    },
+    {
+      "hour": 10,
+      "primary": {
+        "years": [
+          2017,
+          2041
+        ],
+        "periods": 318,
+        "stageCounts": [
+          {
+            "star": "左辅",
+            "records": 32
+          },
+          {
+            "star": "天机",
+            "records": 31
+          },
+          {
+            "star": "太阴",
+            "records": 63
+          }
+        ],
+        "eligible": 11000,
+        "exact": 9,
+        "membership": 221,
+        "exactRate": 0.0008181818181818182,
+        "exactSequences": [
+          {
+            "dates": [
+              "2017-12-18",
+              "2028-04-25",
+              "2029-09-08"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2017-12-18",
+              "2028-04-25",
+              "2036-01-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2017-12-18",
+              "2028-04-25",
+              "2038-01-05"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2017-12-18",
+              "2036-09-20",
+              "2038-01-05"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2027-02-06",
+              "2028-04-25",
+              "2029-09-08"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2027-02-06",
+              "2028-04-25",
+              "2036-01-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2027-02-06",
+              "2028-04-25",
+              "2038-01-05"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2027-02-06",
+              "2036-09-20",
+              "2038-01-05"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2035-06-06",
+              "2036-09-20",
+              "2038-01-05"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          }
+        ]
+      },
+      "noLeap": {
+        "years": [
+          2017,
+          2041
+        ],
+        "periods": 300,
+        "stageCounts": [
+          {
+            "star": "左辅",
+            "records": 30
+          },
+          {
+            "star": "天机",
+            "records": 30
+          },
+          {
+            "star": "太阴",
+            "records": 60
+          }
+        ],
+        "eligible": 9455,
+        "exact": 9,
+        "membership": 155,
+        "exactRate": 0.0009518773135906928,
+        "exactSequences": [
+          {
+            "dates": [
+              "2017-12-18",
+              "2028-04-25",
+              "2029-09-08"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2017-12-18",
+              "2028-04-25",
+              "2036-01-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2017-12-18",
+              "2028-04-25",
+              "2038-01-05"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2017-12-18",
+              "2036-09-20",
+              "2038-01-05"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2027-02-06",
+              "2028-04-25",
+              "2029-09-08"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2027-02-06",
+              "2028-04-25",
+              "2036-01-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2027-02-06",
+              "2028-04-25",
+              "2038-01-05"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2027-02-06",
+              "2036-09-20",
+              "2038-01-05"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2035-06-06",
+              "2036-09-20",
+              "2038-01-05"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          }
+        ]
+      }
+    },
+    {
+      "hour": 11,
+      "primary": {
+        "years": [
+          2027,
+          2031
+        ],
+        "periods": 64,
+        "stageCounts": [
+          {
+            "star": "左辅",
+            "records": 7
+          },
+          {
+            "star": "天机",
+            "records": 6
+          },
+          {
+            "star": "太阴",
+            "records": 13
+          }
+        ],
+        "eligible": 107,
+        "exact": 0,
+        "membership": 0,
+        "exactRate": 0,
+        "exactSequences": []
+      },
+      "noLeap": {
+        "years": [
+          2027,
+          2031
+        ],
+        "periods": 60,
+        "stageCounts": [
+          {
+            "star": "左辅",
+            "records": 6
+          },
+          {
+            "star": "天机",
+            "records": 6
+          },
+          {
+            "star": "太阴",
+            "records": 12
+          }
+        ],
+        "eligible": 91,
+        "exact": 0,
+        "membership": 0,
+        "exactRate": 0,
+        "exactSequences": []
+      }
+    },
+    {
+      "hour": 11,
+      "primary": {
+        "years": [
+          2022,
+          2036
+        ],
+        "periods": 192,
+        "stageCounts": [
+          {
+            "star": "左辅",
+            "records": 19
+          },
+          {
+            "star": "天机",
+            "records": 18
+          },
+          {
+            "star": "太阴",
+            "records": 38
+          }
+        ],
+        "eligible": 2234,
+        "exact": 0,
+        "membership": 18,
+        "exactRate": 0,
+        "exactSequences": []
+      },
+      "noLeap": {
+        "years": [
+          2022,
+          2036
+        ],
+        "periods": 180,
+        "stageCounts": [
+          {
+            "star": "左辅",
+            "records": 18
+          },
+          {
+            "star": "天机",
+            "records": 18
+          },
+          {
+            "star": "太阴",
+            "records": 36
+          }
+        ],
+        "eligible": 2109,
+        "exact": 0,
+        "membership": 17,
+        "exactRate": 0,
+        "exactSequences": []
+      }
+    },
+    {
+      "hour": 11,
+      "primary": {
+        "years": [
+          2017,
+          2041
+        ],
+        "periods": 318,
+        "stageCounts": [
+          {
+            "star": "左辅",
+            "records": 32
+          },
+          {
+            "star": "天机",
+            "records": 31
+          },
+          {
+            "star": "太阴",
+            "records": 63
+          }
+        ],
+        "eligible": 11000,
+        "exact": 8,
+        "membership": 145,
+        "exactRate": 0.0007272727272727272,
+        "exactSequences": [
+          {
+            "dates": [
+              "2018-10-09",
+              "2019-12-26",
+              "2022-03-03"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2018-10-09",
+              "2019-12-26",
+              "2027-09-30"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2018-10-09",
+              "2019-12-26",
+              "2030-07-01"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2018-10-09",
+              "2019-12-26",
+              "2038-10-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2018-10-09",
+              "2029-03-15",
+              "2030-07-01"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2018-10-09",
+              "2029-03-15",
+              "2038-10-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2018-10-09",
+              "2037-07-13",
+              "2038-10-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2036-03-28",
+              "2037-07-13",
+              "2038-10-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          }
+        ]
+      },
+      "noLeap": {
+        "years": [
+          2017,
+          2041
+        ],
+        "periods": 300,
+        "stageCounts": [
+          {
+            "star": "左辅",
+            "records": 30
+          },
+          {
+            "star": "天机",
+            "records": 30
+          },
+          {
+            "star": "太阴",
+            "records": 60
+          }
+        ],
+        "eligible": 9455,
+        "exact": 8,
+        "membership": 139,
+        "exactRate": 0.0008461131676361713,
+        "exactSequences": [
+          {
+            "dates": [
+              "2018-10-09",
+              "2019-12-26",
+              "2022-03-03"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2018-10-09",
+              "2019-12-26",
+              "2027-09-30"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2018-10-09",
+              "2019-12-26",
+              "2030-07-01"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2018-10-09",
+              "2019-12-26",
+              "2038-10-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2018-10-09",
+              "2029-03-15",
+              "2030-07-01"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2018-10-09",
+              "2029-03-15",
+              "2038-10-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2018-10-09",
+              "2037-07-13",
+              "2038-10-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          },
+          {
+            "dates": [
+              "2036-03-28",
+              "2037-07-13",
+              "2038-10-28"
+            ],
+            "indices": [
+              10,
+              2,
+              7
+            ],
+            "leapRecords": 0
+          }
+        ]
+      }
+    }
+  ],
+  "checks": {
+    "baselineCount": true,
+    "baselineEligible": true,
+    "baselineDates": true,
+    "engineRecordMatch": true,
+    "allNonnegative": true
+  }
+}
