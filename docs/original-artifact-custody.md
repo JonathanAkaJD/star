@@ -44,3 +44,16 @@ The archive may be downloaded from the ChatGPT conversation and the per-file che
 - `ziwei_2027_phase24_consecutive_transitions.csv`
 
 Two initial transfers introduced CRLF differences; these were corrected in GitHub and their Git blob SHAs rechecked against the original ZIP. Original nested ZIP binaries and larger CSVs remain to be deposited. No original files have been intentionally edited as research data.
+
+## Continued preservation pass, 2026-12-12
+
+**17 of 52 original files committed with matching Git blob SHA-1; 35 still pending.** This pass added:
+
+- `ziwei_2027_2028_phase29_phase_offset_baseline.csv`
+- `ziwei_2027_directional_network_audit.csv`
+- `ziwei_2027_monthly_circuit_transformation_map.csv`
+- `ziwei_2027_phase25_directional_transitions.csv`
+- `ziwei_2027_phase27_exact_delayed_traversals.csv`
+- `ziwei_2027_reciprocity_verified.csv`
+
+The six final Git blob hashes were independently calculated from ZIP entry bytes and compared with GitHub's fetched blob SHAs. Three files required restoration of original CRLF line endings before their hashes matched. This is an incremental checkpoint, not completion of full archive custody.
