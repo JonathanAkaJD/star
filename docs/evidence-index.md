@@ -40,3 +40,7 @@ For every substantive finding:
 - Original early-stage discussion and any pre-XXXII artifacts not already captured in Git.
 - Full source-level interpretation of the Zi Wei natal chart and the Phase XLIV palace rotation mechanism.
 - CI/archival reconciliation for Phase XLIV.
+
+## Original pre-XXXII phase artifacts recovered
+
+Directly inspected original CSVs for Phases XXII–XXXII, plus natal-palace, auxiliary-star, flying-transformation, circuit and calendar files. See [full phase reconstruction](phases-i-xliv-reconstruction.md) for original filenames, row counts, methods, numerical results and uncertainty classifications. A 52-file checksum-manifested archive has been prepared as a conversation download but **its raw bytes are not yet in Git**. The phase reconstruction does not replace the raw evidence.
