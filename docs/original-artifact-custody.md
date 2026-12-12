@@ -117,3 +117,17 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Large 2027 circuit datasets preserved, 2026-12-12
 
 **47/52 recovered originals now deposited and byte-verified; 5 pending.** Added `ziwei_2027_closed_circuits.csv` (Git blob `184463b550b77f7ee019b7d0f65cb54edc88cb9c`) and `ziwei_2027_transformation_specific_circuits.csv` (Git blob `849a85f933c024c3fe5e45e87ccd3f16b81cc74b`). Both were verified against original ZIP source hashes after GitHub fetch. Outstanding are the large Phase XXX configuration traversal CSV and four binary ZIP archives. The parsed file reader only returned a partial Phase XXX traversal dataset; no incomplete upload was made.
+
+## Remaining-five source integrity manifest, 2026-12-12
+
+The 47/52 verified count is unchanged. The five outstanding original files have been independently read from the recovered ZIP, with exact byte lengths, SHA-256 checksums and expected Git blob SHA-1 values recorded below. These entries are **not** claims that the files have been uploaded.
+
+| Outstanding original | Bytes | SHA-256 | Expected Git blob SHA-1 |
+|---|---:|---|---|
+| `ziwei-dated-results.zip` | 15357 | `09a8dd361f51168b787d90871f082f15744ea7d4506eafe6b5993f73be63abbe` | `b9d174dcaeffd669f04d8b05e07217c0fe968514` |
+| `ziwei-monthly-results.zip` | 15095 | `8dcf0e51810bee24f5b037d6026eb642974fbfb541d0953ba7339b0b11c5a7cd` | `126d0807ebccbd7af13d4ca8c618106d4c316491` |
+| `ziwei-results.zip` | 13339 | `98b54ac872ccb79e4ea6e21210589595d427f7b21e6902ad0c20344595bd2ca1` | `904746e0210eec47670cd9a7ec1dec43e19e4f63` |
+| `ziwei_engine_audit_bundle.zip` | 4787 | `cc46a771864ce1e1332d8d9577672e121365c981a5f40928f1aeca7227b7ec39` | `ed151416d1fc1457a54ccfe4e85e91ede74881fd` |
+| `ziwei_phase30_60_configuration_traversals.csv` | 139331 | `8867f3346e12c8cc00f26bad1cff0cc1561818121aa91e24144f994620ad6ef1` | `e07810eb7b387c5c55253834ec7624a4f7ccf0cd` |
+
+The CSV contains 1537 physical lines including header, while the indexed file reader exposes only the first 1000 data rows. GitHub's low-level create_blob operation accepts base64 for binary data, but a verified end-to-end transfer of these original bytes is still pending. Do not substitute partial or reserialized contents.
