@@ -137,3 +137,7 @@ Expanded all four Xu/Hai empty-major-star readings using Phase XLIX verified aux
 ## 2026-12-12 | Two traditions, two spouse-palace definitions
 
 **Finding:** The working BaZi **Day Branch 亥** has hidden **壬 正官** and **甲 正印**, offering a structure/support relationship metaphor. The primary Xu Zi Wei **夫妻** palace has **天相**, traditionally reciprocity and mediation; the alternative Hai policy has **巨门化禄**, traditionally communication/negotiation. These are distinct chart constructs, not mutually confirming partner predictions. Personal stories support questions about recognition and disagreement, not claims about a former partner's private experience. [Full chapter](bazi-ziwei-two-spouse-palaces.md).
+
+## 2026-12-12 | Autonomy and belonging are not opposites
+
+**Finding:** The primary Xu Zi Wei **Life 武曲·七杀** and **Partnership 天相** domains provide different symbolic languages for decisive self-direction and reciprocity. The provisional BaZi **Peer**, **Officer** and **Resource** relations offer a separate lens on equals, commitments and support. Lived examples from the founding team, Kevin's constructive challenge, and the subject's preference for modular collaboration suggest **connection without erasure of individuality**. Distinguish self-direction from self-sufficiency; do not infer attachment style or predict partners. [Full chapter](independence-interdependence-connection.md).
