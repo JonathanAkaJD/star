@@ -11,6 +11,7 @@ Star is the **private, version-controlled research record** for a personal inves
 - [Research chronology and decisions](docs/research-log.md)
 - [Historical recovery: omitted early work](docs/historical-recovery.md)
 - [Phase-by-phase reconstruction I–XLIV](docs/phases-i-xliv-reconstruction.md)
+- [Recovered original transformation and baseline tables](docs/early-primary-artifact-details.md)
 - [Evidence index, verification and maintenance](docs/evidence-index.md)
 
 ## Evidence policy
