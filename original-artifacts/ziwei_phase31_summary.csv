@@ -1,0 +1,5 @@
+circuit,exact_traversals_from_2027,min_intervening_months,first_completion,fully_life_centered,fully_life_incident,max_life_centered_steps
+A,50,9,2028-01-27,0,0,2
+B,61,10,2028-05-24,0,0,2
+C,40,9,2028-04-25,0,0,2
+D,138,3,2027-09-30,3,0,3
