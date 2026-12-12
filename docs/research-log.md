@@ -3,7 +3,7 @@
 This log summarizes the conversation's documented work, including the purpose and transitions. It is **not** a verbatim transcript; claims not recoverable from existing records are not reconstructed as fact.
 
 1. **Original inquiry:** Michio Kushi's birthday calculations. Identified Nine Star Ki as the relevant tradition.
-2. **Comparative expansion:** Considered other birth-based traditions, including Western sun sign, Chinese zodiac, numerology and Zi Wei Dou Shu.
+2. **Comparative expansion:** Explored Nine Star Ki, BaZi/Four Pillars, Western natal astrology (including Moon, Ascendant and Jupiter), Vedic astrology (including nakshatra and dasha), Chinese zodiac, numerology and Zi Wei Dou Shu. Some earlier working results were recovered after the first archive pass and still require source-level verification.
 3. **Chart-engine investigation:** Developed a reproducible Zi Wei audit with monthly Ke-stage and palace sequences.
 4. **Phases XXXII–XXXVIII:** Verified engine dates; tested convergence, denominator sensitivity, longer windows, alternate birth-hour assumptions and duration thresholds.
 5. **Phases XXXIX–XLI:** Reconciled historical time, solar conventions, independent lunar conversion, and established the canonical Xu primary with Hai sensitivity comparison.
@@ -24,3 +24,7 @@ This log summarizes the conversation's documented work, including the purpose an
 ## Corrections and uncertainty
 
 Do not silently rewrite earlier findings. Add dated corrections with old/new claims and evidence. The source-level Nine Star Ki month-star citation and the full early conversation transcript are not yet independently archived; preserve this gap instead of asserting perfect historical completeness.
+
+## Recovery amendment, 2026-12-12
+
+A subsequent historical-context search recovered previously omitted working findings: BaZi 辛未·乙未·丁亥·庚戌; Western Cancer Sun, Libra Moon, Aquarius Ascendant and Jupiter near Descendant; Vedic Virgo/Hasta Moon and Jupiter/Jupiter to approximately August 2027. These were added to the synthesis with explicit unverified status. The complete early conversation transcript, pre-XXXII experiment details and full source provenance are not yet recovered. The archive therefore must not be called exhaustive.
