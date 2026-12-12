@@ -105,3 +105,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Temporal pure-circuit recovery, 2026-12-12
 
 **43/52 originals preserved and verified; 9 remain.** Added `ziwei_2027_temporal_pure_circuit_activation.csv`, matching original Git blob `3e447aff04307c72220a70bec0bb434d8bbf0b24` exactly after restoring original CRLF line endings. No original source was overwritten.
+
+## Original verified-palaces source, 2026-12-12
+
+**44/52 original recovered files preserved with exact blob verification; 8 pending.** Added `ziwei_verified_palaces.csv` with exact SHA `7ee6e7d6b9d3de137561a68dc83e8495a0f154cb`, preserving the original Xu/Hai chart comparison data.
