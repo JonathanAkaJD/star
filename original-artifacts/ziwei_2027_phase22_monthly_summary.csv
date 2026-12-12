@@ -1,0 +1,13 @@
+month,start,end,monthly_life,life_english,pure_circuits,activated_circuits,total_edge_activations,outgoing,incoming,third_edge,exact,cross,ji
+1,2027-2-6,2027-3-7,田宅,Property,C|D,C|D,2,1,0,1,1,1,1
+2,2027-3-8,2027-4-6,官禄,Career,A|B,A|B,3,1,1,1,1,2,0
+3,2027-4-7,2027-5-5,仆役,Friends,none,none,0,0,0,0,0,0,0
+4,2027-5-6,2027-6-4,迁移,Travel,none,none,0,0,0,0,0,0,0
+5,2027-6-5,2027-7-3,疾厄,Health,B|D,D,1,0,0,1,0,1,0
+6,2027-7-4,2027-8-1,财帛,Wealth,A,A,1,0,0,1,0,1,1
+7,2027-8-2,2027-8-31,子女,Children,A,none,0,0,0,0,0,0,0
+8,2027-9-1,2027-9-29,夫妻,Spouse,none,none,0,0,0,0,0,0,0
+9,2027-9-30,2027-10-28,兄弟,Siblings,C,C,2,0,1,1,1,1,1
+10,2027-10-29,2027-11-27,命宫,Life,C|D,none,0,0,0,0,0,0,0
+11,2027-11-28,2027-12-27,父母,Parents,B,B,1,0,0,1,1,0,0
+12,2027-12-28,2028-1-25,福德,Fortune,none,none,0,0,0,0,0,0,0
