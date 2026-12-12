@@ -113,3 +113,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Phase XXX configuration baseline exact recovery, 2026-12-12
 
 **45/52 original files preserved with verified exact Git blob SHA-1; 7 pending.** Added `ziwei_phase30_60_configuration_baseline.csv` with SHA `eb5b07ccac52b7d4b6f26743a58f0bc688d8f215`. Earlier reconstruction failures were due to spreadsheet parser coercion of integer-valued delay cells (e.g., `15` to `15.0`); restoring source integer formatting and CRLF yielded byte identity.
+
+## Large 2027 circuit datasets preserved, 2026-12-12
+
+**47/52 recovered originals now deposited and byte-verified; 5 pending.** Added `ziwei_2027_closed_circuits.csv` (Git blob `184463b550b77f7ee019b7d0f65cb54edc88cb9c`) and `ziwei_2027_transformation_specific_circuits.csv` (Git blob `849a85f933c024c3fe5e45e87ccd3f16b81cc74b`). Both were verified against original ZIP source hashes after GitHub fetch. Outstanding are the large Phase XXX configuration traversal CSV and four binary ZIP archives. The parsed file reader only returned a partial Phase XXX traversal dataset; no incomplete upload was made.
