@@ -1,0 +1,5 @@
+circuit,exact_edges_with_activation,exact_months_by_edge,complete_delayed_traversals,shortest_span_month_steps,minimum_intervening_months,best_months,best_edges
+A,3,"Wealth→Career:2,12 | Career→Children:10 | Children→Wealth:3",0,,,,
+B,3,"Career→Parents:10 | Parents→Health:7 | Health→Career:1,11",0,,,,
+C,3,Life→Siblings:6 | Siblings→Property:5 | Property→Life:9,0,,,,
+D,3,"Life→Property:6 | Property→Health:2,9,12 | Health→Life:1,11",3,5,3,6→9→11,Life→Property | Property→Health | Health→Life
