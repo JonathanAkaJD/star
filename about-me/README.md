@@ -28,6 +28,8 @@ Star began with a question about Michio Kushi's birthday mathematics. The goal i
 
 - [Relationships, collaboration and Fire 9](relationships-collaboration-fire9.md): founding-team complementarity, Kevin, alignment-first leadership, and Zi Wei Friends/Spouse comparisons.
 
+- [Public fire, private loyalty](public-private-trust-and-closeness.md): trust, family memory, emotional closeness and the distinction between visibility and intimacy.
+
 ## Rules for future additions
 
 - Keep **calculation**, **traditional reading**, **personal reflection**, and **empirical claim** visibly separate.
