@@ -1,0 +1,3 @@
+circuit,months,start,end,path,stars,transformations,match_types,life_centered_count
+C,6-7-8,2027-07-04,2027-09-29,Life → Siblings → Property → Life,天同 → 天机 → 武曲,权 → 忌 → 禄,exact → cross → cross,0
+C,7-8-9,2027-08-02,2027-10-28,Siblings → Property → Life → Siblings,天机 → 武曲 → 天同,忌 → 禄 → 忌,cross → cross → cross,1
