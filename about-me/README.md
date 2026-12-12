@@ -22,6 +22,10 @@ Star began with a question about Michio Kushi's birthday mathematics. The goal i
 11. [Recovered auxiliary-star audit](ziwei-expanded-auxiliary-audit.md): fuller resident and opposite star systems for all four empty-palace cases.
 12. [Questions, discoveries and updates](discovery-log.md): a growing personal research record with evidence levels and unresolved work.
 
+## New personal explorations
+
+- [Kushi's influences across childhood and adulthood](kushi-life-stages-personal-reading.md): the 9/9 Fire continuity question, seasonal expression, and comparison with known life history.
+
 ## Rules for future additions
 
 - Keep **calculation**, **traditional reading**, **personal reflection**, and **empirical claim** visibly separate.
