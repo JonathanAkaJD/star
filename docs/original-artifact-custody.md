@@ -65,3 +65,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Recovery deposit checkpoint, 2026-12-12
 
 **25/52 original files now uploaded and checked against recovered ZIP Git blob SHA-1; 27 pending.** Newly deposited: `ziwei_phase32_run_instructions.txt`, `ziwei_phase32_independent_verification_status.csv`, `ziwei_2027_life_centered_temporal_ranking.csv`, and `ziwei_2027_phase26_transition_filters.csv`. The latter two required line-ending correction to match the original bytes. Phase XXXII's historical UNVERIFIED statuses are preserved as-is, not rewritten to reflect subsequent engine verification.
+
+## Source-code preservation checkpoint, 2026-12-12
+
+**27 of 52 ZIP members are now present in `original-artifacts/` with matching Git blob SHA-1; 25 remain pending.** Newly deposited original JavaScript runners: `ziwei_phase32_engine_runner.mjs` (Git SHA `cd8eeaa270b8bca1ba2f434572052efdbb41bb4d`) and `ziwei_phase32_verified_runner.mjs` (Git SHA `450ce6af2d9708bd40cc4f591c7f3d3d9b07b97f`). Their GitHub fetched hashes were checked against the original ZIP entries. The outstanding set includes original engine ZIP binaries and larger CSV datasets. No release or repository visibility change.
