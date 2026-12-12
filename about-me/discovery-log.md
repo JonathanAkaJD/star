@@ -129,3 +129,7 @@ Expanded all four Xu/Hai empty-major-star readings using Phase XLIX verified aux
 ## 2026-12-12 | BaZi 丁 Yin Fire is not the same thing as Kushi 9 Fire
 
 **Finding:** The working BaZi day pillar **丁亥** makes **丁 Ding Yin Fire** the Day Master, a relational reference point in the Four Pillars system. Kushi's **9 Fire / 9 Fire** is a birth-cycle influence. Traditional Ding imagery of focused light gives a new lens on the subject's investigative curiosity, while Wood/Fire/Earth/Metal/Water interactions raise different questions about support, output and restraint. Working stems **辛、乙、丁、庚** were explored with conventional Ten Gods labels; season/hidden-stem strength and full BaZi interpretation remain open. **Shared Fire terminology is not independent confirmation.** [Full chapter](bazi-ding-fire-versus-kushi-fire9.md).
+
+## 2026-12-12 | BaZi Ten Gods: discovery, opportunity and stewardship
+
+**Finding:** In the working **丁 Ding Yin Fire** chart, visible stems are **辛 偏财 (Indirect Wealth)**, **乙 偏印 (Indirect Resource)** and **庚 正财 (Direct Wealth)**. The branches **未、未、亥、戌** contain hidden stems introducing Output, Officer, Resource, Peer and Wealth categories; lack of a visible category does not mean its absence. The useful lived distinction is **learning for its own sake, recognizing possibilities, and sustaining their realization**. No financial or relationship outcomes are inferred. [Full reading](bazi-ten-gods-personal-reading.md).
