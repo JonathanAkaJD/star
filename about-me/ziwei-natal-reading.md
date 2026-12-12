@@ -76,8 +76,12 @@ Kushi's 9 Fire year and 9 Fire month describe **visibility, expression and illum
 
 **Important:** Do not choose Xu or Hai because its description sounds more flattering or recognizable. The project selects Xu by its explicit apparent-solar convention; Hai remains the transparent sensitivity check.
 
+## Birth-year transformation layer
+
+The [1991 辛 four-transformations reading](ziwei-birth-transformations.md) maps 巨门化禄, 太阳化权, 文曲化科 and 文昌化忌 into both charts. The **文昌化忌 Property Palace** placement persists under both birth-hour conventions.
+
 ## Next research steps
 
 1. Add primary school-specific references for each star/palace interpretation, including how opposing palaces and four transformations modify the reading.
-2. Derive and compare the birth-year four transformations and their actual palace locations for both charts.
+2. Extend the now-mapped birth-year four transformations with sourced lineage-specific interpretations.
 3. Keep natal interpretations separate from the monthly 2027–2029 and 2035–2038 markers.
