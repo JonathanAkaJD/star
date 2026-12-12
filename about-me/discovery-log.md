@@ -133,3 +133,7 @@ Expanded all four Xu/Hai empty-major-star readings using Phase XLIX verified aux
 ## 2026-12-12 | BaZi Ten Gods: discovery, opportunity and stewardship
 
 **Finding:** In the working **丁 Ding Yin Fire** chart, visible stems are **辛 偏财 (Indirect Wealth)**, **乙 偏印 (Indirect Resource)** and **庚 正财 (Direct Wealth)**. The branches **未、未、亥、戌** contain hidden stems introducing Output, Officer, Resource, Peer and Wealth categories; lack of a visible category does not mean its absence. The useful lived distinction is **learning for its own sake, recognizing possibilities, and sustaining their realization**. No financial or relationship outcomes are inferred. [Full reading](bazi-ten-gods-personal-reading.md).
+
+## 2026-12-12 | Two traditions, two spouse-palace definitions
+
+**Finding:** The working BaZi **Day Branch 亥** has hidden **壬 正官** and **甲 正印**, offering a structure/support relationship metaphor. The primary Xu Zi Wei **夫妻** palace has **天相**, traditionally reciprocity and mediation; the alternative Hai policy has **巨门化禄**, traditionally communication/negotiation. These are distinct chart constructs, not mutually confirming partner predictions. Personal stories support questions about recognition and disagreement, not claims about a former partner's private experience. [Full chapter](bazi-ziwei-two-spouse-palaces.md).
