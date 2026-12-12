@@ -105,3 +105,7 @@ Expanded all four Xu/Hai empty-major-star readings using Phase XLIX verified aux
 ## 2026-12-12 | Discovery-first personal synthesis: the illuminating investigator
 
 **Finding:** The most productive comparison so far is not a claim that traditions agree, but a tension between Fire 9's *illumination*, Life Path 7's *investigation*, and Cancer/Metal Goat motifs of *belonging and cultivation*. Zi Wei adds the question of where agency, work and resources appear in a life. This yields the provisional narrative **understand → illuminate → build/protect**, explicitly offered as a question to compare with lived experience, not an established trait. Kushi's 9/9 and summer influence remain distinct. **Next personal gap:** record the subject's own concrete experiences and disagreements with these readings. [Full synthesis](personal-synthesis-illuminating-investigator.md).
+
+## 2026-12-12 | Kushi's childhood and adult influences in lived context
+
+**Finding:** Kushi's birth-month and birth-year influences are both **9 Fire** for this birth, so his framework does not suggest a change from one numbered element in childhood to another in adulthood. It invites a question of **continuity of symbolic motif across changing life responsibilities**. Adult examples from KonnectServ, KSMART and Star support a grounded comparison with inquiry and expression; childhood behavioral details remain undocumented. Summer is a separate seasonal influence, not a third number. [Personal life-stage reading](kushi-life-stages-personal-reading.md).
