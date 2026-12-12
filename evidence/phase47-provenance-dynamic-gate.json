@@ -1,0 +1,63 @@
+{
+  "phase": "XLVII",
+  "status": "PROVENANCE_PARTIAL_DYNAMIC_BLOCKED",
+  "sourceCommit": "955ca0b028381212495b666284d2fd0ecb39a922",
+  "imports": [
+    "argparse",
+    "json",
+    "math",
+    "datetime"
+  ],
+  "implementedFunctions": [
+    "_cn_day",
+    "_cn_day_local",
+    "build",
+    "element_tally",
+    "equation_of_time",
+    "four_pillars",
+    "from_jd",
+    "gz",
+    "gz_index",
+    "luck_cycles",
+    "lunar_date",
+    "main",
+    "new_moon_jd",
+    "render",
+    "solar_longitude",
+    "solar_term_jd",
+    "solar_terms_for_year",
+    "to_jd",
+    "triangle",
+    "year_month_pillars",
+    "ziwei_chart",
+    "ziwei_decades"
+  ],
+  "buildCalls": [
+    "dict",
+    "element_tally",
+    "four_pillars",
+    "luck_cycles",
+    "lunar_date",
+    "range",
+    "triangle",
+    "year_month_pillars",
+    "zip",
+    "ziwei_chart",
+    "ziwei_decades"
+  ],
+  "provenance": {
+    "separatePythonImplementation": true,
+    "importsIztro": false,
+    "algorithmicallyIndependentDerivation": "UNPROVEN",
+    "reason": "Native code and absence of iztro dependency do not establish origin of placement tables or validation fixtures."
+  },
+  "dynamic": {
+    "yearMonthPillars": "PRESENT_BAZI_SOLAR_TERM_MONTHS",
+    "ziweiNatalChart": "PRESENT",
+    "ziweiDecades": "PRESENT",
+    "ziweiMonthlyPalaceTraversal": "NOT_IMPLEMENTED_IN_BUILD",
+    "phase43ExactTripleReplication": "NOT_TESTABLE_WITH_THIS_ENGINE_AS_IS",
+    "reason": "The year_month_pillars() function emits solar-term-based stem-branch months, not a Zi Wei monthly palace/flow transformation traversal. Treating these as equivalent would be a category error."
+  },
+  "nextGate": "Find or implement an independently sourced, explicitly specified Zi Wei monthly palace traversal; verify its formulas and lineage before comparing the full 2017-2051 population."
+}
