@@ -13,6 +13,9 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -22,13 +25,19 @@ jobs:
           git clone --quiet https://github.com/TheCrazyAnt/bazi-ziwei.git results/third-party-bazi-ziwei
           git -C results/third-party-bazi-ziwei checkout --quiet 955ca0b028381212495b666284d2fd0ecb39a922
           test "$(git -C results/third-party-bazi-ziwei rev-parse HEAD)" = 955ca0b028381212495b666284d2fd0ecb39a922
+      - name: Install pinned canonical chart engine
+        run: npm install --no-save iztro@2.6.5
       - name: Execute three time-convention cases
         run: python audit/phase47-third.py
+      - name: Export canonical palace fields
+        run: node audit/phase47-iztro.mjs
+      - name: Compare palace and star placements
+        run: python audit/phase47-compare.py
       - name: Archive third-source observations
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add evidence/phase47-third-source.json
+          git add evidence/phase47-third-source.json evidence/phase47-palace-adjudication.json
           if ! git diff --cached --quiet; then
             git commit -m 'Archive Phase XLVII third-engine observations'
             git push origin HEAD:main
@@ -37,4 +46,6 @@ jobs:
         if: always()
         with:
           name: phase47-third-source
-          path: evidence/phase47-third-source.json
+          path: |
+            evidence/phase47-third-source.json
+            evidence/phase47-palace-adjudication.json
