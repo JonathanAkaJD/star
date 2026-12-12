@@ -1,0 +1,5 @@
+circuit,observed_count,observed_minimum_intervening,baseline_phase_count,phase_offsets_with_completion,baseline_min_delay,baseline_max_delay,baseline_median_delay,offsets_at_least_as_fast,offsets_faster,counts_range,observed_shortest_months
+A,6,9,10,10,9,10,9,10,3,2–6,2→10→13
+B,8,10,10,10,9,10,9,3,0,4–15,10→17→22
+C,2,9,10,10,9,10,9,10,3,2–6,5→9→16
+D,15,3,10,10,3,3,3,10,0,8–22,6→9→11
