@@ -68,6 +68,12 @@ This is the cumulative **about-me journal**. Append dated discoveries here and u
 
 **Evidence:** [Classical-source audit](ziwei-classical-source-audit.md).
 
+## 2026-12-12 | Empty-palace source geometry
+
+**Finding:** Both Xu and Hai have exactly two branches without major stars in the compared natal list: 寅 and 亥. The opposite major-star pairs remain 天同、天梁 (申) and 廉贞、贪狼 (巳), but the named empty palaces change: Xu Friends/Inner Life versus Hai External World/Property. The Xu empty Friends palace contains 文曲化科; the Hai empty Property palace contains 文昌化忌.
+
+**Evidence:** [Empty-palace audit](ziwei-empty-palace-audit.md), [natal placements](../evidence/phase47-palace-adjudication.json).
+
 ## Next personal research questions
 
 1. Catalogue the Kushi guidebook edition and, separately, check whether any other Kushi primary source presents an expanded third-number method.
