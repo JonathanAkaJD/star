@@ -9,6 +9,7 @@ Star is the **private, version-controlled research record** for a personal inves
 - [Nine Star Ki and cross-tradition synthesis](docs/tradition-synthesis.md)
 - [Zi Wei Dou Shu evidence and findings](docs/ziwei-findings.md)
 - [Research chronology and decisions](docs/research-log.md)
+- [Historical recovery: omitted early work](docs/historical-recovery.md)
 - [Evidence index, verification and maintenance](docs/evidence-index.md)
 
 ## Evidence policy
