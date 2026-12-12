@@ -45,6 +45,10 @@ jobs:
           git add evidence/phase47-third-source.json evidence/phase47-palace-adjudication.json evidence/phase47-mars-root-cause.json
           if ! git diff --cached --quiet; then
             git commit -m 'Archive Phase XLVII third-engine observations'
+            # Another documentation commit may land while this audit runs.
+            # Rebase the generated evidence commit onto the current main.
+            git fetch origin main
+            git rebase origin/main
             git push origin HEAD:main
           fi
       - uses: actions/upload-artifact@v4
