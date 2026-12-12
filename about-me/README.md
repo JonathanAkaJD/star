@@ -1,0 +1,19 @@
+# About Me | Personal Findings from Star
+
+This is the **human-facing companion** to Star's technical archive: what each system says about the subject, what the calculations actually establish, and what remains uncertain. Start here when returning to the original birthday question. This is a research journal, **not** a scientific personality assessment or a list of predicted events.
+
+## Read in this order
+
+1. [My calculated profiles](profiles.md): birth conventions, Nine Star Ki, numerology, Chinese and Western traditions.
+2. [What the traditions say about me](interpretations.md): readable symbolic themes, similarities, differences and time markers.
+3. [Questions, discoveries and updates](discovery-log.md): a growing personal research record with evidence levels and unresolved work.
+
+## Rules for future additions
+
+- Keep **calculation**, **traditional reading**, **personal reflection**, and **empirical claim** visibly separate.
+- Attribute a symbolic meaning to its tradition, not to the subject as an established fact.
+- Mark birth-time-sensitive readings and unresolved bibliographic sources.
+- When corrected, date the change, preserve earlier conclusions in the log, and link the relevant evidence.
+- Technical work stays in `audit/`, `evidence/`, and `docs/`. This directory is the readable personal index.
+
+See [original research question](../docs/research-charter.md), [existing synthesis](../docs/tradition-synthesis.md), and [canonical birth record](../evidence/phase41-canonical.json).
