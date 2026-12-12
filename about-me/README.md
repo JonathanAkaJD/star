@@ -26,6 +26,8 @@ Star began with a question about Michio Kushi's birthday mathematics. The goal i
 
 - [Kushi's influences across childhood and adulthood](kushi-life-stages-personal-reading.md): the 9/9 Fire continuity question, seasonal expression, and comparison with known life history.
 
+- [Relationships, collaboration and Fire 9](relationships-collaboration-fire9.md): founding-team complementarity, Kevin, alignment-first leadership, and Zi Wei Friends/Spouse comparisons.
+
 ## Rules for future additions
 
 - Keep **calculation**, **traditional reading**, **personal reflection**, and **empirical claim** visibly separate.
