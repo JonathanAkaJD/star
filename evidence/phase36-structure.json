@@ -1,0 +1,284 @@
+{
+  "phase": "XXXVI",
+  "status": "PASS",
+  "sources": [
+    "evidence/phase32-engine-results.json",
+    "evidence/phase33-convergence.json",
+    "evidence/phase35-rarity.json"
+  ],
+  "method": "Re-enumerate all chronological D3→D1→D2 triples and compare explicitly different Life-index definitions; no inferential p-values.",
+  "eligibleTriples": 107,
+  "eligibleStageNodes": [
+    {
+      "stage": 1,
+      "edge": 3,
+      "total": 7,
+      "qualifying": [
+        {
+          "date": "2027-02-06",
+          "index": 10,
+          "stem": "壬",
+          "leap": false
+        },
+        {
+          "date": "2028-10-18",
+          "index": 7,
+          "stem": "壬",
+          "leap": false
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "edge": 1,
+      "total": 6,
+      "qualifying": [
+        {
+          "date": "2028-04-25",
+          "index": 2,
+          "stem": "丁",
+          "leap": false
+        },
+        {
+          "date": "2030-10-27",
+          "index": 10,
+          "stem": "丁",
+          "leap": false
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "edge": 2,
+      "total": 13,
+      "qualifying": [
+        {
+          "date": "2029-09-08",
+          "index": 7,
+          "stem": "癸",
+          "leap": false
+        },
+        {
+          "date": "2031-01-23",
+          "index": 2,
+          "stem": "庚",
+          "leap": false
+        }
+      ]
+    }
+  ],
+  "qualifyingTriples": [
+    {
+      "dates": [
+        "2027-02-06",
+        "2028-04-25",
+        "2029-09-08"
+      ],
+      "indices": [
+        10,
+        2,
+        7
+      ]
+    },
+    {
+      "dates": [
+        "2027-02-06",
+        "2028-04-25",
+        "2031-01-23"
+      ],
+      "indices": [
+        10,
+        2,
+        2
+      ]
+    },
+    {
+      "dates": [
+        "2027-02-06",
+        "2030-10-27",
+        "2031-01-23"
+      ],
+      "indices": [
+        10,
+        10,
+        2
+      ]
+    },
+    {
+      "dates": [
+        "2028-10-18",
+        "2030-10-27",
+        "2031-01-23"
+      ],
+      "indices": [
+        7,
+        10,
+        2
+      ]
+    }
+  ],
+  "sharedMilestones": [
+    {
+      "date": "2027-02-06",
+      "occurrences": 3
+    },
+    {
+      "date": "2031-01-23",
+      "occurrences": 3
+    },
+    {
+      "date": "2028-04-25",
+      "occurrences": 2
+    },
+    {
+      "date": "2030-10-27",
+      "occurrences": 2
+    },
+    {
+      "date": "2029-09-08",
+      "occurrences": 1
+    },
+    {
+      "date": "2028-10-18",
+      "occurrences": 1
+    }
+  ],
+  "pairOverlap": [
+    {
+      "a": 1,
+      "b": 2,
+      "sharedDates": [
+        "2027-02-06",
+        "2028-04-25"
+      ]
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "sharedDates": [
+        "2027-02-06"
+      ]
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "sharedDates": []
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "sharedDates": [
+        "2027-02-06",
+        "2031-01-23"
+      ]
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "sharedDates": [
+        "2031-01-23"
+      ]
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "sharedDates": [
+        "2030-10-27",
+        "2031-01-23"
+      ]
+    }
+  ],
+  "criteria": {
+    "membership_2_7_10": {
+      "description": "Original Phase XXXII membership rule: every stage index belongs to {2,7,10}",
+      "count": 4,
+      "denominator": 107,
+      "proportion": 0.037383177570093455,
+      "originalCandidatesMatched": 4,
+      "dates": [
+        [
+          "2027-02-06",
+          "2028-04-25",
+          "2029-09-08"
+        ],
+        [
+          "2027-02-06",
+          "2028-04-25",
+          "2031-01-23"
+        ],
+        [
+          "2027-02-06",
+          "2030-10-27",
+          "2031-01-23"
+        ],
+        [
+          "2028-10-18",
+          "2030-10-27",
+          "2031-01-23"
+        ]
+      ]
+    },
+    "exact_order_10_2_7": {
+      "description": "Stricter stage-specific ordering Property(10)→Health(2)→Life(7)",
+      "count": 1,
+      "denominator": 107,
+      "proportion": 0.009345794392523364,
+      "originalCandidatesMatched": 1,
+      "dates": [
+        [
+          "2027-02-06",
+          "2028-04-25",
+          "2029-09-08"
+        ]
+      ]
+    },
+    "distinct_three_2_7_10": {
+      "description": "All three original indices represented once, any chronological ordering",
+      "count": 2,
+      "denominator": 107,
+      "proportion": 0.018691588785046728,
+      "originalCandidatesMatched": 2,
+      "dates": [
+        [
+          "2027-02-06",
+          "2028-04-25",
+          "2029-09-08"
+        ],
+        [
+          "2028-10-18",
+          "2030-10-27",
+          "2031-01-23"
+        ]
+      ]
+    },
+    "any_two_membership": {
+      "description": "At least two of three stages in {2,7,10}",
+      "count": 31,
+      "denominator": 107,
+      "proportion": 0.2897196261682243,
+      "originalCandidatesMatched": 4
+    },
+    "life_index_7_present": {
+      "description": "At least one monthly Life index 7",
+      "count": 24,
+      "denominator": 107,
+      "proportion": 0.22429906542056074,
+      "originalCandidatesMatched": 2
+    },
+    "exact_life_7_each": {
+      "description": "All three stages have monthly Life index 7",
+      "count": 0,
+      "denominator": 107,
+      "proportion": 0,
+      "originalCandidatesMatched": 0,
+      "dates": []
+    }
+  },
+  "checks": {
+    "fullPopulation": true,
+    "originalFourReproduced": true,
+    "originalRate": true,
+    "strictSubset": true
+  },
+  "interpretation": "Original four sequences reuse six distinct milestone dates; structural rarity depends strongly on the chosen Life-centered definition. Index recurrence follows calendar and stem-dependent mapping; this audit does not establish metaphysical causation."
+}
