@@ -44,6 +44,8 @@ jobs:
         run: node audit/phase40.mjs
       - name: Reconcile Phase XLI canonical chart and evidence
         run: node audit/phase41.mjs
+      - name: Audit Phase XLII milestone overlap and date-disjoint traversals
+        run: node audit/phase42.mjs
       - name: Install x-iztro
         run: python -m pip install x-iztro
       - name: Run x-iztro charts
@@ -62,9 +64,10 @@ jobs:
           cp results/phase39-time-conventions.json evidence/phase39-time-conventions.json
           cp results/phase40-convention.json evidence/phase40-convention.json
           cp results/phase41-canonical.json evidence/phase41-canonical.json
+          cp results/phase42-independence.json evidence/phase42-independence.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add evidence/phase32-engine-results.json evidence/phase33-convergence.json evidence/phase34-baseline.json evidence/phase35-rarity.json evidence/phase36-structure.json evidence/phase37-robustness.json evidence/phase38-duration.json evidence/phase39-time-conventions.json evidence/phase40-convention.json evidence/phase41-canonical.json
+          git add evidence/phase32-engine-results.json evidence/phase33-convergence.json evidence/phase34-baseline.json evidence/phase35-rarity.json evidence/phase36-structure.json evidence/phase37-robustness.json evidence/phase38-duration.json evidence/phase39-time-conventions.json evidence/phase40-convention.json evidence/phase41-canonical.json evidence/phase42-independence.json
           if ! git diff --cached --quiet; then
             git commit -m "Archive passing Zi Wei phase evidence"
             git push origin HEAD:main
