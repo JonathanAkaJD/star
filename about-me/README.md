@@ -12,7 +12,8 @@ This is the **human-facing companion** to Star's technical archive: what each sy
 6. [My Life Palace trines and opposition](ziwei-life-trines-opposition.md): four connected palaces under both birth-time conventions.
 7. [All twelve palace networks](ziwei-all-palace-networks.md): 24 Xu/Hai trine-and-opposition mappings with natal transformations.
 8. [Classical Zi Wei source audit](ziwei-classical-source-audit.md): Xin-year mnemonic, independent table corroboration and documented four-palace method.
-9. [Questions, discoveries and updates](discovery-log.md): a growing personal research record with evidence levels and unresolved work.
+9. [Empty-palace and opposition audit](ziwei-empty-palace-audit.md): two invariant empty branches and changing palace meanings across Xu/Hai.
+10. [Questions, discoveries and updates](discovery-log.md): a growing personal research record with evidence levels and unresolved work.
 
 ## Rules for future additions
 
