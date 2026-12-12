@@ -1,0 +1,41 @@
+# Personal discovery log and open questions
+
+This is the cumulative **about-me journal**. Append dated discoveries here and update [profiles](profiles.md) or [interpretations](interpretations.md) when their status changes. Do not overwrite earlier findings silently.
+
+## 2026-12-12 | Recovered the original question
+
+**Question:** What birthday calculation was Michio Kushi referring to, and what does it say about me?
+
+**Finding:** The research charter identifies **Nine Star Ki** as the original subject. The principal number is **9 Fire**. The proposed month number **9 Fire** is provisional pending an identifiable Kushi edition and page. The third number is unresolved.
+
+**Meaning:** We should answer the original human question before treating technical Zi Wei replication as the goal itself.
+
+**Sources:** [Charter](../docs/research-charter.md), [synthesis](../docs/tradition-synthesis.md).
+
+## 2026-12-12 | Birth-time convention matters
+
+**Finding:** The birth clock time 21:43 EDT is Hai, while the project's chosen apparent-solar conversion gives 20:22 Xu. Both must remain visible; the primary Zi Wei Life Palace index is 7, the civil-time comparison index is 6.
+
+**Evidence:** [Canonical chart](../evidence/phase41-canonical.json).
+
+## 2026-12-12 | The recurring three-stage pattern
+
+**Finding:** The Xu chart produces compact 左辅→天机→太阴 sequences in **2027–2029** and **2035–2038** with durations 945 and 944 days. Wider population tests found other qualifying sequences and showed the durations alone are not surprising under the chosen counting framework.
+
+**Meaning:** The sequence can be explored as traditional symbolism; it is **not** evidence of a fated or predicted life event.
+
+**Evidence:** [Periodicity](../evidence/phase43-periodicity.json), [Zi Wei findings](../docs/ziwei-findings.md).
+
+## 2026-12-12 | Independent monthly-rule reproduction
+
+**Finding:** After resolving three one-day ICU lunar boundary disagreements using Hong Kong Observatory tables, the independent monthly-rule runner agrees with the frozen baseline on **446/446 dates and index/stem/Ke fields for each birth-hour policy**. The raw disagreements remain recorded. This does not close every provenance or full-chart equivalence question.
+
+**Evidence:** [Adjudication](../docs/phase48-hko-calendar-adjudication.md), [results](../evidence/phase48-independent-traversal.json), [successful run](https://github.com/JonathanAkaJD/star/actions/runs/48956318710).
+
+## Next personal research questions
+
+1. Find the **exact Kushi book/table/edition** for the 1991 month number and third-number method.
+2. Confirm Western natal, BaZi and Vedic placements from named calculation sources and recorded conventions.
+3. Expand the traditional interpretation of the Zi Wei natal chart, distinguishing Xu and Hai.
+4. Record **the subject's own reactions** to interpretations as reflections, without claiming that agreement validates the system.
+5. Continue cross-tradition comparisons, tracking contradictions and generic similarities as carefully as overlaps.
