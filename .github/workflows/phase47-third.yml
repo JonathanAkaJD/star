@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'audit/phase47-third.py'
+      - 'audit/phase47-compare.py'
+      - 'audit/phase47-iztro.mjs'
       - '.github/workflows/phase47-third.yml'
   workflow_dispatch:
 permissions:
