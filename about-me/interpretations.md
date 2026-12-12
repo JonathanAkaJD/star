@@ -2,7 +2,7 @@
 
 This page records **interpretations within the traditions**, not verified personality traits, causes, or forecasts. It is meant to be readable without digging through 48 engineering phases.
 
-## Nine Star Ki: 9 Fire (year), provisional 9 Fire (month)
+## Nine Star Ki: 9 Fire (year), source-confirmed 9 Fire (month)
 
 Traditional Fire 9 language emphasizes **illumination, expression, inspiration, visibility and discernment**. Its balancing themes can include **intensity, restlessness and the need for grounding**. If the provisional 9/9 month pairing is confirmed, some readings emphasize those themes more strongly. The exact Kushi month table remains unverified.
 
