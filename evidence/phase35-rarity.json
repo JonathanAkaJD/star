@@ -1,0 +1,153 @@
+{
+  "phase": "XXXV",
+  "status": "PASS",
+  "sources": [
+    "evidence/phase32-engine-results.json",
+    "evidence/phase33-convergence.json"
+  ],
+  "method": {
+    "population": "All strictly chronological monthly record triples matching D edges 3→1→2, within 2027–2031",
+    "lifeCenteredCriterion": "Phase XXXII criterion: each selected monthly lifeIndex is in [2,7,10]; this is membership, not a unique per-stage palace match",
+    "nullModel": "Uniform draw from enumerated eligible triples, descriptive finite-population proportion only. Overlapping triples are dependent, so no independent-trials probability or inferential p-value.",
+    "leapHandling": "Primary includes all 64 engine records, including split leap periods; sensitivity excludes leap records, rather than merging or silently double counting them."
+  },
+  "periods": 64,
+  "periodCounts": {
+    "2027": 12,
+    "2028": 14,
+    "2029": 12,
+    "2030": 12,
+    "2031": 14
+  },
+  "stageCounts": [
+    {
+      "edge": 3,
+      "count": 7,
+      "life": 2
+    },
+    {
+      "edge": 1,
+      "count": 6,
+      "life": 2
+    },
+    {
+      "edge": 2,
+      "count": 13,
+      "life": 2
+    }
+  ],
+  "eligibleTriples": 107,
+  "lifeCounts": {
+    "0": 21,
+    "1": 55,
+    "2": 27,
+    "3": 4
+  },
+  "allLifeTriples": 4,
+  "allLifeFraction": 0.037383177570093455,
+  "observed": [
+    {
+      "candidate": 1,
+      "dates": [
+        "2027-02-06",
+        "2028-04-25",
+        "2029-09-08"
+      ],
+      "found": true,
+      "allLife": true
+    },
+    {
+      "candidate": 2,
+      "dates": [
+        "2027-02-06",
+        "2028-04-25",
+        "2031-01-23"
+      ],
+      "found": true,
+      "allLife": true
+    },
+    {
+      "candidate": 3,
+      "dates": [
+        "2027-02-06",
+        "2030-10-27",
+        "2031-01-23"
+      ],
+      "found": true,
+      "allLife": true
+    }
+  ],
+  "allLifeSequences": [
+    {
+      "dates": [
+        "2027-02-06",
+        "2028-04-25",
+        "2029-09-08"
+      ],
+      "indices": [
+        10,
+        2,
+        7
+      ],
+      "periodSpan": 34,
+      "leapRecords": 0
+    },
+    {
+      "dates": [
+        "2027-02-06",
+        "2028-04-25",
+        "2031-01-23"
+      ],
+      "indices": [
+        10,
+        2,
+        2
+      ],
+      "periodSpan": 51,
+      "leapRecords": 0
+    },
+    {
+      "dates": [
+        "2027-02-06",
+        "2030-10-27",
+        "2031-01-23"
+      ],
+      "indices": [
+        10,
+        10,
+        2
+      ],
+      "periodSpan": 51,
+      "leapRecords": 0
+    },
+    {
+      "dates": [
+        "2028-10-18",
+        "2030-10-27",
+        "2031-01-23"
+      ],
+      "indices": [
+        7,
+        10,
+        2
+      ],
+      "periodSpan": 29,
+      "leapRecords": 0
+    }
+  ],
+  "sensitivity": {
+    "excludeLeap": {
+      "eligibleTriples": 91,
+      "allLifeTriples": 4,
+      "allLifeFraction": 0.04395604395604396
+    }
+  },
+  "checks": {
+    "sourcePass": true,
+    "allObservedEligible": true,
+    "allObservedLife": true,
+    "ordered": true,
+    "noDuplicates": true
+  },
+  "interpretation": "Finite-population structural rarity under an explicit ordered-triple reference class. This is not a claim of predictive significance or external causality."
+}
