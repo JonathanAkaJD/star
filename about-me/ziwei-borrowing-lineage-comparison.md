@@ -46,6 +46,10 @@ The statement “borrow the opposite stars” is **not enough to specify a linea
 
 No 60%, 70%, or other numerical discount is applied. The compared sources do not establish a reproducible numerical weighting formula.
 
+## Expanded auxiliary evidence recovered
+
+The existing [original auxiliary palace CSV](../original-artifacts/ziwei_verified_palaces.csv) supplies additional auxiliary stars for all four empty-major-star cases. The [expanded auxiliary audit](ziwei-expanded-auxiliary-audit.md) records them separately from the major/minor list. This expands the Zhongzhou reference set but does not yet prove complete full-engine serialization or independent auxiliary equivalence.
+
 ## Status
 
 - **Established:** explicit named Zhongzhou rule, distinct simplified pedagogical approach, and their concrete differences on the four chart cases.
