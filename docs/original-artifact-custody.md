@@ -61,3 +61,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Foundational artifact deposit, 2026-12-12
 
 **21 of 52 original artifacts now committed and Git blob hash-verified; 31 pending.** Four additional original-byte deposits: `ziwei_four_layers_verified_crosswalk.csv`, `ziwei_auxiliary_comparison.csv`, `ziwei_annual_palace_overlays_2026_2027.csv`, and `ziwei_auxiliary_audit.py`. The original Python source was preserved unchanged, including its historical assumptions and output paths. All four GitHub blob SHA-1 hashes match the recovered ZIP entries.
+
+## Recovery deposit checkpoint, 2026-12-12
+
+**25/52 original files now uploaded and checked against recovered ZIP Git blob SHA-1; 27 pending.** Newly deposited: `ziwei_phase32_run_instructions.txt`, `ziwei_phase32_independent_verification_status.csv`, `ziwei_2027_life_centered_temporal_ranking.csv`, and `ziwei_2027_phase26_transition_filters.csv`. The latter two required line-ending correction to match the original bytes. Phase XXXII's historical UNVERIFIED statuses are preserved as-is, not rewritten to reflect subsequent engine verification.
