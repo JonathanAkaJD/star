@@ -1,0 +1,160 @@
+{
+  "phase": "XLVI",
+  "status": "PASS",
+  "scope": "Independently generated natal charts from iztro (JavaScript) and x-iztro (Python); structural comparisons only",
+  "checks": {
+    "xuBothSerialized": true,
+    "xuTwelvePalaces": true,
+    "haiBothSerialized": true,
+    "haiTwelvePalaces": true,
+    "canonicalHours": true
+  },
+  "charts": {
+    "xu": {
+      "hour": 10,
+      "iztro": {
+        "topLevelKeys": [
+          "body",
+          "chineseDate",
+          "copyright",
+          "earthlyBranchOfBodyPalace",
+          "earthlyBranchOfSoulPalace",
+          "fiveElementsClass",
+          "gender",
+          "lunarDate",
+          "palaces",
+          "rawDates",
+          "sign",
+          "solarDate",
+          "soul",
+          "time",
+          "timeRange",
+          "zodiac"
+        ],
+        "palaceContainers": {
+          "palaces": 12
+        },
+        "sha256": "f1ec580d33bd7f5c119fe9acb322f41717f2b86f6b18b2b608ae1ab6e5d31a26"
+      },
+      "xIztro": {
+        "topLevelKeys": [
+          "body",
+          "bodyKey",
+          "chineseDate",
+          "config",
+          "earthlyBranchOfBodyPalace",
+          "earthlyBranchOfBodyPalaceKey",
+          "earthlyBranchOfSoulPalace",
+          "earthlyBranchOfSoulPalaceKey",
+          "fiveElementsClass",
+          "fiveElementsClassKey",
+          "fixLeap",
+          "gender",
+          "genderKey",
+          "language",
+          "lunarDate",
+          "palaces",
+          "rawDates",
+          "sign",
+          "signKey",
+          "solarDate",
+          "soul",
+          "soulKey",
+          "time",
+          "timeIndex",
+          "timeRange",
+          "zodiac",
+          "zodiacKey"
+        ],
+        "palaceContainers": {
+          "palaces": 12
+        },
+        "sha256": "250870a42da3af43d29a3a315e2a4699e1340a593ee2aba5fbaba797c01f865a"
+      },
+      "twelvePalaceFields": {
+        "iztro": [
+          "palaces"
+        ],
+        "xIztro": [
+          "palaces"
+        ]
+      }
+    },
+    "hai": {
+      "hour": 11,
+      "iztro": {
+        "topLevelKeys": [
+          "body",
+          "chineseDate",
+          "copyright",
+          "earthlyBranchOfBodyPalace",
+          "earthlyBranchOfSoulPalace",
+          "fiveElementsClass",
+          "gender",
+          "lunarDate",
+          "palaces",
+          "rawDates",
+          "sign",
+          "solarDate",
+          "soul",
+          "time",
+          "timeRange",
+          "zodiac"
+        ],
+        "palaceContainers": {
+          "palaces": 12
+        },
+        "sha256": "1abc6d40a6f91b1ab8be735f2ed53eaa37d974efedac429ec5c8bd4b250cb923"
+      },
+      "xIztro": {
+        "topLevelKeys": [
+          "body",
+          "bodyKey",
+          "chineseDate",
+          "config",
+          "earthlyBranchOfBodyPalace",
+          "earthlyBranchOfBodyPalaceKey",
+          "earthlyBranchOfSoulPalace",
+          "earthlyBranchOfSoulPalaceKey",
+          "fiveElementsClass",
+          "fiveElementsClassKey",
+          "fixLeap",
+          "gender",
+          "genderKey",
+          "language",
+          "lunarDate",
+          "palaces",
+          "rawDates",
+          "sign",
+          "signKey",
+          "solarDate",
+          "soul",
+          "soulKey",
+          "time",
+          "timeIndex",
+          "timeRange",
+          "zodiac",
+          "zodiacKey"
+        ],
+        "palaceContainers": {
+          "palaces": 12
+        },
+        "sha256": "b6e48572c318b404339e4042a38d77d7fc856497d32473cf4b56df46c956f74c"
+      },
+      "twelvePalaceFields": {
+        "iztro": [
+          "palaces"
+        ],
+        "xIztro": [
+          "palaces"
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "x-iztro may be a port or derivative of iztro; independent runtime/language does not prove algorithmic independence.",
+    "Cross-engine matching field names or serialized content is not assumed; differences require explicit schema mapping.",
+    "No claims about predictive validity."
+  ],
+  "interpretation": "PASS establishes two chart engines independently executed and serialized 12-palace natal charts for both hour conventions; it does not yet establish palace-by-palace equivalence or algorithmic independence."
+}
