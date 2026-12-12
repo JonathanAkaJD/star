@@ -97,3 +97,7 @@ This is the cumulative **about-me journal**. Append dated discoveries here and u
 ## Phase XLIX confirmation, 2026-12-12
 
 [GitHub Actions run #48958731713](https://github.com/JonathanAkaJD/star/actions/runs/48958731713) **passed** after fixing the star-name annotation stripping regex. The archived 24-palace major/minor/auxiliary name arrays now match a fresh pinned iztro@2.6.5 execution under the runner's orthographic normalization. This is not independent third-engine auxiliary replication and does not test transformation tags as separate fields.
+
+## 2026-12-12 | Phase L Zhongzhou whole-system reading
+
+Expanded all four Xu/Hai empty-major-star readings using Phase XLIX verified auxiliary placements. Preserved resident-versus-opposite distinction, noted the Hai 火星 discrepancy, and separated transformation annotations from star-strength verification. Committed a dedicated pinned-engine CI extraction workflow for raw natal `mutagen` and `brightness` metadata. The extraction is not yet adjudicated against Zhongzhou-specific dignity rules. [Full reading](ziwei-zhongzhou-whole-system-reading.md).
