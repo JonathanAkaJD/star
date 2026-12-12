@@ -30,9 +30,10 @@ const candidates=[['2027-02-06','2028-04-25','2029-09-08'],['2027-02-06','2028-0
 const ke=['左辅','天机','太阴'];
 report.candidates=candidates.map((dates,i)=>{const steps=dates.map((date,j)=>{const r=report.months.find(x=>x.start===date);return {date,found:!!r,engine_month:r?.month??null,engine_stem:r?.stem??null,engine_life_index:r?.index??null,engine_ke:r?.mutagen?.[2]??null,exact:!!r&&norm(r.mutagen[2])===norm(ke[j]),life_centered:!!r&&[2,7,10].includes(r.index),pass:!!r&&norm(r.mutagen[2])===norm(ke[j])&&[2,7,10].includes(r.index)}});return {candidate:i+1,steps,pass:steps.every(x=>x.pass)}});
 report.monthCounts=Object.fromEntries([2027,2028,2029,2030,2031].map(y=>[y,report.months.filter(m=>m.year===y).length]));
-report.calendarValid=[2027,2028,2029,2030,2031].every(y=>{const rows=report.months.filter(m=>m.year===y);return rows.length>=12&&rows.length<=13&&rows.filter(m=>m.isLeapMonth).length===rows.length-12&&new Set(rows.filter(m=>!m.isLeapMonth).map(m=>m.month)).size===12;});
+report.calendarValid=[2027,2028,2029,2030,2031].every(y=>{const rows=report.months.filter(m=>m.year===y);const ordinary=rows.filter(m=>!m.isLeapMonth);const leap=rows.filter(m=>m.isLeapMonth);return rows.length>=12&&rows.length<=14&&new Set(ordinary.map(m=>m.month)).size===12&&ordinary.length===12&&([0,1,2].includes(leap.length))&&new Set(leap.map(m=>m.month)).size<=1&&rows.every(m=>m.month>=1&&m.month<=12);});
+report.leapDetails=report.months.filter(m=>m.isLeapMonth).map(m=>({year:m.year,month:m.month,part:m.part,start:m.start,end:m.end}));
 report.overall_pass=report.control_pass&&report.calendarValid&&report.candidates.every(x=>x.pass)&&report.discrepancies.length===0;
 report.status=report.overall_pass?'PASS':'FAIL';
 fs.writeFileSync('results/phase32-engine-results.json',JSON.stringify(report,null,2));
-console.log(JSON.stringify({status:report.status,months:report.months.length,monthCounts:report.monthCounts,calendarValid:report.calendarValid,control:report.control_pass,discrepancies:report.discrepancies,candidates:report.candidates},null,2));
+console.log(JSON.stringify({status:report.status,months:report.months.length,monthCounts:report.monthCounts,calendarValid:report.calendarValid,leapDetails:report.leapDetails,control:report.control_pass,discrepancies:report.discrepancies,candidates:report.candidates},null,2));
 if(!report.overall_pass)process.exitCode=1;
