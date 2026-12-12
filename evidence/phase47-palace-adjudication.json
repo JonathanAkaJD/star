@@ -1,0 +1,555 @@
+{
+  "phase": "XLVII",
+  "status": "PASS_WITH_DIFFERENCES",
+  "scope": "Branch-indexed third-engine natal placements, with explicit school and time-convention differences",
+  "charts": {
+    "xu": {
+      "iztroLifeBranch": "酉",
+      "iztroBodyBranch": "巳",
+      "thirdLifeBranch": "酉",
+      "thirdBodyBranch": "巳",
+      "lifeBranchEqual": true,
+      "bodyBranchEqual": true,
+      "palaceNameMatches": 11,
+      "stemMatches": 12,
+      "majorStarPlacementsMissingFromThird": 0,
+      "rows": [
+        {
+          "branch": "子",
+          "iztroPalace": "田宅",
+          "thirdPalace": "田宅",
+          "palaceNameEqual": true,
+          "iztroStem": "庚",
+          "thirdStem": "庚",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "天机"
+          ],
+          "iztroMinorStars": [
+            "文昌"
+          ],
+          "thirdStars": [
+            "天机",
+            "文昌"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "丑",
+          "iztroPalace": "官禄",
+          "thirdPalace": "官禄",
+          "palaceNameEqual": true,
+          "iztroStem": "辛",
+          "thirdStem": "辛",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "紫微",
+            "破军"
+          ],
+          "iztroMinorStars": [
+            "地空"
+          ],
+          "thirdStars": [
+            "紫微",
+            "破军",
+            "地空"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "寅",
+          "iztroPalace": "仆役",
+          "thirdPalace": "交友",
+          "palaceNameEqual": false,
+          "iztroStem": "庚",
+          "thirdStem": "庚",
+          "stemEqual": true,
+          "iztroMajorStars": [],
+          "iztroMinorStars": [
+            "文曲",
+            "天钺"
+          ],
+          "thirdStars": [
+            "天钺",
+            "文曲"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "卯",
+          "iztroPalace": "迁移",
+          "thirdPalace": "迁移",
+          "palaceNameEqual": true,
+          "iztroStem": "辛",
+          "thirdStem": "辛",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "天府"
+          ],
+          "iztroMinorStars": [],
+          "thirdStars": [
+            "天府"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "辰",
+          "iztroPalace": "疾厄",
+          "thirdPalace": "疾厄",
+          "palaceNameEqual": true,
+          "iztroStem": "壬",
+          "thirdStem": "壬",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "太阴"
+          ],
+          "iztroMinorStars": [],
+          "thirdStars": [
+            "太阴"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "巳",
+          "iztroPalace": "财帛",
+          "thirdPalace": "财帛",
+          "palaceNameEqual": true,
+          "iztroStem": "癸",
+          "thirdStem": "癸",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "廉贞",
+            "贪狼"
+          ],
+          "iztroMinorStars": [
+            "右弼",
+            "天马"
+          ],
+          "thirdStars": [
+            "廉贞",
+            "贪狼",
+            "天马",
+            "右弼"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "午",
+          "iztroPalace": "子女",
+          "thirdPalace": "子女",
+          "palaceNameEqual": true,
+          "iztroStem": "甲",
+          "thirdStem": "甲",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "巨门"
+          ],
+          "iztroMinorStars": [
+            "天魁"
+          ],
+          "thirdStars": [
+            "巨门",
+            "天魁"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "未",
+          "iztroPalace": "夫妻",
+          "thirdPalace": "夫妻",
+          "palaceNameEqual": true,
+          "iztroStem": "乙",
+          "thirdStem": "乙",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "天相"
+          ],
+          "iztroMinorStars": [
+            "火星"
+          ],
+          "thirdStars": [
+            "天相"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "申",
+          "iztroPalace": "兄弟",
+          "thirdPalace": "兄弟",
+          "palaceNameEqual": true,
+          "iztroStem": "丙",
+          "thirdStem": "丙",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "天同",
+            "天梁"
+          ],
+          "iztroMinorStars": [
+            "铃星",
+            "陀罗"
+          ],
+          "thirdStars": [
+            "天同",
+            "天梁",
+            "陀罗",
+            "火星",
+            "铃星"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": [
+            "火星"
+          ]
+        },
+        {
+          "branch": "酉",
+          "iztroPalace": "命宫",
+          "thirdPalace": "命宫",
+          "palaceNameEqual": true,
+          "iztroStem": "丁",
+          "thirdStem": "丁",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "武曲",
+            "七杀"
+          ],
+          "iztroMinorStars": [
+            "左辅",
+            "禄存",
+            "地劫"
+          ],
+          "thirdStars": [
+            "武曲",
+            "七杀",
+            "禄存",
+            "左辅",
+            "地劫"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "戌",
+          "iztroPalace": "父母",
+          "thirdPalace": "父母",
+          "palaceNameEqual": true,
+          "iztroStem": "戊",
+          "thirdStem": "戊",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "太阳"
+          ],
+          "iztroMinorStars": [
+            "擎羊"
+          ],
+          "thirdStars": [
+            "太阳",
+            "擎羊"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "亥",
+          "iztroPalace": "福德",
+          "thirdPalace": "福德",
+          "palaceNameEqual": true,
+          "iztroStem": "己",
+          "thirdStem": "己",
+          "stemEqual": true,
+          "iztroMajorStars": [],
+          "iztroMinorStars": [],
+          "thirdStars": [],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        }
+      ]
+    },
+    "hai": {
+      "iztroLifeBranch": "申",
+      "iztroBodyBranch": "午",
+      "thirdLifeBranch": "申",
+      "thirdBodyBranch": "午",
+      "lifeBranchEqual": true,
+      "bodyBranchEqual": true,
+      "palaceNameMatches": 11,
+      "stemMatches": 12,
+      "majorStarPlacementsMissingFromThird": 0,
+      "rows": [
+        {
+          "branch": "子",
+          "iztroPalace": "官禄",
+          "thirdPalace": "官禄",
+          "palaceNameEqual": true,
+          "iztroStem": "庚",
+          "thirdStem": "庚",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "天机"
+          ],
+          "iztroMinorStars": [
+            "地空"
+          ],
+          "thirdStars": [
+            "天机",
+            "地空"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "丑",
+          "iztroPalace": "仆役",
+          "thirdPalace": "交友",
+          "palaceNameEqual": false,
+          "iztroStem": "辛",
+          "thirdStem": "辛",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "紫微",
+            "破军"
+          ],
+          "iztroMinorStars": [],
+          "thirdStars": [
+            "紫微",
+            "破军"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "寅",
+          "iztroPalace": "迁移",
+          "thirdPalace": "迁移",
+          "palaceNameEqual": true,
+          "iztroStem": "庚",
+          "thirdStem": "庚",
+          "stemEqual": true,
+          "iztroMajorStars": [],
+          "iztroMinorStars": [
+            "天钺"
+          ],
+          "thirdStars": [
+            "天钺"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "卯",
+          "iztroPalace": "疾厄",
+          "thirdPalace": "疾厄",
+          "palaceNameEqual": true,
+          "iztroStem": "辛",
+          "thirdStem": "辛",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "天府"
+          ],
+          "iztroMinorStars": [
+            "文曲"
+          ],
+          "thirdStars": [
+            "天府",
+            "文曲"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "辰",
+          "iztroPalace": "财帛",
+          "thirdPalace": "财帛",
+          "palaceNameEqual": true,
+          "iztroStem": "壬",
+          "thirdStem": "壬",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "太阴"
+          ],
+          "iztroMinorStars": [],
+          "thirdStars": [
+            "太阴"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "巳",
+          "iztroPalace": "子女",
+          "thirdPalace": "子女",
+          "palaceNameEqual": true,
+          "iztroStem": "癸",
+          "thirdStem": "癸",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "廉贞",
+            "贪狼"
+          ],
+          "iztroMinorStars": [
+            "右弼",
+            "天马"
+          ],
+          "thirdStars": [
+            "廉贞",
+            "贪狼",
+            "天马",
+            "右弼"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "午",
+          "iztroPalace": "夫妻",
+          "thirdPalace": "夫妻",
+          "palaceNameEqual": true,
+          "iztroStem": "甲",
+          "thirdStem": "甲",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "巨门"
+          ],
+          "iztroMinorStars": [
+            "天魁"
+          ],
+          "thirdStars": [
+            "巨门",
+            "天魁"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "未",
+          "iztroPalace": "兄弟",
+          "thirdPalace": "兄弟",
+          "palaceNameEqual": true,
+          "iztroStem": "乙",
+          "thirdStem": "乙",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "天相"
+          ],
+          "iztroMinorStars": [],
+          "thirdStars": [
+            "天相"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "申",
+          "iztroPalace": "命宫",
+          "thirdPalace": "命宫",
+          "palaceNameEqual": true,
+          "iztroStem": "丙",
+          "thirdStem": "丙",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "天同",
+            "天梁"
+          ],
+          "iztroMinorStars": [
+            "火星",
+            "陀罗"
+          ],
+          "thirdStars": [
+            "天同",
+            "天梁",
+            "陀罗"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "酉",
+          "iztroPalace": "父母",
+          "thirdPalace": "父母",
+          "palaceNameEqual": true,
+          "iztroStem": "丁",
+          "thirdStem": "丁",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "武曲",
+            "七杀"
+          ],
+          "iztroMinorStars": [
+            "左辅",
+            "禄存",
+            "铃星"
+          ],
+          "thirdStars": [
+            "武曲",
+            "七杀",
+            "禄存",
+            "左辅",
+            "火星",
+            "铃星"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": [
+            "火星"
+          ]
+        },
+        {
+          "branch": "戌",
+          "iztroPalace": "福德",
+          "thirdPalace": "福德",
+          "palaceNameEqual": true,
+          "iztroStem": "戊",
+          "thirdStem": "戊",
+          "stemEqual": true,
+          "iztroMajorStars": [
+            "太阳"
+          ],
+          "iztroMinorStars": [
+            "地劫",
+            "擎羊"
+          ],
+          "thirdStars": [
+            "太阳",
+            "擎羊",
+            "地劫"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        },
+        {
+          "branch": "亥",
+          "iztroPalace": "田宅",
+          "thirdPalace": "田宅",
+          "palaceNameEqual": true,
+          "iztroStem": "己",
+          "thirdStem": "己",
+          "stemEqual": true,
+          "iztroMajorStars": [],
+          "iztroMinorStars": [
+            "文昌"
+          ],
+          "thirdStars": [
+            "文昌"
+          ],
+          "majorStarsMissingFromThird": [],
+          "thirdStarsAbsentFromIztroMajorMinor": []
+        }
+      ]
+    }
+  },
+  "checks": {
+    "xuTwelveBranches": true,
+    "haiTwelveBranches": true
+  },
+  "limitations": [
+    "Star naming may differ across engines; literal differences do not by themselves prove incorrect placements.",
+    "Independent code genealogy has not been established by line-level inspection.",
+    "The comparison is natal, not dynamic monthly traversal replication."
+  ]
+}
