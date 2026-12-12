@@ -25,6 +25,8 @@ jobs:
           git add evidence/phase48-independent-traversal.json
           if ! git diff --cached --quiet; then
             git commit -m 'Archive Phase XLVIII full-population traditional-rule comparison'
+            git fetch origin main
+            git rebase origin/main
             git push origin HEAD:main
           fi
       - uses: actions/upload-artifact@v4
