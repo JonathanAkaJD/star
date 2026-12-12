@@ -1,0 +1,34 @@
+name: Phase XLVIII traditional-rule independent monthly replication
+on:
+  push:
+    paths:
+      - 'audit/phase48-independent.mjs'
+      - '.github/workflows/phase48-independent.yml'
+      - 'evidence/phase43-periodicity.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  traditional-monthly:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate independently and compare full 2017-2051 population
+        run: node audit/phase48-independent.mjs
+      - name: Commit discrepancy-preserving research evidence
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add evidence/phase48-independent-traversal.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Archive Phase XLVIII full-population traditional-rule comparison'
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: phase48-independent-traversal
+          path: evidence/phase48-independent-traversal.json
