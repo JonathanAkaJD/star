@@ -1,0 +1,335 @@
+{
+  "phase": "XLV",
+  "status": "PASS",
+  "method": "Independent Python standard-library recount of archived Phase XLIII monthly observations, without executing Phase XLIII/XLIV JavaScript counters",
+  "limitations": [
+    "Monthly observation rows are inherited from the existing iztro-derived evidence; this is independent recounting, not an independent astronomical/chart-engine derivation.",
+    "Recovered historical CSV is checked byte-for-byte and parsed, but it describes an earlier configuration experiment, not the 2017–2051 monthly observation population.",
+    "The original Phase I–XXI conversation transcripts remain incomplete.",
+    "No statistical independence or predictive significance is inferred."
+  ],
+  "baseline": {
+    "primaryHour": 10,
+    "comparisonHour": 11,
+    "originalsVerified": 52,
+    "historicalTraversalCsvRows": 1536
+  },
+  "primary": {
+    "hour": 10,
+    "monthlyRows": 446,
+    "counts": {
+      "eligible": 30938,
+      "exact": 23,
+      "compactEligible": 572,
+      "compactExact": 2,
+      "nearEligible": 94,
+      "nearExact": 2,
+      "stemRestrictedExact": 16,
+      "stemRestrictedCompactExact": 2
+    },
+    "compactExactMatches": [
+      {
+        "dates": [
+          "2027-02-06",
+          "2028-04-25",
+          "2029-09-08"
+        ],
+        "days": 945
+      },
+      {
+        "dates": [
+          "2035-06-06",
+          "2036-09-20",
+          "2038-01-05"
+        ],
+        "days": 944
+      }
+    ]
+  },
+  "comparison": {
+    "hour": 11,
+    "monthlyRows": 446,
+    "counts": {
+      "eligible": 30938,
+      "exact": 12,
+      "compactEligible": 572,
+      "compactExact": 1,
+      "nearEligible": 94,
+      "nearExact": 1,
+      "stemRestrictedExact": 7,
+      "stemRestrictedCompactExact": 1
+    },
+    "compactExactMatches": [
+      {
+        "dates": [
+          "2036-03-28",
+          "2037-07-13",
+          "2038-10-28"
+        ],
+        "days": 944
+      }
+    ]
+  },
+  "sourceArtifacts": [
+    {
+      "name": "ziwei-dated-results.zip",
+      "bytes": 15357,
+      "gitBlobSha1": "b9d174dcaeffd669f04d8b05e07217c0fe968514"
+    },
+    {
+      "name": "ziwei-monthly-results.zip",
+      "bytes": 15095,
+      "gitBlobSha1": "126d0807ebccbd7af13d4ca8c618106d4c316491"
+    },
+    {
+      "name": "ziwei-results.zip",
+      "bytes": 13339,
+      "gitBlobSha1": "904746e0210eec47670cd9a7ec1dec43e19e4f63"
+    },
+    {
+      "name": "ziwei_2027_2028_phase29_normalized_summary.csv",
+      "bytes": 415,
+      "gitBlobSha1": "270532fe4bbdbddc17e13a10b2fe333b04a52fce"
+    },
+    {
+      "name": "ziwei_2027_2028_phase29_phase_offset_baseline.csv",
+      "bytes": 1039,
+      "gitBlobSha1": "d7d84fc12dca6a327d838cf73643286ca6610d64"
+    },
+    {
+      "name": "ziwei_2027_circuit_monthly_summary.csv",
+      "bytes": 624,
+      "gitBlobSha1": "b49b0154df28729e2d4c6d37005b0efe108d5eaa"
+    },
+    {
+      "name": "ziwei_2027_closed_circuits.csv",
+      "bytes": 60628,
+      "gitBlobSha1": "184463b550b77f7ee019b7d0f65cb54edc88cb9c"
+    },
+    {
+      "name": "ziwei_2027_directional_network_audit.csv",
+      "bytes": 1001,
+      "gitBlobSha1": "61c7fc4963fe137635339cdccbeafd0a180a1730"
+    },
+    {
+      "name": "ziwei_2027_four_layer_interaction_matrix.csv",
+      "bytes": 6794,
+      "gitBlobSha1": "d203d1bccee7884735d86a50c15bf18d5cd2afcd"
+    },
+    {
+      "name": "ziwei_2027_four_layer_life_centered_activation.csv",
+      "bytes": 2293,
+      "gitBlobSha1": "6bdab88ef05f0836bd39b58b9626841adfadb439"
+    },
+    {
+      "name": "ziwei_2027_life_centered_temporal_ranking.csv",
+      "bytes": 1014,
+      "gitBlobSha1": "11050ec9080475f02c8440f0e98378a6dd359a74"
+    },
+    {
+      "name": "ziwei_2027_monthly_circuit_transformation_map.csv",
+      "bytes": 947,
+      "gitBlobSha1": "56aa1e7414c5b460e4ff5cebecb541c60008edf3"
+    },
+    {
+      "name": "ziwei_2027_palace_flying_transformations.csv",
+      "bytes": 8318,
+      "gitBlobSha1": "23a8ada6daf2e55a21eeb3a35fda4251a73c44e5"
+    },
+    {
+      "name": "ziwei_2027_phase22_edge_activations.csv",
+      "bytes": 956,
+      "gitBlobSha1": "0855c71f6d0323db843a6b93a6e4abfc3f5a96b1"
+    },
+    {
+      "name": "ziwei_2027_phase22_monthly_summary.csv",
+      "bytes": 847,
+      "gitBlobSha1": "5c4e6574d53776d18c79eea515edaa6aa136ca81"
+    },
+    {
+      "name": "ziwei_2027_phase23_exact_edge_four_layer.csv",
+      "bytes": 1915,
+      "gitBlobSha1": "7a6dec802ad4789eb18ce5e3524c776f134413ff"
+    },
+    {
+      "name": "ziwei_2027_phase24_consecutive_transitions.csv",
+      "bytes": 837,
+      "gitBlobSha1": "ce312d65c4ab0c95461979793a8213b6fd1a3f05"
+    },
+    {
+      "name": "ziwei_2027_phase24_full_edge_timeline.csv",
+      "bytes": 4396,
+      "gitBlobSha1": "5f09aaf90181d418f2467c4b72f4de42c4b0320e"
+    },
+    {
+      "name": "ziwei_2027_phase25_complete_traversals.csv",
+      "bytes": 385,
+      "gitBlobSha1": "2fe93aa466ebf5e4f5253d0062eebbdfef45a422"
+    },
+    {
+      "name": "ziwei_2027_phase25_directional_transitions.csv",
+      "bytes": 925,
+      "gitBlobSha1": "12a64702b4b2420eee789fee8f9177d76e86bf5f"
+    },
+    {
+      "name": "ziwei_2027_phase26_transition_filters.csv",
+      "bytes": 1192,
+      "gitBlobSha1": "9b77eb1bdc4ecca9e37d7fd286b9a2d5e30b3d58"
+    },
+    {
+      "name": "ziwei_2027_phase26_traversal_filters.csv",
+      "bytes": 480,
+      "gitBlobSha1": "0c6046c45234352ae66ee98dc112ba7523e53dbe"
+    },
+    {
+      "name": "ziwei_2027_phase27_circuit_summary.csv",
+      "bytes": 533,
+      "gitBlobSha1": "3bc20516f0e21db2b61998c7d82dcd5a3ba0ae85"
+    },
+    {
+      "name": "ziwei_2027_phase27_exact_delayed_traversals.csv",
+      "bytes": 645,
+      "gitBlobSha1": "7f9fcd38729d02408d0ccec2fc5b99653ab691dd"
+    },
+    {
+      "name": "ziwei_2027_reciprocity_verified.csv",
+      "bytes": 970,
+      "gitBlobSha1": "d160a80036758c2b496bf9e53d40dc7561eb8b80"
+    },
+    {
+      "name": "ziwei_2027_san_fang_si_zheng_integrated.csv",
+      "bytes": 9723,
+      "gitBlobSha1": "49d19b2f5e89cd711b43ce21b964ecf7d64ef028"
+    },
+    {
+      "name": "ziwei_2027_temporal_pure_circuit_activation.csv",
+      "bytes": 8684,
+      "gitBlobSha1": "3e447aff04307c72220a70bec0bb434d8bbf0b24"
+    },
+    {
+      "name": "ziwei_2027_transformation_specific_circuits.csv",
+      "bytes": 88735,
+      "gitBlobSha1": "849a85f933c024c3fe5e45e87ccd3f16b81cc74b"
+    },
+    {
+      "name": "ziwei_2028_phase28_cross_year_exact_traversals.csv",
+      "bytes": 3630,
+      "gitBlobSha1": "18702d88832e8998cf1c18dea30dfc0604aa6b18"
+    },
+    {
+      "name": "ziwei_2028_phase28_cross_year_summary.csv",
+      "bytes": 485,
+      "gitBlobSha1": "bcd57cf3d3db3a14e9349181f776dd40eaaa076a"
+    },
+    {
+      "name": "ziwei_2028_phase28_exact_edge_calendar.csv",
+      "bytes": 1569,
+      "gitBlobSha1": "4a4127491667b8c0706c06b7268fd58b4c656233"
+    },
+    {
+      "name": "ziwei_annual_palace_overlays_2026_2027.csv",
+      "bytes": 890,
+      "gitBlobSha1": "710446c0b11c3f946d61b87b3520068549f147fb"
+    },
+    {
+      "name": "ziwei_auxiliary_audit.py",
+      "bytes": 1350,
+      "gitBlobSha1": "1b38bdabdcaf2ff44073d2e308d272b620168e14"
+    },
+    {
+      "name": "ziwei_auxiliary_comparison.csv",
+      "bytes": 559,
+      "gitBlobSha1": "3ba03197df9d1b252b211d25f48f09c90da191be"
+    },
+    {
+      "name": "ziwei_auxiliary_comparison.json",
+      "bytes": 2168,
+      "gitBlobSha1": "19baa563311ca6b748ce39ff1f4a0e4d52d1885e"
+    },
+    {
+      "name": "ziwei_dated_monthly_calendar_2026_2027.csv",
+      "bytes": 1936,
+      "gitBlobSha1": "929b4018ab25c9cbebd4110fb144c10a67df4965"
+    },
+    {
+      "name": "ziwei_engine_audit_bundle.zip",
+      "bytes": 4787,
+      "gitBlobSha1": "ed151416d1fc1457a54ccfe4e85e91ede74881fd"
+    },
+    {
+      "name": "ziwei_four_layers_verified_crosswalk.csv",
+      "bytes": 621,
+      "gitBlobSha1": "d7216375132c50b8348d005309759e5142d75df0"
+    },
+    {
+      "name": "ziwei_monthly_2026_2027_verified.csv",
+      "bytes": 1501,
+      "gitBlobSha1": "59eba4a4192717f238d8e8a0bd7d850a44bc7458"
+    },
+    {
+      "name": "ziwei_phase30_60_configuration_baseline.csv",
+      "bytes": 4256,
+      "gitBlobSha1": "eb5b07ccac52b7d4b6f26743a58f0bc688d8f215"
+    },
+    {
+      "name": "ziwei_phase30_60_configuration_traversals.csv",
+      "bytes": 139331,
+      "gitBlobSha1": "e07810eb7b387c5c55253834ec7624a4f7ccf0cd"
+    },
+    {
+      "name": "ziwei_phase31_dated_lunar_calendar_2027_2031.csv",
+      "bytes": 3323,
+      "gitBlobSha1": "74bcfb6ffcba9106cf2be2e4bb2c5e0d495d2b9a"
+    },
+    {
+      "name": "ziwei_phase31_exact_edge_activations.csv",
+      "bytes": 6356,
+      "gitBlobSha1": "d5072ff7bbaa70c68cf465d66d79cc216ceaf1df"
+    },
+    {
+      "name": "ziwei_phase31_summary.csv",
+      "bytes": 242,
+      "gitBlobSha1": "a0b33ae52e87d5c184d47255ba1e8b8dc8412c88"
+    },
+    {
+      "name": "ziwei_phase31_traversals_from_2027.csv",
+      "bytes": 17792,
+      "gitBlobSha1": "075f4188930b9983de77cca6c4971920283dffc4"
+    },
+    {
+      "name": "ziwei_phase32_candidate_verdicts.csv",
+      "bytes": 498,
+      "gitBlobSha1": "9c9f8d8c928c513a94a2a8edc8728eb3286bfe43"
+    },
+    {
+      "name": "ziwei_phase32_engine_runner.mjs",
+      "bytes": 2622,
+      "gitBlobSha1": "cd8eeaa270b8bca1ba2f434572052efdbb41bb4d"
+    },
+    {
+      "name": "ziwei_phase32_execution_audit.csv",
+      "bytes": 3743,
+      "gitBlobSha1": "8bcddb84e3b8a3561c14f2f294dbf8cb7e13ad76"
+    },
+    {
+      "name": "ziwei_phase32_independent_verification_status.csv",
+      "bytes": 1023,
+      "gitBlobSha1": "b5c8b1fa88809e76f1d3fc79a138775b055b6e43"
+    },
+    {
+      "name": "ziwei_phase32_run_instructions.txt",
+      "bytes": 638,
+      "gitBlobSha1": "786effa0ec3d9ae57fc3c057cad77021bd417fb8"
+    },
+    {
+      "name": "ziwei_phase32_verified_runner.mjs",
+      "bytes": 4448,
+      "gitBlobSha1": "450ce6af2d9708bd40cc4f591c7f3d3d9b07b97f"
+    },
+    {
+      "name": "ziwei_verified_palaces.csv",
+      "bytes": 1797,
+      "gitBlobSha1": "7ee6e7d6b9d3de137561a68dc83e8495a0f154cb"
+    }
+  ]
+}
