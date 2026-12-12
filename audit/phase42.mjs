@@ -1,0 +1,21 @@
+import fs from 'node:fs';
+import {astro} from 'iztro';
+import {lunar2solar} from 'lunar-lite';
+const canonical=JSON.parse(fs.readFileSync('evidence/phase41-canonical.json','utf8'));
+if(canonical.status!=='PASS'||canonical.schemaVersion!=='1.0.0')throw Error('Canonical baseline missing');
+const norm=x=>String(x??'').normalize('NFKC').replaceAll('輔','辅').replaceAll('機','机').replaceAll('陰','阴');
+const iso=x=>{const a=String(x).split('-').map(Number);return [a[0],String(a[1]).padStart(2,'0'),String(a[2]).padStart(2,'0')].join('-')};
+function rows(hour){const chart=astro.byLunar('1991-6-5',hour,'male',false,true,'zh-CN');const out=[];for(let year=2017;year<=2041;year++)for(const m of chart.monthlyList(year,true))out.push({date:iso(lunar2solar(year+'-'+m.month+'-'+m.dayRange[0],m.isLeapMonth).toString()),year,index:m.index,stem:m.heavenlyStem,ke:norm(m.mutagen[2]),leap:m.isLeapMonth});return out.sort((a,b)=>a.date.localeCompare(b.date));}
+const stages=['左辅','天机','太阴'];
+function audit(records){const groups=stages.map(k=>records.filter(r=>r.ke===k));const triples=[];for(const a of groups[0])for(const b of groups[1]){if(a.date>=b.date)continue;for(const c of groups[2]){if(b.date>=c.date)continue;const days=Math.round((Date.parse(c.date)-Date.parse(a.date))/86400000);if(a.index===10&&b.index===2&&c.index===7)triples.push({dates:[a.date,b.date,c.date],days,years:[a.year,b.year,c.year]});}}
+ const compact=triples.filter(t=>t.days<=36*365.2425/12);
+ const dates=[...new Set(triples.flatMap(t=>t.dates))].sort();
+ const frequencies=dates.map(date=>({date,occurrences:triples.filter(t=>t.dates.includes(date)).length,stage:stages.find((s,i)=>groups[i].some(r=>r.date===date))}));
+ // Exact maximum number of mutually date-disjoint qualifying traversals (small finite population).
+ let best=[];function choose(i,chosen,used){if(i===triples.length){if(chosen.length>best.length)best=[...chosen];return;}if(chosen.length+triples.length-i<=best.length)return;const t=triples[i];if(t.dates.every(d=>!used.has(d))){const next=new Set(used);t.dates.forEach(d=>next.add(d));choose(i+1,[...chosen,t],next);}choose(i+1,chosen,used);}choose(0,[],new Set());
+ return {eligibleExact:triples.length,qualifyingTriples:triples,uniqueMilestoneDates:dates.length,milestoneFrequencies:frequencies,maximumDateDisjoint:best.length,dateDisjointWitness:best,within36Months:compact.length,within36MonthsSequences:compact,uniqueCompactMilestoneDates:new Set(compact.flatMap(t=>t.dates)).size};
+}
+const primary=audit(rows(10)),comparison=audit(rows(11));
+const checks={canonicalPrimary:canonical.canonicalPolicy.engine.hourIndex===10,canonicalComparison:canonical.comparison.engineHourIndex===11,longRangeCounts:primary.eligibleExact===canonical.findings.longRange.primaryExact&&comparison.eligibleExact===canonical.findings.longRange.comparisonExact,compactCounts:primary.within36Months===canonical.findings.duration36Months.primary.exact&&comparison.within36Months===canonical.findings.duration36Months.comparison.exact,disjointBound:[primary,comparison].every(x=>x.maximumDateDisjoint<=x.eligibleExact),originalPresent:primary.qualifyingTriples.some(x=>x.dates.join('|')==='2027-02-06|2028-04-25|2029-09-08')};
+const report={phase:'XLII',status:Object.values(checks).every(Boolean)?'PASS':'FAIL',source:'evidence/phase41-canonical.json',method:{scope:'2017–2041; primary Xu and alternative Hai',qualifying:'Chronological Ke stages 左辅→天机→太阴 with monthly index 10→2→7',independence:'Maximum number of sequences sharing no calendar milestone dates, exact exhaustive search',duration:'36 months = 36*365.2425/12 days',caution:'Date-disjoint does not imply statistical independence; calendar stems and chart cycles are deterministic.'},primary,comparison,checks};
+fs.mkdirSync('results',{recursive:true});fs.writeFileSync('results/phase42-independence.json',JSON.stringify(report,null,2));console.log(JSON.stringify({status:report.status,checks,primary:{matches:primary.eligibleExact,uniqueDates:primary.uniqueMilestoneDates,maxDisjoint:primary.maximumDateDisjoint,compact:primary.within36Months},comparison:{matches:comparison.eligibleExact,uniqueDates:comparison.uniqueMilestoneDates,maxDisjoint:comparison.maximumDateDisjoint,compact:comparison.within36Months}},null,2));if(report.status!=='PASS')process.exitCode=1;
