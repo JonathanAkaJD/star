@@ -56,6 +56,12 @@ This is the cumulative **about-me journal**. Append dated discoveries here and u
 
 **Evidence:** [Four-palace structural reading](ziwei-life-trines-opposition.md), [natal placement adjudication](../evidence/phase47-palace-adjudication.json).
 
+## 2026-12-12 | All twelve palace networks audited
+
+**Finding:** Mapped all twelve center palaces, two trines and opposition for both Xu and Hai, with natal transformation locations. The Xu Children/creative-output network contains all four birth-year transformed stars; no Hai network does. The Property Palace retains 文昌化忌 but changes its surrounding transformation network.
+
+**Evidence:** [Full 24-row network matrix](ziwei-all-palace-networks.md), [palace adjudication](../evidence/phase47-palace-adjudication.json).
+
 ## Next personal research questions
 
 1. Catalogue the Kushi guidebook edition and, separately, check whether any other Kushi primary source presents an expanded third-number method.
