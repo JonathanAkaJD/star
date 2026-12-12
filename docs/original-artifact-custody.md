@@ -93,3 +93,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Recovered original circuit-state values, 2026-12-12
 
 **40/52 originals now committed with matching Git blob SHA-1; 12 remain.** `ziwei_2027_four_layer_life_centered_activation.csv` was recovered byte-for-byte (`6bdab88ef05f0836bd39b58b9626841adfadb439`). The parsed spreadsheet had silently replaced original literal `None` circuit-state values with empty cells. Restoring those values and CRLF endings yielded the exact archived blob hash. The original was uploaded and fetched for verification; no mismatching copy remains.
+
+## Phase XXXI traversal original preserved, 2026-12-12
+
+**41/52 original files preserved and verified; 11 remain.** Uploaded `ziwei_phase31_traversals_from_2027.csv` with exact original Git blob `075f4188930b9983de77cca6c4971920283dffc4` and verified it after GitHub fetch. A separate attempted transfer of `ziwei_2027_san_fang_si_zheng_integrated.csv` did not match the archived blob and was deleted; that file remains pending. The recovered ZIP continues to be the source of truth.
