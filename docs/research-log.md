@@ -32,3 +32,7 @@ A subsequent historical-context search recovered previously omitted working find
 ## Second historical recovery amendment, 2026-12-12
 
 Recovered more detailed Western and Vedic chart results, the earlier Zi Wei You/Si/Fire Six descriptors, a four-layer natal/decade/2026/2027 transformation crosswalk, auxiliary-star hour comparisons, and an initially indeterminate Phase XXXII verification attempt caused by npm/DNS failure. The latter was subsequently superseded by successful GitHub engine verification. Full Phase I–XXXI records remain unavailable. See [historical recovery](historical-recovery.md).
+
+## Third recovery amendment, 2026-12-12
+
+Located and directly inspected original project artifacts for Phases XXII–XXXII and foundational unnumbered circuit studies. Reconstructed individual phase purposes, result counts, controls, corrections and artifact names in [the phase-by-phase record](phases-i-xliv-reconstruction.md). The original Phases I–XXI are still not fully recoverable. A separate checksum-manifested ZIP of 52 recovered original artifacts was assembled in the active conversation; it is not yet uploaded to this repository.
