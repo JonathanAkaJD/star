@@ -4,6 +4,7 @@ on:
     paths:
       - 'audit/phase47-third.py'
       - 'audit/phase47-compare.py'
+      - 'audit/phase47-mars.py'
       - 'audit/phase47-iztro.mjs'
       - '.github/workflows/phase47-third.yml'
   workflow_dispatch:
@@ -35,11 +36,13 @@ jobs:
         run: node audit/phase47-iztro.mjs
       - name: Compare palace and star placements
         run: python audit/phase47-compare.py
+      - name: Verify Mars root cause across all year groups and hours
+        run: python audit/phase47-mars.py
       - name: Archive third-source observations
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add evidence/phase47-third-source.json evidence/phase47-palace-adjudication.json
+          git add evidence/phase47-third-source.json evidence/phase47-palace-adjudication.json evidence/phase47-mars-root-cause.json
           if ! git diff --cached --quiet; then
             git commit -m 'Archive Phase XLVII third-engine observations'
             git push origin HEAD:main
@@ -51,3 +54,4 @@ jobs:
           path: |
             evidence/phase47-third-source.json
             evidence/phase47-palace-adjudication.json
+            evidence/phase47-mars-root-cause.json
