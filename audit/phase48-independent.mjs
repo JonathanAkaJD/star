@@ -56,12 +56,30 @@ function compare(baseline,rows){
   });
   return {baselineCount:baseline.length,independentCount:rows.length,missingDates:missing,unexpectedDates:unexpected,fieldMismatchCount:mismatches.length,fieldMismatches:mismatches,exact:!missing.length&&!unexpected.length&&!mismatches.length};
 }
+// HKO authoritative boundary adjudication; keep raw ICU output immutable.
+// HKO conversion tables: 2018e.pdf, 2027e.pdf, 2030e.pdf (links in docs).
+const hkoBoundaries=[
+  {icu:'2018-11-07',official:'2018-11-08',year:2018,month:10},
+  {icu:'2027-02-07',official:'2027-02-06',year:2027,month:1},
+  {icu:'2030-02-02',official:'2030-02-03',year:2030,month:1}
+];
+function hkoAdjudicate(rows){
+  const map=new Map(hkoBoundaries.map(x=>[x.icu,x]));
+  return rows.map(row=>{
+    const hko=map.get(row.date);
+    if(!hko)return {...row};
+    if(row.year!==hko.year||row.month!==hko.month||row.day!==1||row.leap)
+      throw Error('HKO override source-identity mismatch: '+JSON.stringify(row));
+    return {...row,date:hko.official,calendarAdjudication:'HKO_official_conversion_table'};
+  }).sort((a,b)=>a.date.localeCompare(b.date));
+}
 function main(){
   const baseline=JSON.parse(fs.readFileSync('evidence/phase43-periodicity.json','utf8'));
   const primary=independent(2017,2051,10),comparison=independent(2017,2051,11);
-  const report={phase:'XLVIII',status:'RESEARCH_COMPARISON_NOT_INDEPENDENCE_PROOF',method:'Traditional Dou Jun + Five Tiger stem + ICU Chinese calendar; separate source citations in docs',primary:compare(baseline.primary.stemSequence.observed,primary),comparison:compare(baseline.comparison.stemSequence.observed,comparison),sources:['evidence/phase43-periodicity.json'],notes:['Baseline observations are only used in comparison, never generation','Traditional leap month half-split is school-dependent','Source genealogy of rule publications is not independently authenticated','Mismatch is evidence, not a failure to hide']};
+  const hkoPrimary=hkoAdjudicate(primary),hkoComparison=hkoAdjudicate(comparison);
+  const report={phase:'XLVIII',status:'HKO_CALENDAR_ADJUDICATED_RULE_COMPARISON',hkoAdjudication:{authority:'Hong Kong Observatory',sourceTables:['https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2018e.pdf','https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf','https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2030e.pdf'],boundaries:hkoBoundaries,primary:compare(baseline.primary.stemSequence.observed,hkoPrimary),comparison:compare(baseline.comparison.stemSequence.observed,hkoComparison)},method:'Traditional Dou Jun + Five Tiger stem + ICU Chinese calendar; separate source citations in docs',primary:compare(baseline.primary.stemSequence.observed,primary),comparison:compare(baseline.comparison.stemSequence.observed,comparison),sources:['evidence/phase43-periodicity.json'],notes:['Baseline observations are only used in comparison, never generation','Traditional leap month half-split is school-dependent','Source genealogy of rule publications is not independently authenticated','Mismatch is evidence, not a failure to hide']};
   fs.mkdirSync('evidence',{recursive:true});fs.writeFileSync('evidence/phase48-independent-traversal.json',JSON.stringify(report,null,2)+'\n');
   console.log(JSON.stringify({status:report.status,primary:{count:primary.length,missing:report.primary.missingDates.length,unexpected:report.primary.unexpectedDates.length,fieldMismatches:report.primary.fieldMismatchCount},comparison:{count:comparison.length,missing:report.comparison.missingDates.length,unexpected:report.comparison.unexpectedDates.length,fieldMismatches:report.comparison.fieldMismatchCount}},null,2));
-  if(primary.length<400||comparison.length<400)process.exitCode=1;
+  if(primary.length!==446||comparison.length!==446||!report.hkoAdjudication.primary.exact||!report.hkoAdjudication.comparison.exact)process.exitCode=1;
 }
 main();
