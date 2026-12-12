@@ -1,6 +1,6 @@
 # Phase XLVII: independent-source adjudication (OPEN)
 
-Date: 2026-12-12. This phase is **not** yet a verified third-engine PASS.
+Date: 2026-12-12. **Current disposition: OPEN / PARTIAL.** Third-source natal execution, comparisons, Mars diagnosis, and provenance-capability audit passed their scoped tests. Independent mathematical derivation remains unproven and dynamic monthly Zi Wei replication remains blocked. Earlier sections below are preserved as dated historical checkpoints, not current status.
 
 ## Frozen baseline
 
@@ -25,9 +25,9 @@ Phase XLI: 1991-07-16 21:43 America/New_York, lunar 1991-6-5; primary apparent-s
 6. Only then compare dynamic monthly traversals. A third natal chart match alone does not replicate Phase XLIII's monthly pattern.
 7. Interpret Zi Wei within each documented school's symbolic vocabulary, not as verified forecasts; distinguish deterministic recurrences from statistical significance.
 
-**Status:** Source discovery and protocol recorded. No third-engine chart outputs have been run or accepted. Phase XLVII remains OPEN.
+**Historical checkpoint (superseded by later sections):** Source discovery and protocol were recorded before the third-engine execution. The subsequent natal execution and comparison are documented below. Phase XLVII remains OPEN for provenance and monthly replication.
 
-## First third-source execution (2026-12-12)
+## First third-source execution (2026-12-12; historical checkpoint)
 
 [Pinned engine execution evidence](../evidence/phase47-third-source.json) · [passing execution workflow](https://github.com/JonathanAkaJD/star/actions/runs/48954355970). Upstream commit `955ca0b028381212495b666284d2fd0ecb39a922` was checked out and executed as standard-library Python. All three runs produced 12 palaces and lunar 1991-6-5. Explicit apparent-solar clock 20:22 yielded Xu, life palace 丁酉; unadjusted civil clock 21:43 yielded Hai, life palace 丙申. Naively passing North Carolina longitude -78.8784 with civil time 21:43 instead yielded Chen, life palace 辛卯. **Cause located in source:** `four_pillars` applies `(longitude - 120.0)*4 + equation_of_time` minutes, using the China 120°E reference meridian. That is not a North Carolina local-time-zone correction; applying it to EDT produces a ~13-hour shift and an invalid cross-convention comparison. The two explicit clock cases remain valid as controlled hour inputs, but no normalized longitude result has yet been accepted. Source genealogy and full third-engine star-by-star reconciliation remain OPEN. This is an execution PASS, not an independent-algorithm adjudication PASS.
 
@@ -43,7 +43,7 @@ Phase XLI: 1991-07-16 21:43 America/New_York, lunar 1991-6-5; primary apparent-s
 - **Minor stars: one concrete positional disagreement in each chart.** Iztro places 火星 (Mars) at 未 for Xu and 申 for Hai; the third Python engine places 火星 at 申 for Xu and 酉 for Hai. This is a **one-branch offset** in both cases, not a naming difference. No other canonical minor-star placement is missing from the third engine's star list. The third-source-only 火星 occurrence at the next branch is the corresponding counterpart, not an additional star.
 - **Genealogy inspection:** pinned upstream `scripts/chart.py` imports Python standard-library modules only; it contains explicit native formulas for 命宫/身宫, 五虎遁 palace stems, 五行局, 紫微 placement and a ten-stem SIHUA table. There is no `iztro` reference or import in that file. Upstream README says it was checked against professional 文墨天机 software, which is a *validation dependency* and not proof of original derivation. The source's astronomy cites Meeus. Classification: **separately implemented, mathematical derivation independence unresolved**. A source-wide code genealogy and comparison of 火星 placement rules remain necessary.
 
-**Decision: Phase XLVII remains OPEN / PARTIAL.** We must resolve or explicitly attribute the 火星 placement offset to school rules or a bug before declaring full chart equivalence. The four-transformation subgate passes; minor-star equivalence does not.
+**Historical checkpoint (subsequently resolved):** At this stage the 火星 offset was outstanding. The later root-cause regression and counterfactual isolated it, and the natal discrepancy subgate subsequently closed. Phase XLVII remains OPEN for algorithm provenance and dynamic monthly replication.
 
 ## 火星 root-cause determination (2026-12-12)
 
