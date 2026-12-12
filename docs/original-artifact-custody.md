@@ -109,3 +109,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Original verified-palaces source, 2026-12-12
 
 **44/52 original recovered files preserved with exact blob verification; 8 pending.** Added `ziwei_verified_palaces.csv` with exact SHA `7ee6e7d6b9d3de137561a68dc83e8495a0f154cb`, preserving the original Xu/Hai chart comparison data.
+
+## Phase XXX configuration baseline exact recovery, 2026-12-12
+
+**45/52 original files preserved with verified exact Git blob SHA-1; 7 pending.** Added `ziwei_phase30_60_configuration_baseline.csv` with SHA `eb5b07ccac52b7d4b6f26743a58f0bc688d8f215`. Earlier reconstruction failures were due to spreadsheet parser coercion of integer-valued delay cells (e.g., `15` to `15.0`); restoring source integer formatting and CRLF yielded byte identity.
