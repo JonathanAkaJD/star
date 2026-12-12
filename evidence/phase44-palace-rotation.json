@@ -1,0 +1,1024 @@
+{
+  "phase": "XLIV",
+  "status": "PASS",
+  "sources": [
+    "evidence/phase41-canonical.json",
+    "evidence/phase43-periodicity.json"
+  ],
+  "method": {
+    "population": "Full monthly rows from 2017–2051 as archived in Phase XLIII",
+    "stageCondition": "Heavenly stems 壬→丁→癸; monthly palace target 10→2→7",
+    "counterfactual": "Apply each uniform mod-12 offset to monthly palace indices, holding stem sequence and dates fixed",
+    "scope": "Empirical engine-output constraint and rotational sensitivity, not a proof of iztro source-level implementation",
+    "caution": "A uniform index offset is a mathematical counterfactual, not necessarily a valid alternative natal chart. Apparent scarcity does not imply predictive significance."
+  },
+  "primary": {
+    "hour": 10,
+    "months": 446,
+    "stemIndexDistributions": [
+      {
+        "stem": "壬",
+        "total": 45,
+        "indices": [
+          {
+            "index": 0,
+            "count": 4
+          },
+          {
+            "index": 1,
+            "count": 4
+          },
+          {
+            "index": 2,
+            "count": 3
+          },
+          {
+            "index": 3,
+            "count": 4
+          },
+          {
+            "index": 4,
+            "count": 4
+          },
+          {
+            "index": 5,
+            "count": 3
+          },
+          {
+            "index": 6,
+            "count": 4
+          },
+          {
+            "index": 7,
+            "count": 4
+          },
+          {
+            "index": 8,
+            "count": 4
+          },
+          {
+            "index": 9,
+            "count": 4
+          },
+          {
+            "index": 10,
+            "count": 4
+          },
+          {
+            "index": 11,
+            "count": 3
+          }
+        ],
+        "targetIndex": 10,
+        "targetCount": 4
+      },
+      {
+        "stem": "丁",
+        "total": 44,
+        "indices": [
+          {
+            "index": 0,
+            "count": 3
+          },
+          {
+            "index": 1,
+            "count": 4
+          },
+          {
+            "index": 2,
+            "count": 3
+          },
+          {
+            "index": 3,
+            "count": 3
+          },
+          {
+            "index": 4,
+            "count": 4
+          },
+          {
+            "index": 5,
+            "count": 5
+          },
+          {
+            "index": 6,
+            "count": 4
+          },
+          {
+            "index": 7,
+            "count": 3
+          },
+          {
+            "index": 8,
+            "count": 3
+          },
+          {
+            "index": 9,
+            "count": 4
+          },
+          {
+            "index": 10,
+            "count": 3
+          },
+          {
+            "index": 11,
+            "count": 5
+          }
+        ],
+        "targetIndex": 2,
+        "targetCount": 3
+      },
+      {
+        "stem": "癸",
+        "total": 46,
+        "indices": [
+          {
+            "index": 0,
+            "count": 3
+          },
+          {
+            "index": 1,
+            "count": 5
+          },
+          {
+            "index": 2,
+            "count": 5
+          },
+          {
+            "index": 3,
+            "count": 3
+          },
+          {
+            "index": 4,
+            "count": 4
+          },
+          {
+            "index": 5,
+            "count": 4
+          },
+          {
+            "index": 6,
+            "count": 3
+          },
+          {
+            "index": 7,
+            "count": 4
+          },
+          {
+            "index": 8,
+            "count": 3
+          },
+          {
+            "index": 9,
+            "count": 4
+          },
+          {
+            "index": 10,
+            "count": 4
+          },
+          {
+            "index": 11,
+            "count": 4
+          }
+        ],
+        "targetIndex": 7,
+        "targetCount": 4
+      }
+    ],
+    "deterministicStemIndex": false,
+    "distinctPalacePatterns": 1715,
+    "mostCommonPatterns": [
+      {
+        "indices": [
+          6,
+          11,
+          5
+        ],
+        "all": 26,
+        "compact": 5
+      },
+      {
+        "indices": [
+          6,
+          11,
+          4
+        ],
+        "all": 24,
+        "compact": 5
+      },
+      {
+        "indices": [
+          4,
+          9,
+          2
+        ],
+        "all": 21,
+        "compact": 5
+      },
+      {
+        "indices": [
+          7,
+          11,
+          5
+        ],
+        "all": 34,
+        "compact": 4
+      },
+      {
+        "indices": [
+          7,
+          11,
+          4
+        ],
+        "all": 31,
+        "compact": 4
+      },
+      {
+        "indices": [
+          3,
+          8,
+          2
+        ],
+        "all": 22,
+        "compact": 4
+      },
+      {
+        "indices": [
+          8,
+          1,
+          7
+        ],
+        "all": 20,
+        "compact": 4
+      },
+      {
+        "indices": [
+          4,
+          8,
+          2
+        ],
+        "all": 17,
+        "compact": 4
+      },
+      {
+        "indices": [
+          9,
+          1,
+          7
+        ],
+        "all": 15,
+        "compact": 4
+      },
+      {
+        "indices": [
+          8,
+          11,
+          5
+        ],
+        "all": 26,
+        "compact": 3
+      },
+      {
+        "indices": [
+          10,
+          4,
+          10
+        ],
+        "all": 21,
+        "compact": 3
+      },
+      {
+        "indices": [
+          7,
+          10,
+          4
+        ],
+        "all": 21,
+        "compact": 3
+      }
+    ],
+    "targetPattern": {
+      "indices": [
+        10,
+        2,
+        7
+      ],
+      "all": 16,
+      "compact": 2
+    },
+    "rotationCounterfactuals": [
+      {
+        "shift": 0,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 16,
+        "compactExact": 2
+      },
+      {
+        "shift": 1,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 7,
+        "compactExact": 1
+      },
+      {
+        "shift": 2,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 14,
+        "compactExact": 2
+      },
+      {
+        "shift": 3,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 31,
+        "compactExact": 4
+      },
+      {
+        "shift": 4,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 11,
+        "compactExact": 2
+      },
+      {
+        "shift": 5,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 25,
+        "compactExact": 2
+      },
+      {
+        "shift": 6,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 7,
+        "compactExact": 2
+      },
+      {
+        "shift": 7,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 7,
+        "compactExact": 2
+      },
+      {
+        "shift": 8,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 7,
+        "compactExact": 1
+      },
+      {
+        "shift": 9,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 9,
+        "compactExact": 2
+      },
+      {
+        "shift": 10,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 19,
+        "compactExact": 2
+      },
+      {
+        "shift": 11,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 4,
+        "compactExact": 1
+      }
+    ],
+    "offsetsWithCompactMatches": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "targetStageFrequencies": [
+      {
+        "shift": 0,
+        "stageCounts": [
+          4,
+          3,
+          4
+        ]
+      },
+      {
+        "shift": 1,
+        "stageCounts": [
+          4,
+          4,
+          3
+        ]
+      },
+      {
+        "shift": 2,
+        "stageCounts": [
+          4,
+          3,
+          4
+        ]
+      },
+      {
+        "shift": 3,
+        "stageCounts": [
+          4,
+          5,
+          4
+        ]
+      },
+      {
+        "shift": 4,
+        "stageCounts": [
+          4,
+          3,
+          3
+        ]
+      },
+      {
+        "shift": 5,
+        "stageCounts": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "shift": 6,
+        "stageCounts": [
+          4,
+          3,
+          5
+        ]
+      },
+      {
+        "shift": 7,
+        "stageCounts": [
+          4,
+          3,
+          3
+        ]
+      },
+      {
+        "shift": 8,
+        "stageCounts": [
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "shift": 9,
+        "stageCounts": [
+          4,
+          5,
+          4
+        ]
+      },
+      {
+        "shift": 10,
+        "stageCounts": [
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "shift": 11,
+        "stageCounts": [
+          3,
+          3,
+          3
+        ]
+      }
+    ],
+    "interpretation": "Within this observed chart, each stem admits multiple monthly palace indices; stem sequence alone does not fix the target."
+  },
+  "comparison": {
+    "hour": 11,
+    "months": 446,
+    "stemIndexDistributions": [
+      {
+        "stem": "壬",
+        "total": 45,
+        "indices": [
+          {
+            "index": 0,
+            "count": 3
+          },
+          {
+            "index": 1,
+            "count": 4
+          },
+          {
+            "index": 2,
+            "count": 4
+          },
+          {
+            "index": 3,
+            "count": 3
+          },
+          {
+            "index": 4,
+            "count": 4
+          },
+          {
+            "index": 5,
+            "count": 4
+          },
+          {
+            "index": 6,
+            "count": 3
+          },
+          {
+            "index": 7,
+            "count": 4
+          },
+          {
+            "index": 8,
+            "count": 4
+          },
+          {
+            "index": 9,
+            "count": 4
+          },
+          {
+            "index": 10,
+            "count": 4
+          },
+          {
+            "index": 11,
+            "count": 4
+          }
+        ],
+        "targetIndex": 10,
+        "targetCount": 4
+      },
+      {
+        "stem": "丁",
+        "total": 44,
+        "indices": [
+          {
+            "index": 0,
+            "count": 5
+          },
+          {
+            "index": 1,
+            "count": 3
+          },
+          {
+            "index": 2,
+            "count": 4
+          },
+          {
+            "index": 3,
+            "count": 3
+          },
+          {
+            "index": 4,
+            "count": 3
+          },
+          {
+            "index": 5,
+            "count": 4
+          },
+          {
+            "index": 6,
+            "count": 5
+          },
+          {
+            "index": 7,
+            "count": 4
+          },
+          {
+            "index": 8,
+            "count": 3
+          },
+          {
+            "index": 9,
+            "count": 3
+          },
+          {
+            "index": 10,
+            "count": 4
+          },
+          {
+            "index": 11,
+            "count": 3
+          }
+        ],
+        "targetIndex": 2,
+        "targetCount": 4
+      },
+      {
+        "stem": "癸",
+        "total": 46,
+        "indices": [
+          {
+            "index": 0,
+            "count": 4
+          },
+          {
+            "index": 1,
+            "count": 3
+          },
+          {
+            "index": 2,
+            "count": 5
+          },
+          {
+            "index": 3,
+            "count": 5
+          },
+          {
+            "index": 4,
+            "count": 3
+          },
+          {
+            "index": 5,
+            "count": 4
+          },
+          {
+            "index": 6,
+            "count": 4
+          },
+          {
+            "index": 7,
+            "count": 3
+          },
+          {
+            "index": 8,
+            "count": 4
+          },
+          {
+            "index": 9,
+            "count": 3
+          },
+          {
+            "index": 10,
+            "count": 4
+          },
+          {
+            "index": 11,
+            "count": 4
+          }
+        ],
+        "targetIndex": 7,
+        "targetCount": 3
+      }
+    ],
+    "deterministicStemIndex": false,
+    "distinctPalacePatterns": 1715,
+    "mostCommonPatterns": [
+      {
+        "indices": [
+          7,
+          0,
+          6
+        ],
+        "all": 26,
+        "compact": 5
+      },
+      {
+        "indices": [
+          7,
+          0,
+          5
+        ],
+        "all": 24,
+        "compact": 5
+      },
+      {
+        "indices": [
+          5,
+          10,
+          3
+        ],
+        "all": 21,
+        "compact": 5
+      },
+      {
+        "indices": [
+          8,
+          0,
+          6
+        ],
+        "all": 34,
+        "compact": 4
+      },
+      {
+        "indices": [
+          8,
+          0,
+          5
+        ],
+        "all": 31,
+        "compact": 4
+      },
+      {
+        "indices": [
+          4,
+          9,
+          3
+        ],
+        "all": 22,
+        "compact": 4
+      },
+      {
+        "indices": [
+          9,
+          2,
+          8
+        ],
+        "all": 20,
+        "compact": 4
+      },
+      {
+        "indices": [
+          5,
+          9,
+          3
+        ],
+        "all": 17,
+        "compact": 4
+      },
+      {
+        "indices": [
+          10,
+          2,
+          8
+        ],
+        "all": 15,
+        "compact": 4
+      },
+      {
+        "indices": [
+          9,
+          0,
+          6
+        ],
+        "all": 26,
+        "compact": 3
+      },
+      {
+        "indices": [
+          11,
+          5,
+          11
+        ],
+        "all": 21,
+        "compact": 3
+      },
+      {
+        "indices": [
+          8,
+          11,
+          5
+        ],
+        "all": 21,
+        "compact": 3
+      }
+    ],
+    "targetPattern": {
+      "indices": [
+        10,
+        2,
+        7
+      ],
+      "all": 7,
+      "compact": 1
+    },
+    "rotationCounterfactuals": [
+      {
+        "shift": 0,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 7,
+        "compactExact": 1
+      },
+      {
+        "shift": 1,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 14,
+        "compactExact": 2
+      },
+      {
+        "shift": 2,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 31,
+        "compactExact": 4
+      },
+      {
+        "shift": 3,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 11,
+        "compactExact": 2
+      },
+      {
+        "shift": 4,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 25,
+        "compactExact": 2
+      },
+      {
+        "shift": 5,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 7,
+        "compactExact": 2
+      },
+      {
+        "shift": 6,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 7,
+        "compactExact": 2
+      },
+      {
+        "shift": 7,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 7,
+        "compactExact": 1
+      },
+      {
+        "shift": 8,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 9,
+        "compactExact": 2
+      },
+      {
+        "shift": 9,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 19,
+        "compactExact": 2
+      },
+      {
+        "shift": 10,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 4,
+        "compactExact": 1
+      },
+      {
+        "shift": 11,
+        "eligible": 14962,
+        "compactEligible": 289,
+        "exact": 16,
+        "compactExact": 2
+      }
+    ],
+    "offsetsWithCompactMatches": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "targetStageFrequencies": [
+      {
+        "shift": 0,
+        "stageCounts": [
+          4,
+          4,
+          3
+        ]
+      },
+      {
+        "shift": 1,
+        "stageCounts": [
+          4,
+          3,
+          4
+        ]
+      },
+      {
+        "shift": 2,
+        "stageCounts": [
+          4,
+          5,
+          4
+        ]
+      },
+      {
+        "shift": 3,
+        "stageCounts": [
+          4,
+          3,
+          3
+        ]
+      },
+      {
+        "shift": 4,
+        "stageCounts": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "shift": 5,
+        "stageCounts": [
+          4,
+          3,
+          5
+        ]
+      },
+      {
+        "shift": 6,
+        "stageCounts": [
+          4,
+          3,
+          3
+        ]
+      },
+      {
+        "shift": 7,
+        "stageCounts": [
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "shift": 8,
+        "stageCounts": [
+          4,
+          5,
+          4
+        ]
+      },
+      {
+        "shift": 9,
+        "stageCounts": [
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "shift": 10,
+        "stageCounts": [
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "shift": 11,
+        "stageCounts": [
+          4,
+          3,
+          4
+        ]
+      }
+    ],
+    "interpretation": "Within this observed chart, each stem admits multiple monthly palace indices; stem sequence alone does not fix the target."
+  },
+  "reconciliation": {
+    "primary": {
+      "allEligibleExact": 23,
+      "stemRestrictedExact": 16,
+      "excludedByStemFilter": 7
+    },
+    "comparison": {
+      "allEligibleExact": 12,
+      "stemRestrictedExact": 7,
+      "excludedByStemFilter": 5
+    },
+    "explanation": "Phase XLIII exact triples are counted by stage and palace index regardless of heavenly-stem sequence. Phase XLIV conditions on 壬→丁→癸, a narrower population. The two all-duration counts must not be asserted equal. Compact exact counts are cross-checked separately."
+  },
+  "checks": {
+    "canonical": true,
+    "stemSubsetPrimary": true,
+    "stemSubsetComparison": true,
+    "rotationInvariantPopulation": true,
+    "targetConsistency": true,
+    "patternAccounting": true
+  }
+}
