@@ -1,0 +1,117 @@
+{
+  "phase": "XXXIV",
+  "source": "evidence/phase33-convergence.json",
+  "scope": "64 iztro monthly period records (including split leap periods), 2027-2031",
+  "method": "Full-population descriptive baseline; no independent null model, therefore no p-value or statistical significance claim.",
+  "total": 64,
+  "circuitDMonths": 26,
+  "circuitDWithOtherCircuit": 26,
+  "conditionalCoactivationRate": 1,
+  "otherCircuitActivationCountDistribution": {
+    "0": 13,
+    "1": 45,
+    "2": 6
+  },
+  "byStem": {
+    "壬": {
+      "count": 7,
+      "signatures": {
+        "B3+D3": 7
+      }
+    },
+    "癸": {
+      "count": 7,
+      "signatures": {
+        "A1+D2": 7
+      }
+    },
+    "甲": {
+      "count": 6,
+      "signatures": {
+        "A3": 6
+      }
+    },
+    "乙": {
+      "count": 6,
+      "signatures": {
+        "none": 6
+      }
+    },
+    "丙": {
+      "count": 6,
+      "signatures": {
+        "C1": 6
+      }
+    },
+    "丁": {
+      "count": 6,
+      "signatures": {
+        "C3+D1": 6
+      }
+    },
+    "戊": {
+      "count": 7,
+      "signatures": {
+        "B2": 7
+      }
+    },
+    "己": {
+      "count": 7,
+      "signatures": {
+        "none": 7
+      }
+    },
+    "庚": {
+      "count": 6,
+      "signatures": {
+        "C2+D2": 6
+      }
+    },
+    "辛": {
+      "count": 6,
+      "signatures": {
+        "A2+B1": 6
+      }
+    }
+  },
+  "milestones": [
+    {
+      "date": "2027-02-06",
+      "stem": "壬",
+      "signature": "B3+D3",
+      "lifeIndex": 10
+    },
+    {
+      "date": "2028-04-25",
+      "stem": "丁",
+      "signature": "C3+D1",
+      "lifeIndex": 2
+    },
+    {
+      "date": "2029-09-08",
+      "stem": "癸",
+      "signature": "A1+D2",
+      "lifeIndex": 7
+    },
+    {
+      "date": "2031-01-23",
+      "stem": "庚",
+      "signature": "C2+D2",
+      "lifeIndex": 2
+    },
+    {
+      "date": "2030-10-27",
+      "stem": "丁",
+      "signature": "C3+D1",
+      "lifeIndex": 10
+    }
+  ],
+  "checks": {
+    "source64": true,
+    "allDCoactivate": true,
+    "stemDeterminism": true,
+    "allMilestonesCoactivate": true
+  },
+  "status": "PASS",
+  "interpretation": "D coactivation is invariant within the observed dataset and is determined by stem-based mutation mapping. It is not an exceptional distinguishing feature of the three traversals. Test Life-centered positions and sequence against an explicitly specified null model separately."
+}
