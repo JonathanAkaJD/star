@@ -80,6 +80,12 @@ This is the cumulative **about-me journal**. Append dated discoveries here and u
 
 **Evidence:** [Lineage borrowing comparison](ziwei-borrowing-lineage-comparison.md).
 
+## 2026-12-12 | Recovered fuller auxiliary-star evidence
+
+**Finding:** The repository's recovered original `ziwei_verified_palaces.csv` contains twelve Xu and twelve Hai rows with major, minor and auxiliary stars. Expanded the four empty-major-star palace comparisons to include resident and opposite auxiliary stars. This is a recovery of already archived evidence, **not** newly established full-engine equivalence.
+
+**Evidence:** [Expanded auxiliary audit](ziwei-expanded-auxiliary-audit.md), [original palace CSV](../original-artifacts/ziwei_verified_palaces.csv).
+
 ## Next personal research questions
 
 1. Catalogue the Kushi guidebook edition and, separately, check whether any other Kushi primary source presents an expanded third-number method.
