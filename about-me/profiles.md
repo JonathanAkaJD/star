@@ -15,7 +15,7 @@
 
 - **Year/principal number: 9 Fire**, computed from 1991 as digit sum 20 → 2; 11 − 2 = **9**. July 16 is after the solar-year transition.
 - **Month/character number: 9 Purple Fire, source-confirmed against Kushi's 1991 table**. Figure 10, printed p. 32, lists July 7–August 6, 1991 as 9 Purple Fire. See https://www.baytallaah.com/bookspdf/39.pdf#page=32 . This establishes the year/month pairing as **9–9 Fire**; the exact bibliographic edition can still be catalogued.
-- **Third/energetic number: NOT ESTABLISHED**. First identify which school and calculation Kushi actually described.
+- **Third fixed natal number: NOT REQUIRED by the personal-profile method in the consulted Kushi guidebook.** Kushi describes the year number as primary, season as secondary, and month number as a third *influence*, not a third distinct birth number. [Primary-source adjudication](kushi-third-number-investigation.md).
 
 [Working traditional synthesis](../docs/tradition-synthesis.md)
 
