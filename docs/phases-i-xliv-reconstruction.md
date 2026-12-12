@@ -31,6 +31,10 @@ The **un-numbered early Zi Wei artifacts** recovered in the current project esta
 
 These file counts document recoverable work, **not independent verification of every derived row**.
 
+## Pre-XXII computational lineage
+
+The 18 recovered unnumbered foundational datasets have now been individually catalogued by original filename, schema, row count and logical role. The nested execution audit also explains the original offline engine verification limitation. See [precision pre-XXII lineage](precision-pre22-lineage.md). This is not evidence for the exact original numbering of Phases I–XXI.
+
 ## Phase XXII [A]: Life-centered edge activations
 
 Artifacts: `ziwei_2027_phase22_edge_activations.csv` (10 rows), `ziwei_2027_phase22_monthly_summary.csv` (12 rows).
