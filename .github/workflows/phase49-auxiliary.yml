@@ -1,0 +1,27 @@
+name: Phase XLIX full auxiliary equivalence
+on:
+  push:
+    paths:
+      - 'scripts/phase49-auxiliary-equivalence.mjs'
+      - '.github/workflows/phase49-auxiliary.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts iztro@2.6.5
+      - name: Compare complete natal star arrays
+        run: node scripts/phase49-auxiliary-equivalence.mjs
+      - name: Preserve discrepancy report even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase49-auxiliary-equivalence
+          path: evidence/phase49-auxiliary-equivalence.json
+          if-no-files-found: warn
