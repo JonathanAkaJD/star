@@ -1,0 +1,11 @@
+month,start,end,monthly_life,circuit,circuit_type,edge_source,edge_target,edge_star,edge_role,monthly_transformation,match_type,hua_ji
+1,2027-2-6,2027-3-7,田宅,C,Quan,田宅,命宫,武曲,outgoing,忌,cross,True
+1,2027-2-6,2027-3-7,田宅,D,Ke,疾厄,命宫,左辅,third-edge,科,exact,False
+2,2027-3-8,2027-4-6,官禄,A,Lu,财帛,官禄,破军,incoming,禄,exact,False
+2,2027-3-8,2027-4-6,官禄,A,Lu,官禄,子女,巨门,outgoing,权,cross,False
+2,2027-3-8,2027-4-6,官禄,B,Quan,父母,疾厄,太阴,third-edge,科,cross,False
+5,2027-6-5,2027-7-3,疾厄,D,Ke,命宫,田宅,天机,third-edge,权,cross,False
+6,2027-7-4,2027-8-1,财帛,A,Lu,官禄,子女,巨门,third-edge,忌,cross,True
+9,2027-9-30,2027-10-28,兄弟,C,Quan,田宅,命宫,武曲,third-edge,权,exact,False
+9,2027-9-30,2027-10-28,兄弟,C,Quan,命宫,兄弟,天同,incoming,忌,cross,True
+11,2027-11-28,2027-12-27,父母,B,Quan,疾厄,官禄,紫微,third-edge,权,exact,False
