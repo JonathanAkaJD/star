@@ -89,3 +89,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Cross-year and verification audit checkpoint, 2026-12-12
 
 **39/52 original ZIP files deposited and verified by exact Git blob SHA-1; 13 remain.** Added `ziwei_2028_phase28_cross_year_exact_traversals.csv` (`18702d88832e8998cf1c18dea30dfc0604aa6b18`), `ziwei_monthly_2026_2027_verified.csv` (`59eba4a4192717f238d8e8a0bd7d850a44bc7458`), and `ziwei_phase32_execution_audit.csv` (`8bcddb84e3b8a3561c14f2f294dbf8cb7e13ad76`). The last is preserved with its historical blocked-engine audit state, not retrospectively altered. A retry of `ziwei_phase30_60_configuration_baseline.csv` failed exact hash verification and its attempted upload was removed; it remains pending. Repository privacy and release status unchanged.
+
+## Recovered original circuit-state values, 2026-12-12
+
+**40/52 originals now committed with matching Git blob SHA-1; 12 remain.** `ziwei_2027_four_layer_life_centered_activation.csv` was recovered byte-for-byte (`6bdab88ef05f0836bd39b58b9626841adfadb439`). The parsed spreadsheet had silently replaced original literal `None` circuit-state values with empty cells. Restoring those values and CRLF endings yielded the exact archived blob hash. The original was uploaded and fetched for verification; no mismatching copy remains.
