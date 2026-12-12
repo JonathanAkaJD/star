@@ -8,7 +8,8 @@ Star began with a question about Michio Kushi's birthday mathematics. The goal i
 
 ## Read in this order
 
-1. [My calculated profiles](profiles.md): birth conventions, Nine Star Ki, numerology, Chinese and Western traditions.
+1. [My cross-tradition personal synthesis](personal-synthesis-illuminating-investigator.md): how Fire 9/9, Life Path 7, Cancer, Metal Goat and Zi Wei offer distinct lenses on understanding, expression and what I build.
+2. [My calculated profiles](profiles.md): birth conventions, Nine Star Ki, numerology, Chinese and Western traditions.
 2. [What the traditions say about me](interpretations.md): readable symbolic themes, similarities, differences and time markers.
 3. [Kushi's third-number question resolved](kushi-third-number-investigation.md): what his actual book does and does not calculate.
 4. [My full Zi Wei natal chart](ziwei-natal-reading.md): all twelve palaces, Xu/Hai differences and interpretive limits.
