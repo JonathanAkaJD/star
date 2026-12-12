@@ -26,3 +26,5 @@ This is the **human-facing companion** to Star's technical archive: what each sy
 - Technical work stays in `audit/`, `evidence/`, and `docs/`. This directory is the readable personal index.
 
 See [original research question](../docs/research-charter.md), [existing synthesis](../docs/tradition-synthesis.md), and [canonical birth record](../evidence/phase41-canonical.json).
+
+- [Zhongzhou whole-system reading and verification gates](ziwei-zhongzhou-whole-system-reading.md): all four empty-major-star palaces, auxiliary modifiers, separate transformation and dignity audits.
