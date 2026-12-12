@@ -50,6 +50,12 @@ This is the cumulative **about-me journal**. Append dated discoveries here and u
 
 **Evidence:** [Birth-year transformation map](ziwei-birth-transformations.md), [third-source observations](../evidence/phase47-third-source.json).
 
+## 2026-12-12 | Life Palace network and birth-hour sensitivity
+
+**Finding:** Under Xu, the Life Palace 酉 connects to Career 丑, Wealth 巳 and External World 卯; under Hai, Life 申 connects to Career 子, Wealth 辰 and External World 寅. These are geometrically verified trines/opposition and produce different symbolic groupings.
+
+**Evidence:** [Four-palace structural reading](ziwei-life-trines-opposition.md), [natal placement adjudication](../evidence/phase47-palace-adjudication.json).
+
 ## Next personal research questions
 
 1. Catalogue the Kushi guidebook edition and, separately, check whether any other Kushi primary source presents an expanded third-number method.
