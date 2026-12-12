@@ -1,0 +1,11 @@
+Phase XXXII exact engine execution
+
+In a network-enabled Node.js environment:
+  npm install iztro@2.6.5
+  node ziwei_phase32_engine_runner.mjs
+
+Keep ziwei_phase31_dated_lunar_calendar_2027_2031.csv in the same directory.
+Outputs ziwei_phase32_engine_results.json with all 62 month records, 2027 control, discrepancy list, candidate results and overall pass/fail.
+
+This runner is UNEXECUTED here because the package is unavailable and npm DNS fails (EAI_AGAIN).
+The 2027 control is required to pass. A pass requires all three candidate traversals to pass. Leap months are queried using representative dates within each actual lunar month.
