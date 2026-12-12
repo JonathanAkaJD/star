@@ -1,0 +1,10 @@
+candidate,step,date,lunar_sequence,stem_from_reconstruction,life_from_reconstruction,star,transformation,engine_verified,status
+1,first,2027-02-06,1,壬,Property,左輔,科,True,2027 archived monthly chart matches
+1,second,2028-04-25,16,丁,Health,天機,科,False,UNVERIFIED: 2028-2031 chart-engine output unavailable
+1,third,2029-09-08,33,癸,Life,太陰,科,False,UNVERIFIED: 2028-2031 chart-engine output unavailable
+2,first,2027-02-06,1,壬,Property,左輔,科,True,2027 archived monthly chart matches
+2,second,2028-04-25,16,丁,Health,天機,科,False,UNVERIFIED: 2028-2031 chart-engine output unavailable
+2,third,2031-01-23,50,庚,Health,太陰,科,False,UNVERIFIED: 2028-2031 chart-engine output unavailable
+3,first,2027-02-06,1,壬,Property,左輔,科,True,2027 archived monthly chart matches
+3,second,2030-10-27,47,丁,Property,天機,科,False,UNVERIFIED: 2028-2031 chart-engine output unavailable
+3,third,2031-01-23,50,庚,Health,太陰,科,False,UNVERIFIED: 2028-2031 chart-engine output unavailable
