@@ -1,6 +1,52 @@
 {
   "phase": "XLVIII",
-  "status": "RESEARCH_COMPARISON_NOT_INDEPENDENCE_PROOF",
+  "status": "HKO_CALENDAR_ADJUDICATED_RULE_COMPARISON",
+  "hkoAdjudication": {
+    "authority": "Hong Kong Observatory",
+    "sourceTables": [
+      "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2018e.pdf",
+      "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf",
+      "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2030e.pdf"
+    ],
+    "boundaries": [
+      {
+        "icu": "2018-11-07",
+        "official": "2018-11-08",
+        "year": 2018,
+        "month": 10
+      },
+      {
+        "icu": "2027-02-07",
+        "official": "2027-02-06",
+        "year": 2027,
+        "month": 1
+      },
+      {
+        "icu": "2030-02-02",
+        "official": "2030-02-03",
+        "year": 2030,
+        "month": 1
+      }
+    ],
+    "primary": {
+      "baselineCount": 446,
+      "independentCount": 446,
+      "missingDates": [],
+      "unexpectedDates": [],
+      "fieldMismatchCount": 0,
+      "fieldMismatches": [],
+      "exact": true
+    },
+    "comparison": {
+      "baselineCount": 446,
+      "independentCount": 446,
+      "missingDates": [],
+      "unexpectedDates": [],
+      "fieldMismatchCount": 0,
+      "fieldMismatches": [],
+      "exact": true
+    }
+  },
   "method": "Traditional Dou Jun + Five Tiger stem + ICU Chinese calendar; separate source citations in docs",
   "primary": {
     "baselineCount": 446,
