@@ -117,3 +117,7 @@ Expanded all four Xu/Hai empty-major-star readings using Phase XLIX verified aux
 ## 2026-12-12 | Public visibility and private closeness
 
 **Finding:** Prior accounts of expressive leadership and group performances contrast with personal recollections of Grandma Fitty White, nuanced reflections on a former fiancée, and the desire for personal continuity. Fire 9's expression vocabulary, Cancer's emotional-memory vocabulary, and the Zi Wei Xu Spouse/Friends/Inner Life distinctions provide **different questions**, not a single confirmed trait. **Key distinction:** being seen, admired, accompanied and understood are not interchangeable. Avoid inferred attachment diagnoses or relationship predictions. [Full chapter](public-private-trust-and-closeness.md).
+
+## 2026-12-12 | Inheritance, preservation and passing forward
+
+**Finding:** Family history (being raised by aunt and uncle; stories of Grandma Fitty White), guardianship of Theo, and the recurring continuity-oriented designs of HEIRLOOM, EPOCH, STRATA and KonnectKnowledge give specific material for comparing the Zi Wei **Parents (太阳化权)**, **Property (文昌化忌)** and **Children/Creative Output (巨门化禄)** domains under Xu. The meaningful distinction is **what was received, what is maintained, and what is passed forward**. This is a symbolic comparison with self-reported life history, not a prediction or a claim that biological parentage exhausts the Parents palace. [Full chapter](family-guardianship-legacy.md).
