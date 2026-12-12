@@ -1,0 +1,271 @@
+{
+  "phase": "XLVII",
+  "status": "ROOT_CAUSE_IDENTIFIED",
+  "source": {
+    "iztro": "https://github.com/SylarLong/iztro/blob/main/src/star/location.ts",
+    "third": "https://github.com/TheCrazyAnt/bazi-ziwei/blob/955ca0b028381212495b666284d2fd0ecb39a922/scripts/chart.py"
+  },
+  "traditionalMnemonic": "亥卯未人酉戌房",
+  "finding": "Third engine uses 火星 starting index 10 (戌) for 亥卯未 group; iztro uses index 9 (酉), consistent with its documented mnemonic. Other three year groups agree.",
+  "classification": "Third-source starting-table defect relative to documented mnemonic; no hour-index or school-rule difference demonstrated",
+  "controls": {
+    "totalYearGroupHourCombinations": 48,
+    "agreements": 36,
+    "disagreements": 12,
+    "disagreementGroup": "亥卯未",
+    "xu": {
+      "iztroBranch": "未",
+      "thirdBranch": "申"
+    },
+    "hai": {
+      "iztroBranch": "申",
+      "thirdBranch": "酉"
+    }
+  },
+  "limitations": [
+    "This checks the specific 火星 starting table and all 12 hour indices across four year groups; not a general validation of every traditional rule.",
+    "Source authors may document an alternative school rule later; no such justification has been identified in examined code."
+  ],
+  "cases": {
+    "寅午戌:0": {
+      "iztro": 1,
+      "third": 1,
+      "agree": true
+    },
+    "寅午戌:1": {
+      "iztro": 2,
+      "third": 2,
+      "agree": true
+    },
+    "寅午戌:2": {
+      "iztro": 3,
+      "third": 3,
+      "agree": true
+    },
+    "寅午戌:3": {
+      "iztro": 4,
+      "third": 4,
+      "agree": true
+    },
+    "寅午戌:4": {
+      "iztro": 5,
+      "third": 5,
+      "agree": true
+    },
+    "寅午戌:5": {
+      "iztro": 6,
+      "third": 6,
+      "agree": true
+    },
+    "寅午戌:6": {
+      "iztro": 7,
+      "third": 7,
+      "agree": true
+    },
+    "寅午戌:7": {
+      "iztro": 8,
+      "third": 8,
+      "agree": true
+    },
+    "寅午戌:8": {
+      "iztro": 9,
+      "third": 9,
+      "agree": true
+    },
+    "寅午戌:9": {
+      "iztro": 10,
+      "third": 10,
+      "agree": true
+    },
+    "寅午戌:10": {
+      "iztro": 11,
+      "third": 11,
+      "agree": true
+    },
+    "寅午戌:11": {
+      "iztro": 0,
+      "third": 0,
+      "agree": true
+    },
+    "申子辰:0": {
+      "iztro": 2,
+      "third": 2,
+      "agree": true
+    },
+    "申子辰:1": {
+      "iztro": 3,
+      "third": 3,
+      "agree": true
+    },
+    "申子辰:2": {
+      "iztro": 4,
+      "third": 4,
+      "agree": true
+    },
+    "申子辰:3": {
+      "iztro": 5,
+      "third": 5,
+      "agree": true
+    },
+    "申子辰:4": {
+      "iztro": 6,
+      "third": 6,
+      "agree": true
+    },
+    "申子辰:5": {
+      "iztro": 7,
+      "third": 7,
+      "agree": true
+    },
+    "申子辰:6": {
+      "iztro": 8,
+      "third": 8,
+      "agree": true
+    },
+    "申子辰:7": {
+      "iztro": 9,
+      "third": 9,
+      "agree": true
+    },
+    "申子辰:8": {
+      "iztro": 10,
+      "third": 10,
+      "agree": true
+    },
+    "申子辰:9": {
+      "iztro": 11,
+      "third": 11,
+      "agree": true
+    },
+    "申子辰:10": {
+      "iztro": 0,
+      "third": 0,
+      "agree": true
+    },
+    "申子辰:11": {
+      "iztro": 1,
+      "third": 1,
+      "agree": true
+    },
+    "巳酉丑:0": {
+      "iztro": 3,
+      "third": 3,
+      "agree": true
+    },
+    "巳酉丑:1": {
+      "iztro": 4,
+      "third": 4,
+      "agree": true
+    },
+    "巳酉丑:2": {
+      "iztro": 5,
+      "third": 5,
+      "agree": true
+    },
+    "巳酉丑:3": {
+      "iztro": 6,
+      "third": 6,
+      "agree": true
+    },
+    "巳酉丑:4": {
+      "iztro": 7,
+      "third": 7,
+      "agree": true
+    },
+    "巳酉丑:5": {
+      "iztro": 8,
+      "third": 8,
+      "agree": true
+    },
+    "巳酉丑:6": {
+      "iztro": 9,
+      "third": 9,
+      "agree": true
+    },
+    "巳酉丑:7": {
+      "iztro": 10,
+      "third": 10,
+      "agree": true
+    },
+    "巳酉丑:8": {
+      "iztro": 11,
+      "third": 11,
+      "agree": true
+    },
+    "巳酉丑:9": {
+      "iztro": 0,
+      "third": 0,
+      "agree": true
+    },
+    "巳酉丑:10": {
+      "iztro": 1,
+      "third": 1,
+      "agree": true
+    },
+    "巳酉丑:11": {
+      "iztro": 2,
+      "third": 2,
+      "agree": true
+    },
+    "亥卯未:0": {
+      "iztro": 9,
+      "third": 10,
+      "agree": false
+    },
+    "亥卯未:1": {
+      "iztro": 10,
+      "third": 11,
+      "agree": false
+    },
+    "亥卯未:2": {
+      "iztro": 11,
+      "third": 0,
+      "agree": false
+    },
+    "亥卯未:3": {
+      "iztro": 0,
+      "third": 1,
+      "agree": false
+    },
+    "亥卯未:4": {
+      "iztro": 1,
+      "third": 2,
+      "agree": false
+    },
+    "亥卯未:5": {
+      "iztro": 2,
+      "third": 3,
+      "agree": false
+    },
+    "亥卯未:6": {
+      "iztro": 3,
+      "third": 4,
+      "agree": false
+    },
+    "亥卯未:7": {
+      "iztro": 4,
+      "third": 5,
+      "agree": false
+    },
+    "亥卯未:8": {
+      "iztro": 5,
+      "third": 6,
+      "agree": false
+    },
+    "亥卯未:9": {
+      "iztro": 6,
+      "third": 7,
+      "agree": false
+    },
+    "亥卯未:10": {
+      "iztro": 7,
+      "third": 8,
+      "agree": false
+    },
+    "亥卯未:11": {
+      "iztro": 8,
+      "third": 9,
+      "agree": false
+    }
+  }
+}
