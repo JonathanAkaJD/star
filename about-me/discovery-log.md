@@ -141,3 +141,7 @@ Expanded all four Xu/Hai empty-major-star readings using Phase XLIX verified aux
 ## 2026-12-12 | Autonomy and belonging are not opposites
 
 **Finding:** The primary Xu Zi Wei **Life 武曲·七杀** and **Partnership 天相** domains provide different symbolic languages for decisive self-direction and reciprocity. The provisional BaZi **Peer**, **Officer** and **Resource** relations offer a separate lens on equals, commitments and support. Lived examples from the founding team, Kevin's constructive challenge, and the subject's preference for modular collaboration suggest **connection without erasure of individuality**. Distinguish self-direction from self-sufficiency; do not infer attachment style or predict partners. [Full chapter](independence-interdependence-connection.md).
+
+## 2026-12-12 | Change without erasure: reversible ambition
+
+**Finding:** The primary Xu Zi Wei **Life 武曲·七杀** and **Career 紫微·破军** motifs of decisive change are usefully contrasted with the subject's explicit **alignment-before-blame**, **adjustments rather than reflexive corrections**, modular interoperability, version retention and provenance principles. The Xu/Hai invariant **Property 文昌化忌** supplies a distinct foundations/documentation question. The synthesized phrase **reversible ambition** describes bold transformation with memory, traceability and options for recovery; it is not a traditional astrological term. [Full chapter](change-continuity-reversible-ambition.md).
