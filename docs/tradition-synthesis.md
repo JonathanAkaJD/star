@@ -28,8 +28,8 @@ Birth date **July 16, 1991** is safely after the annual solar-year transition ne
 An additional recovery of earlier project discussion identified important systems omitted from the first documentation pass. These are **historical working results**, not newly recalculated or independently reverified in this commit:
 
 - **BaZi / Four Pillars:** 辛未 (year) · 乙未 (month) · 丁亥 (day) · 庚戌 (hour). This uses the Xu-hour convention; reconcile solar terms, day boundary, and calculation engine before declaring canonical.
-- **Western natal astrology:** Cancer Sun, **Libra Moon**, **Aquarius Ascendant**, with **Jupiter near the Descendant**. The Moon, Ascendant and Jupiter details were omitted from the initial archive; recover exact ephemeris, house system, coordinates and orb before treating them as verified.
-- **Vedic astrology:** **Virgo/Hasta Moon** and a working **Jupiter/Jupiter period through approximately August 2027**. Verify sidereal ayanamsa, dasha system, birth time and dates against an explicit calculation.
+- **Western natal astrology:** Cancer Sun, **Libra Moon**, **Aquarius Ascendant**, with **Jupiter 17°38′ Leo near the Descendant**. The Moon, Ascendant and Jupiter details were omitted from the initial archive; recover exact ephemeris, house system, coordinates and orb before treating them as verified.
+- **Vedic astrology:** **Virgo/Hasta Moon, Capricorn Ascendant**, and a working **Jupiter/Jupiter period approximately July 2025–August 2027**. Verify sidereal ayanamsa, dasha system, birth time and dates against an explicit calculation.
 - **Zi Wei Dou Shu:** Xu-hour working chart and Hai-hour sensitivity are documented separately.
 
 These are meaningful additions to the research scope. The first pass's four-system table was incomplete. Do not infer that the Western tropical Libra Moon and Vedic sidereal Virgo/Hasta Moon conflict; they use different zodiac conventions, and both still need source-level reconciliation.
