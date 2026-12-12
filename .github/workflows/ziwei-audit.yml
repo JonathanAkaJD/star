@@ -1,0 +1,33 @@
+name: Zi Wei dual-engine audit
+on:
+  push:
+    paths:
+      - '.github/workflows/ziwei-audit.yml'
+      - 'audit/**'
+  workflow_dispatch:
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install iztro
+        run: npm install --no-save iztro
+      - name: Run iztro charts
+        run: node audit/run.mjs
+      - name: Install x-iztro
+        run: python -m pip install x-iztro
+      - name: Run x-iztro charts
+        run: python audit/run.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ziwei-results
+          path: results/
