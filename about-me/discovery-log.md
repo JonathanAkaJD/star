@@ -109,3 +109,7 @@ Expanded all four Xu/Hai empty-major-star readings using Phase XLIX verified aux
 ## 2026-12-12 | Kushi's childhood and adult influences in lived context
 
 **Finding:** Kushi's birth-month and birth-year influences are both **9 Fire** for this birth, so his framework does not suggest a change from one numbered element in childhood to another in adulthood. It invites a question of **continuity of symbolic motif across changing life responsibilities**. Adult examples from KonnectServ, KSMART and Star support a grounded comparison with inquiry and expression; childhood behavioral details remain undocumented. Summer is a separate seasonal influence, not a third number. [Personal life-stage reading](kushi-life-stages-personal-reading.md).
+
+## 2026-12-12 | Relationships and collaboration, grounded in known stories
+
+**Finding:** The most individualized comparison of Fire 9 with lived history is not a generic claim of charisma: it is **making a shared direction visible while preserving complementary expertise**. Founding-team roles, Kevin's constructive challenge, the alignment-before-blame doctrine, and collective performance offer distinct examples. The primary Xu Zi Wei Friends palace (文曲化科、天钺, opposite 天同·天梁 and modifiers) supplies a traditional lens of intellectual support alongside discernment/friction. Alternative Hai palace readings remain distinct. **No partner compatibility claim is made.** [Full personal exploration](relationships-collaboration-fire9.md).
