@@ -1,0 +1,469 @@
+{
+  "phase": "XLVII",
+  "status": "EXECUTED_REVIEW_REQUIRED",
+  "source": {
+    "repository": "https://github.com/TheCrazyAnt/bazi-ziwei",
+    "pinnedCommit": "955ca0b028381212495b666284d2fd0ecb39a922",
+    "implementation": "Python standard library; source genealogy still requires manual inspection",
+    "claimedRules": "Meeus astronomical approximation and traditional Zi Wei placement tables, per upstream source"
+  },
+  "canonical": {
+    "lunar": "1991-6-5",
+    "primaryHourIndex": 10,
+    "comparisonHourIndex": 11
+  },
+  "results": {
+    "xuApparentSolar": {
+      "input": {
+        "clock": "1991-07-16 20:22",
+        "longitude": null
+      },
+      "lunar": {
+        "year": 1991,
+        "month": 6,
+        "day": 5,
+        "leap": false,
+        "text": "农历1991年6月5日 戌时"
+      },
+      "ming": "丁酉",
+      "body": "巳",
+      "bureau": "火六局",
+      "birthTransformations": {
+        "巨门": "禄",
+        "太阳": "权",
+        "文曲": "科",
+        "文昌": "忌"
+      },
+      "palaces": [
+        {
+          "name": "田宅",
+          "stemBranch": "庚子",
+          "stars": [
+            "天机",
+            "文昌"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "官禄",
+          "stemBranch": "辛丑",
+          "stars": [
+            "紫微",
+            "破军",
+            "地空"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "交友",
+          "stemBranch": "庚寅",
+          "stars": [
+            "天钺",
+            "文曲"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "迁移",
+          "stemBranch": "辛卯",
+          "stars": [
+            "天府"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "疾厄",
+          "stemBranch": "壬辰",
+          "stars": [
+            "太阴"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "财帛",
+          "stemBranch": "癸巳",
+          "stars": [
+            "廉贞",
+            "贪狼",
+            "天马",
+            "右弼"
+          ],
+          "life": false,
+          "body": true
+        },
+        {
+          "name": "子女",
+          "stemBranch": "甲午",
+          "stars": [
+            "巨门",
+            "天魁"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "夫妻",
+          "stemBranch": "乙未",
+          "stars": [
+            "天相"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "兄弟",
+          "stemBranch": "丙申",
+          "stars": [
+            "天同",
+            "天梁",
+            "陀罗",
+            "火星",
+            "铃星"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "命宫",
+          "stemBranch": "丁酉",
+          "stars": [
+            "武曲",
+            "七杀",
+            "禄存",
+            "左辅",
+            "地劫"
+          ],
+          "life": true,
+          "body": false
+        },
+        {
+          "name": "父母",
+          "stemBranch": "戊戌",
+          "stars": [
+            "太阳",
+            "擎羊"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "福德",
+          "stemBranch": "己亥",
+          "stars": [],
+          "life": false,
+          "body": false
+        }
+      ]
+    },
+    "haiCivil": {
+      "input": {
+        "clock": "1991-07-16 21:43",
+        "longitude": null
+      },
+      "lunar": {
+        "year": 1991,
+        "month": 6,
+        "day": 5,
+        "leap": false,
+        "text": "农历1991年6月5日 亥时"
+      },
+      "ming": "丙申",
+      "body": "午",
+      "bureau": "火六局",
+      "birthTransformations": {
+        "巨门": "禄",
+        "太阳": "权",
+        "文曲": "科",
+        "文昌": "忌"
+      },
+      "palaces": [
+        {
+          "name": "官禄",
+          "stemBranch": "庚子",
+          "stars": [
+            "天机",
+            "地空"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "交友",
+          "stemBranch": "辛丑",
+          "stars": [
+            "紫微",
+            "破军"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "迁移",
+          "stemBranch": "庚寅",
+          "stars": [
+            "天钺"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "疾厄",
+          "stemBranch": "辛卯",
+          "stars": [
+            "天府",
+            "文曲"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "财帛",
+          "stemBranch": "壬辰",
+          "stars": [
+            "太阴"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "子女",
+          "stemBranch": "癸巳",
+          "stars": [
+            "廉贞",
+            "贪狼",
+            "天马",
+            "右弼"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "夫妻",
+          "stemBranch": "甲午",
+          "stars": [
+            "巨门",
+            "天魁"
+          ],
+          "life": false,
+          "body": true
+        },
+        {
+          "name": "兄弟",
+          "stemBranch": "乙未",
+          "stars": [
+            "天相"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "命宫",
+          "stemBranch": "丙申",
+          "stars": [
+            "天同",
+            "天梁",
+            "陀罗"
+          ],
+          "life": true,
+          "body": false
+        },
+        {
+          "name": "父母",
+          "stemBranch": "丁酉",
+          "stars": [
+            "武曲",
+            "七杀",
+            "禄存",
+            "左辅",
+            "火星",
+            "铃星"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "福德",
+          "stemBranch": "戊戌",
+          "stars": [
+            "太阳",
+            "擎羊",
+            "地劫"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "田宅",
+          "stemBranch": "己亥",
+          "stars": [
+            "文昌"
+          ],
+          "life": false,
+          "body": false
+        }
+      ]
+    },
+    "civilWithLongitude": {
+      "input": {
+        "clock": "1991-07-16 21:43",
+        "longitude": -78.8784
+      },
+      "lunar": {
+        "year": 1991,
+        "month": 6,
+        "day": 5,
+        "leap": false,
+        "text": "农历1991年6月5日 辰时"
+      },
+      "ming": "辛卯",
+      "body": "亥",
+      "bureau": "木三局",
+      "birthTransformations": {
+        "巨门": "禄",
+        "太阳": "权",
+        "文曲": "科",
+        "文昌": "忌"
+      },
+      "palaces": [
+        {
+          "name": "子女",
+          "stemBranch": "庚子",
+          "stars": [
+            "破军"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "夫妻",
+          "stemBranch": "辛丑",
+          "stars": [
+            "天机"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "兄弟",
+          "stemBranch": "庚寅",
+          "stars": [
+            "紫微",
+            "天府",
+            "天钺",
+            "火星",
+            "铃星"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "命宫",
+          "stemBranch": "辛卯",
+          "stars": [
+            "太阴",
+            "地劫"
+          ],
+          "life": true,
+          "body": false
+        },
+        {
+          "name": "父母",
+          "stemBranch": "壬辰",
+          "stars": [
+            "贪狼"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "福德",
+          "stemBranch": "癸巳",
+          "stars": [
+            "巨门",
+            "天马",
+            "右弼"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "田宅",
+          "stemBranch": "甲午",
+          "stars": [
+            "廉贞",
+            "天相",
+            "天魁",
+            "文昌"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "官禄",
+          "stemBranch": "乙未",
+          "stars": [
+            "天梁",
+            "地空"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "交友",
+          "stemBranch": "丙申",
+          "stars": [
+            "七杀",
+            "陀罗",
+            "文曲"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "迁移",
+          "stemBranch": "丁酉",
+          "stars": [
+            "天同",
+            "禄存",
+            "左辅"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "疾厄",
+          "stemBranch": "戊戌",
+          "stars": [
+            "武曲",
+            "擎羊"
+          ],
+          "life": false,
+          "body": false
+        },
+        {
+          "name": "财帛",
+          "stemBranch": "己亥",
+          "stars": [
+            "太阳"
+          ],
+          "life": false,
+          "body": true
+        }
+      ]
+    }
+  },
+  "checks": {
+    "allThreeHaveTwelvePalaces": true
+  },
+  "limitations": [
+    "The upstream chart engine accepts local naive datetime and optionally longitude; timezone and equation-of-time conventions must be reconciled before accepting equivalence.",
+    "No assumption of equal star naming or school rules.",
+    "No claim of algorithmic independence until source genealogy is inspected.",
+    "Natal chart execution does not independently reproduce 2017–2051 monthly traversals."
+  ]
+}
