@@ -66,6 +66,10 @@ The **Hai** chart distributes the transformed stars more diffusely. Its Partners
 - The four-transformation tables reflect the source engine convention; do not assume all lineages agree on every mapping.
 - Avoid using a person's agreement with broad symbolism to choose the hour policy.
 
+## Source adjudication completed for the core rules
+
+The [classical and modern teaching source audit](ziwei-classical-source-audit.md) traces the 辛-year four-transformations mnemonic to *紫微斗數全書* 卷二 and documents 三方四正 geometry from an explicit teaching example. Symbolic interpretation remains separate from the verified chart geometry.
+
 ## Next useful research
 
 Source the precise interpretive rules for **三方四正** and **辛-year four transformations** from a named Zi Wei lineage, then annotate this matrix with lineage-specific interpretations and disagreements. Keep the source-based technical chart and the personal interpretive reading separate.
