@@ -30,6 +30,8 @@ Star began with a question about Michio Kushi's birthday mathematics. The goal i
 
 - [Public fire, private loyalty](public-private-trust-and-closeness.md): trust, family memory, emotional closeness and the distinction between visibility and intimacy.
 
+- [Family, guardianship and legacy](family-guardianship-legacy.md): what I received, what I preserve, and what I pass forward, grounded in family history and Zi Wei's Parents/Property/Children palaces.
+
 ## Rules for future additions
 
 - Keep **calculation**, **traditional reading**, **personal reflection**, and **empirical claim** visibly separate.
