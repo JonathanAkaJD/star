@@ -50,3 +50,16 @@ The archived CSV has **no brightness, dignity, temple, or star-strength column**
 4. **Open:** original-edition Zhongzhou verification, dignity/brightness equivalence, transformation metadata CI, independent auxiliary replication, 火星 school discrepancy.
 
 Next: run dedicated transformation and brightness extraction in CI and retain full raw outputs, rather than assuming the Phase XLIX pass covers them.
+
+## Phase L CI result and transformation adjudication, 2026-12-12
+
+[Successful extraction run #48958882981](https://github.com/JonathanAkaJD/star/actions/runs/48958882981) ran pinned iztro@2.6.5 and emitted **66 stars per policy** with raw `mutagen` and `brightness` fields. Review of the job's JSON console output confirms the following **eight actual transformation metadata matches** (this is stronger than a mere successful extraction, although the workflow itself is not yet assertion-gated):
+
+| Star | Expected | Xu palace / engine mutagen / brightness | Hai palace / engine mutagen / brightness |
+|---|---|---|---|
+| 巨门 | 禄 | 子女 / 禄 / 旺 | 夫妻 / 禄 / 旺 |
+| 太阳 | 权 | 父母 / 权 / 不 | 福德 / 权 / 不 |
+| 文曲 | 科 | 仆役 / 科 / 平 | 疾厄 / 科 / 旺 |
+| 文昌 | 忌 | 田宅 / 忌 / 得 | 田宅 / 忌 / 利 |
+
+**Interpretation:** All four Xin-year natal `mutagen` assignments agree with expected values in both birth-hour policies, and the Property-palace 文昌化忌 invariant is confirmed in the engine's own metadata. `brightness` is an **engine-reported value** and has not been checked against a primary Zhongzhou dignity table; the single-character value `不` is preserved literally rather than guessed into a longer traditional term. No lineage strength conclusion follows from the green extraction run.
