@@ -32,6 +32,8 @@ Star began with a question about Michio Kushi's birthday mathematics. The goal i
 
 - [Family, guardianship and legacy](family-guardianship-legacy.md): what I received, what I preserve, and what I pass forward, grounded in family history and Zi Wei's Parents/Property/Children palaces.
 
+- [Duty, ambition and inner fulfillment](duty-ambition-inner-fulfillment.md): how responsibility, possibility-making and curiosity differ in lived experience and the Zi Wei chart.
+
 ## Rules for future additions
 
 - Keep **calculation**, **traditional reading**, **personal reflection**, and **empirical claim** visibly separate.
