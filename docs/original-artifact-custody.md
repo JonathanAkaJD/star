@@ -135,3 +135,9 @@ The CSV contains 1537 physical lines including header, while the indexed file re
 ## Binary-safe completion utility, 2026-12-12
 
 Preservation count **remains 47/52**. Added `scripts/restore-original-artifacts.py`, a GitHub Git-objects API uploader that reads the original recovery ZIP without reserializing, checks existing files by exact Git blob SHA, uploads missing binary/CSV entries using base64 blobs, creates one non-force commit, and verifies the resulting tree. It requires an authorized GitHub token and access to the recovered ZIP at execution time; **the utility has been committed but has not yet been executed against GitHub**. No claim of 52/52 preservation is made. Do not expose GitHub tokens in chat or repository files.
+
+## Recovery completed: 52/52 originals verified (2026-12-12)
+
+**COMPLETE.** GitHub Actions run [48953166860](https://github.com/JonathanAkaJD/star/actions/runs/48953166860) finished successfully. The workflow extracted `star_recovered_original_phase_artifacts.zip` from the user-uploaded `star_recovery_finish_bundle.zip`, checked every existing original for byte equality, restored the five missing originals, and independently verified all **52/52** resulting files against the recovered source archive. A subsequent GitHub Contents API inspection confirmed exactly 52 files in `original-artifacts/`; all five previously outstanding entries match their expected original Git blob SHA-1 hashes and byte sizes. No original was overwritten with divergent content.
+
+**Visibility notice:** During this verification, GitHub's API reported repository `JonathanAkaJD/star` as `private: false` (public). The recovery process did not change visibility. The repository owner should review its visibility settings promptly if private custody is intended.
