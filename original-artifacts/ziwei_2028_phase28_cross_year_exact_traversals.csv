@@ -1,0 +1,25 @@
+circuit,months,first_month,second_month,third_month,first_date,completion_date,span_month_steps,intervening_months,edges,stars,types
+A,2→10→13,2,10,13,2027-03-08,2028-01-27,11,9,Wealth→Career | Career→Children | Children→Wealth,破军→巨门→廉贞,禄→禄→禄
+A,12→21→24,12,21,24,2027-12-28,2028-12-16,12,10,Wealth→Career | Career→Children | Children→Wealth,破军→巨门→廉贞,禄→禄→禄
+A,10→13→23,10,13,23,2027-10-29,2028-11-16,13,11,Career→Children | Children→Wealth | Wealth→Career,巨门→廉贞→破军,禄→禄→禄
+A,3→12→21,3,12,21,2027-04-07,2028-09-19,18,16,Children→Wealth | Wealth→Career | Career→Children,廉贞→破军→巨门,禄→禄→禄
+A,2→10→24,2,10,24,2027-03-08,2028-12-16,22,20,Wealth→Career | Career→Children | Children→Wealth,破军→巨门→廉贞,禄→禄→禄
+A,2→21→24,2,21,24,2027-03-08,2028-12-16,22,20,Wealth→Career | Career→Children | Children→Wealth,破军→巨门→廉贞,禄→禄→禄
+B,10→17→22,10,17,22,2027-10-29,2028-10-18,12,10,Career→Parents | Parents→Health | Health→Career,太阳→太阴→紫微,权→权→权
+B,10→18→22,10,18,22,2027-10-29,2028-10-18,12,10,Career→Parents | Parents→Health | Health→Career,太阳→太阴→紫微,权→权→权
+B,7→11→21,7,11,21,2027-08-02,2028-09-19,14,12,Parents→Health | Health→Career | Career→Parents,太阴→紫微→太阳,权→权→权
+B,1→10→17,1,10,17,2027-02-06,2028-05-24,16,14,Health→Career | Career→Parents | Parents→Health,紫微→太阳→太阴,权→权→权
+B,1→10→18,1,10,18,2027-02-06,2028-06-23,17,15,Health→Career | Career→Parents | Parents→Health,紫微→太阳→太阴,权→权→权
+C,5→9→16,5,9,16,2027-06-05,2028-04-25,11,9,Siblings→Property | Property→Life | Life→Siblings,天机→武曲→天同,权→权→权
+C,6→15→20,6,15,20,2027-07-04,2028-08-20,14,12,Life→Siblings | Siblings→Property | Property→Life,天同→天机→武曲,权→权→权
+D,9→11→16,9,11,16,2027-09-30,2028-04-25,7,5,Property→Health | Health→Life | Life→Property,太阴→左辅→天机,科→科→科
+D,11→16→20,11,16,20,2027-11-28,2028-08-20,9,7,Health→Life | Life→Property | Property→Health,左辅→天机→太阴,科→科→科
+D,11→16→23,11,16,23,2027-11-28,2028-11-16,12,10,Health→Life | Life→Property | Property→Health,左辅→天机→太阴,科→科→科
+D,2→11→16,2,11,16,2027-03-08,2028-04-25,14,12,Property→Health | Health→Life | Life→Property,太阴→左辅→天机,科→科→科
+D,6→9→22,6,9,22,2027-07-04,2028-10-18,16,14,Life→Property | Property→Health | Health→Life,天机→太阴→左辅,科→科→科
+D,6→12→22,6,12,22,2027-07-04,2028-10-18,16,14,Life→Property | Property→Health | Health→Life,天机→太阴→左辅,科→科→科
+D,6→20→22,6,20,22,2027-07-04,2028-10-18,16,14,Life→Property | Property→Health | Health→Life,天机→太阴→左辅,科→科→科
+D,1→6→20,1,6,20,2027-02-06,2028-08-20,19,17,Health→Life | Life→Property | Property→Health,左辅→天机→太阴,科→科→科
+D,1→16→20,1,16,20,2027-02-06,2028-08-20,19,17,Health→Life | Life→Property | Property→Health,左辅→天机→太阴,科→科→科
+D,1→6→23,1,6,23,2027-02-06,2028-11-16,22,20,Health→Life | Life→Property | Property→Health,左辅→天机→太阴,科→科→科
+D,1→16→23,1,16,23,2027-02-06,2028-11-16,22,20,Health→Life | Life→Property | Property→Health,左辅→天机→太阴,科→科→科
