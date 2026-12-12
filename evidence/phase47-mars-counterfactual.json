@@ -1,0 +1,30 @@
+{
+  "phase": "XLVII",
+  "status": "PASS_COUNTERFACTUAL",
+  "method": "Move only third-engine 火星 from its observed branch to the previous earthly branch for the 亥卯未 birth-year group; no other star or chart field changed.",
+  "charts": {
+    "xu": {
+      "originalThirdMars": "申",
+      "correctedThirdMars": "未",
+      "majorMissing": 0,
+      "minorMissing": 0,
+      "thirdExtras": 0,
+      "fourTransformationDifferences": {},
+      "allComparedMajorAndMinorStarsAgree": true
+    },
+    "hai": {
+      "originalThirdMars": "酉",
+      "correctedThirdMars": "申",
+      "majorMissing": 0,
+      "minorMissing": 0,
+      "thirdExtras": 0,
+      "fourTransformationDifferences": {},
+      "allComparedMajorAndMinorStarsAgree": true
+    }
+  },
+  "limitations": [
+    "This is a counterfactual comparison of preserved observations, not a patched upstream execution.",
+    "The third engine remains unmodified; upstream authors have not confirmed the defect.",
+    "Natal concordance does not establish independent monthly traversal validation."
+  ]
+}
