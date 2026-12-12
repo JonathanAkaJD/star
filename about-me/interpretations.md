@@ -4,7 +4,7 @@ This page records **interpretations within the traditions**, not verified person
 
 ## Nine Star Ki: 9 Fire (year), source-confirmed 9 Fire (month)
 
-Traditional Fire 9 language emphasizes **illumination, expression, inspiration, visibility and discernment**. Its balancing themes can include **intensity, restlessness and the need for grounding**. If the provisional 9/9 month pairing is confirmed, some readings emphasize those themes more strongly. The exact Kushi month table remains unverified.
+Traditional Fire 9 language emphasizes **illumination, expression, inspiration, visibility and discernment**. Its balancing themes can include **intensity, restlessness and the need for grounding**. The **9/9 month pairing is confirmed against Kushi's 1991 table**; the repeated Fire motif may be emphasized in traditional readings. [Primary-source investigation](kushi-third-number-investigation.md).
 
 ## Life Path 7
 
@@ -17,6 +17,10 @@ Popular Western zodiac readings connect Cancer with **loyalty, protectiveness, b
 ## Other charts, pending source reconciliation
 
 The working BaZi, Western natal and Vedic chart placements are indexed in [profiles](profiles.md). Their detailed interpretations should be added **after** chart inputs and conventions are independently verified, rather than presenting uncertain placements as certain personal facts.
+
+## Zi Wei Dou Shu: the natal chart comes first
+
+Our [full twelve-palace natal comparison](ziwei-natal-reading.md) distinguishes Xu Life Palace **武曲、七杀** and Career **紫微、破军** from Hai Life Palace **天同、天梁** and Career **天机**. These are conditional, school-dependent symbolic readings, not factual personality tests.
 
 ## Zi Wei Dou Shu: recurring monthly markers
 
