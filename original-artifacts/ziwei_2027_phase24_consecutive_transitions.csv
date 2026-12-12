@@ -1,0 +1,13 @@
+circuit,edge,star,from_month,to_month,from_transformation,to_transformation,same_type,life_centered_first,life_centered_second
+C,Property → Life,武曲,8,9,禄,权,False,False,True
+A,Wealth → Career,破军,2,3,禄,权,False,True,False
+B,Parents → Health,太阴,6,7,禄,权,False,False,False
+D,Property → Health,太阴,6,7,禄,权,False,False,False
+B,Career → Parents,太阳,9,10,禄,权,False,False,False
+C,Siblings → Property,天机,4,5,禄,权,False,False,False
+C,Siblings → Property,天机,5,6,权,科,False,False,False
+C,Siblings → Property,天机,6,7,科,忌,False,False,False
+D,Life → Property,天机,4,5,禄,权,False,False,True
+D,Life → Property,天机,5,6,权,科,False,True,False
+D,Life → Property,天机,6,7,科,忌,False,False,False
+C,Life → Siblings,天同,5,6,禄,权,False,False,False
