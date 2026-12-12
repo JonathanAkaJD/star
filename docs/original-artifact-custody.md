@@ -81,3 +81,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Original edge datasets checkpoint, 2026-12-12
 
 **35/52 recovered original files have now been committed with verified matching Git blob SHA-1; 17 remain.** This pass added `ziwei_2027_phase24_full_edge_timeline.csv` (blob `5f09aaf90181d418f2467c4b72f4de42c4b0320e`) and `ziwei_phase31_exact_edge_activations.csv` (blob `d5072ff7bbaa70c68cf465d66d79cc216ceaf1df`). For both, the file-reader's synthetic index column was removed and the original CRLF bytes restored; the resulting GitHub blob hashes match the archived originals.
+
+## Flying-transformation source checkpoint, 2026-12-12
+
+**36 of 52 original artifacts deposited with matching Git blob SHA-1; 16 pending.** Added `ziwei_2027_palace_flying_transformations.csv`, verified as Git blob `23a8ada6daf2e55a21eeb3a35fda4251a73c44e5`. Attempts to transfer `ziwei_2027_four_layer_life_centered_activation.csv` through the parsed file reader failed byte-identity checks for both LF and CRLF reconstructions; both attempted GitHub files were deleted. Its original remains in the ZIP archive and is not counted as preserved in GitHub.
