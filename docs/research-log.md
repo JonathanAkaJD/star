@@ -36,3 +36,7 @@ Recovered more detailed Western and Vedic chart results, the earlier Zi Wei You/
 ## Third recovery amendment, 2026-12-12
 
 Located and directly inspected original project artifacts for Phases XXII–XXXII and foundational unnumbered circuit studies. Reconstructed individual phase purposes, result counts, controls, corrections and artifact names in [the phase-by-phase record](phases-i-xliv-reconstruction.md). The original Phases I–XXI are still not fully recoverable. A separate checksum-manifested ZIP of 52 recovered original artifacts was assembled in the active conversation; it is not yet uploaded to this repository.
+
+## Fourth recovery amendment, 2026-12-12
+
+Transcribed original 16-row four-layer transformation crosswalk, 14 auxiliary-star hour comparisons (10 changed, 4 unchanged), exact-edge circuit activation details and the complete Phase XXIX ten-offset summary. Flagged noncomparable historical denominators (Phase XXXI 62 monthly records vs Phase XXXII 64; Phase XXXI 138 Circuit D traversals vs Phase XXXV 107 eligible triples). See [primary artifact details](early-primary-artifact-details.md).
