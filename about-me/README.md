@@ -36,6 +36,8 @@ Star began with a question about Michio Kushi's birthday mathematics. The goal i
 
 - [Two Fires: BaZi Ding Fire versus Kushi 9 Fire](bazi-ding-fire-versus-kushi-fire9.md): distinct meanings of Fire, the working four pillars, and a new personal reading of focused inquiry and elemental relationships.
 
+- [BaZi Ten Gods personal reading](bazi-ten-gods-personal-reading.md): Resource, Wealth, Output, Authority and Peer relationships for the working Ding Fire chart, including hidden stems.
+
 ## Rules for future additions
 
 - Keep **calculation**, **traditional reading**, **personal reflection**, and **empirical claim** visibly separate.
