@@ -6,7 +6,7 @@ This is the cumulative **about-me journal**. Append dated discoveries here and u
 
 **Question:** What birthday calculation was Michio Kushi referring to, and what does it say about me?
 
-**Finding:** The research charter identifies **Nine Star Ki** as the original subject. The principal number is **9 Fire**. The proposed month number **9 Fire** is provisional pending an identifiable Kushi edition and page. The third number is unresolved.
+**Finding:** The research charter identifies **Nine Star Ki** as the original subject. The principal number is **9 Fire**. The month number **9 Fire** is confirmed by Kushi's Figure 10 (printed p. 32), identifying July 7–August 6, 1991 as 9 Purple Fire: https://www.baytallaah.com/bookspdf/39.pdf#page=32 . The exact edition metadata and third-number method remain open. The third number is unresolved.
 
 **Meaning:** We should answer the original human question before treating technical Zi Wei replication as the goal itself.
 
