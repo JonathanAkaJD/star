@@ -42,3 +42,7 @@ The next table expands the *opposite-palace reference system*, without relocatin
 **Not newly proven:** that this CSV is a lossless full iztro `palaces` serialization; that every auxiliary star in a chosen Zhongzhou lineage is covered; whether school-specific star dignity and borrowing weights agree; independent reproduction of all auxiliary placements. The project previously established scoped major/minor agreement and some separate auxiliary formula checks, which is not equivalent to full auxiliary equivalence.
 
 **Next verification:** execute the pinned iztro@2.6.5 natal engine for both hour indices, serialize **every** palace's major, minor and adjective/auxiliary star arrays, then compare branch-by-branch with the archived CSV, preserving discrepancies. Also examine the original archived engine-runner source to establish the data's provenance before labeling it canonical.
+
+## Phase XLIX confirmation, 2026-12-12
+
+[GitHub Actions run #48958731713](https://github.com/JonathanAkaJD/star/actions/runs/48958731713) **passed** after fixing the star-name annotation stripping regex. The archived 24-palace major/minor/auxiliary name arrays now match a fresh pinned iztro@2.6.5 execution under the runner's orthographic normalization. This is not independent third-engine auxiliary replication and does not test transformation tags as separate fields.
