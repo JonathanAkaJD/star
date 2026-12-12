@@ -13,6 +13,8 @@
       "palaceNameMatches": 11,
       "stemMatches": 12,
       "majorStarPlacementsMissingFromThird": 0,
+      "minorStarPlacementsMissingFromThird": 1,
+      "thirdStarExtras": 1,
       "rows": [
         {
           "branch": "子",
@@ -33,6 +35,7 @@
             "文昌"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -56,6 +59,7 @@
             "地空"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -76,6 +80,7 @@
             "文曲"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -94,6 +99,7 @@
             "天府"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -112,6 +118,7 @@
             "太阴"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -137,6 +144,7 @@
             "右弼"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -158,6 +166,7 @@
             "天魁"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -178,6 +187,9 @@
             "天相"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [
+            "火星"
+          ],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -204,6 +216,7 @@
             "铃星"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": [
             "火星"
           ]
@@ -233,6 +246,7 @@
             "地劫"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -254,6 +268,7 @@
             "擎羊"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -268,9 +283,23 @@
           "iztroMinorStars": [],
           "thirdStars": [],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         }
-      ]
+      ],
+      "iztroBirthTransformations": {
+        "文曲": "科",
+        "巨门": "禄",
+        "太阳": "权",
+        "文昌": "忌"
+      },
+      "thirdBirthTransformations": {
+        "巨门": "禄",
+        "太阳": "权",
+        "文曲": "科",
+        "文昌": "忌"
+      },
+      "birthTransformationDifferences": {}
     },
     "hai": {
       "iztroLifeBranch": "申",
@@ -282,6 +311,8 @@
       "palaceNameMatches": 11,
       "stemMatches": 12,
       "majorStarPlacementsMissingFromThird": 0,
+      "minorStarPlacementsMissingFromThird": 1,
+      "thirdStarExtras": 1,
       "rows": [
         {
           "branch": "子",
@@ -302,6 +333,7 @@
             "地空"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -322,6 +354,7 @@
             "破军"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -340,6 +373,7 @@
             "天钺"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -361,6 +395,7 @@
             "文曲"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -379,6 +414,7 @@
             "太阴"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -404,6 +440,7 @@
             "右弼"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -425,6 +462,7 @@
             "天魁"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -443,6 +481,7 @@
             "天相"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -467,6 +506,9 @@
             "陀罗"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [
+            "火星"
+          ],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -495,6 +537,7 @@
             "铃星"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": [
             "火星"
           ]
@@ -520,6 +563,7 @@
             "地劫"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         },
         {
@@ -538,9 +582,23 @@
             "文昌"
           ],
           "majorStarsMissingFromThird": [],
+          "minorStarsMissingFromThird": [],
           "thirdStarsAbsentFromIztroMajorMinor": []
         }
-      ]
+      ],
+      "iztroBirthTransformations": {
+        "文曲": "科",
+        "巨门": "禄",
+        "太阳": "权",
+        "文昌": "忌"
+      },
+      "thirdBirthTransformations": {
+        "巨门": "禄",
+        "太阳": "权",
+        "文曲": "科",
+        "文昌": "忌"
+      },
+      "birthTransformationDifferences": {}
     }
   },
   "checks": {
