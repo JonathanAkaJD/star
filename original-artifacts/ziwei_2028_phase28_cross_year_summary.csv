@@ -1,0 +1,5 @@
+circuit,cross_year_traversals,minimum_span_month_steps,minimum_intervening_months,earliest_completion,shortest_months,shortest_edges
+A,6,11,9,2028-01-27,2→10→13,Wealth→Career | Career→Children | Children→Wealth
+B,5,12,10,2028-05-24,10→17→22,Career→Parents | Parents→Health | Health→Career
+C,2,11,9,2028-04-25,5→9→16,Siblings→Property | Property→Life | Life→Siblings
+D,11,7,5,2028-04-25,9→11→16,Property→Health | Health→Life | Life→Property
