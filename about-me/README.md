@@ -7,7 +7,8 @@ This is the **human-facing companion** to Star's technical archive: what each sy
 1. [My calculated profiles](profiles.md): birth conventions, Nine Star Ki, numerology, Chinese and Western traditions.
 2. [What the traditions say about me](interpretations.md): readable symbolic themes, similarities, differences and time markers.
 3. [Kushi's third-number question resolved](kushi-third-number-investigation.md): what his actual book does and does not calculate.
-4. [Questions, discoveries and updates](discovery-log.md): a growing personal research record with evidence levels and unresolved work.
+4. [My full Zi Wei natal chart](ziwei-natal-reading.md): all twelve palaces, Xu/Hai differences and interpretive limits.
+5. [Questions, discoveries and updates](discovery-log.md): a growing personal research record with evidence levels and unresolved work.
 
 ## Rules for future additions
 
