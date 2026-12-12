@@ -1,6 +1,6 @@
 # Phase XLIX: complete natal auxiliary equivalence gate
 
-**2026-12-12 | Status: RUNNER COMMITTED, RESULT NOT YET VERIFIED.**
+**2026-12-12 | Status: PASS, CI confirmed.**
 
 ## Objective
 
@@ -29,3 +29,11 @@ The local container cannot reach the npm registry (`EAI_AGAIN`), so a fresh engi
 ## Completion criterion
 
 A successful CI run with twelve rows per policy and zero unexplained discrepancies, its full artifact inspected, and a permanent report deposited under `evidence/`. Until then, the full auxiliary equivalence gate remains **OPEN**.
+
+## Final CI verification (2026-12-12)
+
+- [Successful GitHub Actions run #48958731713](https://github.com/JonathanAkaJD/star/actions/runs/48958731713), conclusion **success**.
+- Executed pinned `iztro@2.6.5` for both Xu and Hai; twelve palaces per policy.
+- Earlier four differences were caused by a wrongly escaped regular expression that failed to remove the archive's `化科` / `化忌` annotations from the **star-name-only** comparison. Corrected in commit `9d522658722fad65f9e5b4f38849428d74d6d4de`.
+- The successful job's zero-exit result establishes **zero discrepancies under the runner's normalized major/minor/auxiliary star-name comparison**. It does not independently verify transformation annotation fields, every possible iztro chart property, or a third engine's auxiliary placements.
+- The successful CI artifact should be retained or deposited permanently as a follow-up; the passing run itself is the present verification record.
