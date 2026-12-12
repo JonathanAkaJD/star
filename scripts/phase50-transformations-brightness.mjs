@@ -1,0 +1,6 @@
+import { astro } from 'iztro';
+import fs from 'node:fs';
+const expected=[['巨门','禄'],['太阳','权'],['文曲','科'],['文昌','忌']];
+const report={engine:'iztro@2.6.5',phase:'L',scope:'natal transformation annotations and raw star brightness',policies:{},checks:[],status:'INSPECT'};
+for(const [policy,hour] of [['xu',10],['hai',11]]){const chart=astro.byLunar('1991-6-5',hour,'male',false,true,'zh-CN');const stars=chart.palaces.flatMap(p=>['majorStars','minorStars','adjectiveStars'].flatMap(group=>(p[group]??[]).map(s=>({palace:p.name,branch:p.earthlyBranch,group,name:s.name,mutagen:s.mutagen??null,brightness:s.brightness??null,keys:Object.keys(s)}))));report.policies[policy]={hour,stars,transformed:expected.map(([name,kind])=>({name,kind,matches:stars.filter(s=>s.name===name)}))};for(const [name,kind] of expected){const match=stars.find(s=>s.name===name);report.checks.push({policy,name,expectedTransformation:kind,starFound:!!match,actualMutagen:match?.mutagen??null,brightness:match?.brightness??null})}}
+fs.mkdirSync('evidence',{recursive:true});fs.writeFileSync('evidence/phase50-transformations-brightness.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({policies:Object.fromEntries(Object.entries(report.policies).map(([k,v])=>[k,{stars:v.stars.length,transformed:v.transformed}])),checks:report.checks},null,2));
