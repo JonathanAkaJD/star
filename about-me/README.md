@@ -40,6 +40,8 @@ Star began with a question about Michio Kushi's birthday mathematics. The goal i
 
 - [Two Spouse Palaces: BaZi and Zi Wei](bazi-ziwei-two-spouse-palaces.md): structure/support in 丁亥, reciprocity in Xu 天相, and communication in alternate Hai 巨门化禄.
 
+- [Independence and interdependence](independence-interdependence-connection.md): self-direction, reciprocity, and connection without erasing individuality.
+
 ## Rules for future additions
 
 - Keep **calculation**, **traditional reading**, **personal reflection**, and **empirical claim** visibly separate.
