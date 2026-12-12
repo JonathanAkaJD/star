@@ -44,3 +44,7 @@ Transcribed original 16-row four-layer transformation crosswalk, 14 auxiliary-st
 ## Fifth recovery amendment, 2026-12-12
 
 Inspected original nested engine-audit bundle and three result ZIPs, recovering the explicit dependency-installation failure, offline formula source functions, separate JavaScript/Python engine runners and original comparator. Indexed 18 unnumbered foundational datasets by schema, row count and logical dependency, without falsely assigning them to Phases I–XXI. See [precision lineage](precision-pre22-lineage.md).
+
+## Original-message provenance search, 2026-12-12
+
+Searched historical conversation retrieval, current conversation/Library files, and GitHub for verbatim Phase I–XXI labels. No original numbered headings found. Secondary earlier assistant context associates III–VII with natal/decade/annual verification, VIII–XXI with temporal/four-layer network audits, and reports a Phase XXI negative exact four-layer recurrence result. These remain secondary, not exact recovered phase titles. See [provenance report](phase-i-xxi-message-provenance.md).
