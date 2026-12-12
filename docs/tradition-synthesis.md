@@ -10,9 +10,9 @@ Birth date **July 16, 1991** is safely after the annual solar-year transition ne
 
 **Month/character star: 9 Purple Fire**, confirmed by Michio Kushi's *Nine Star Ki*, Figure 10 (printed p. 32), showing July 7–August 6, 1991 as 9 Purple Fire: https://www.baytallaah.com/bookspdf/39.pdf#page=32 . The specific edition's bibliographic metadata should still be catalogued.
 
-**Third/energetic number:** not established. Different schools may define it differently; identify the exact Kushi method before calculating it.
+**Third fixed natal number:** not required by the consulted Kushi guidebook's personal-profile method. Kushi distinguishes the year number, birth-season influence and month number (the third *influence*, not a third number). [Source-scoped investigation](../about-me/kushi-third-number-investigation.md).
 
-**Traditional symbolism:** Fire 9 is associated with illumination, expressive ability, inspiration, visibility and discernment; the same symbolism may include restlessness or an intensity that needs grounding. The proposed 9/9 combination is often read as reinforcing that theme. These are traditional interpretations.
+**Traditional symbolism:** Fire 9 is associated with illumination, expressive ability, inspiration, visibility and discernment; the same symbolism may include restlessness or an intensity that needs grounding. The confirmed 9/9 combination is often read as reinforcing that theme. These are traditional interpretations.
 
 ## Other systems introduced in the conversation
 
@@ -49,8 +49,7 @@ One traditional reading is a movement from physical foundations to sustaining ca
 
 ## Outstanding work
 
-1. Identify the precise Kushi source and verify the July 1991 monthly table and meaning of the character number.
-2. Establish whether Kushi's original calculation includes a third number and which formula applies.
-3. Produce a sourced, chart-specific Zi Wei reading of the full natal palaces and stars, rather than extrapolating from three monthly markers.
-4. Compare the actual interpretive claims of the traditions without treating general similarity as independent evidence.
-5. Preserve any further schools examined in prior discussion once their exact source/results are recovered; do not fabricate missing charts.
+1. Catalogue the precise bibliographic edition of the located Kushi source and check other primary works only if a distinct expanded number method is claimed.
+2. Extend the [full natal palace and star comparison](../about-me/ziwei-natal-reading.md) with school-specific primary interpretation references and four-transformation palace effects.
+3. Compare the actual interpretive claims of the traditions without treating general similarity as independent evidence.
+4. Preserve any further schools examined in prior discussion once their exact source/results are recovered; do not fabricate missing charts.
