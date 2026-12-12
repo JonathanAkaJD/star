@@ -131,3 +131,7 @@ The 47/52 verified count is unchanged. The five outstanding original files have 
 | `ziwei_phase30_60_configuration_traversals.csv` | 139331 | `8867f3346e12c8cc00f26bad1cff0cc1561818121aa91e24144f994620ad6ef1` | `e07810eb7b387c5c55253834ec7624a4f7ccf0cd` |
 
 The CSV contains 1537 physical lines including header, while the indexed file reader exposes only the first 1000 data rows. GitHub's low-level create_blob operation accepts base64 for binary data, but a verified end-to-end transfer of these original bytes is still pending. Do not substitute partial or reserialized contents.
+
+## Binary-safe completion utility, 2026-12-12
+
+Preservation count **remains 47/52**. Added `scripts/restore-original-artifacts.py`, a GitHub Git-objects API uploader that reads the original recovery ZIP without reserializing, checks existing files by exact Git blob SHA, uploads missing binary/CSV entries using base64 blobs, creates one non-force commit, and verifies the resulting tree. It requires an authorized GitHub token and access to the recovered ZIP at execution time; **the utility has been committed but has not yet been executed against GitHub**. No claim of 52/52 preservation is made. Do not expose GitHub tokens in chat or repository files.
