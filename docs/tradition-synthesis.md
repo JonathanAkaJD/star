@@ -23,6 +23,17 @@ Birth date **July 16, 1991** is safely after the annual solar-year transition ne
 | Western numerology | Life Path 7 | 1+9+9+1+0+7+1+6=34→7; conventional symbolism: investigation, analysis and contemplation |
 | Zi Wei Dou Shu | Xu-hour primary, Hai comparison | Detailed calculations and sensitivities in the technical archive; avoid collapsing a full chart into one birth archetype |
 
+## Recovered earlier chart findings requiring source reconciliation
+
+An additional recovery of earlier project discussion identified important systems omitted from the first documentation pass. These are **historical working results**, not newly recalculated or independently reverified in this commit:
+
+- **BaZi / Four Pillars:** 辛未 (year) · 乙未 (month) · 丁亥 (day) · 庚戌 (hour). This uses the Xu-hour convention; reconcile solar terms, day boundary, and calculation engine before declaring canonical.
+- **Western natal astrology:** Cancer Sun, **Libra Moon**, **Aquarius Ascendant**, with **Jupiter near the Descendant**. The Moon, Ascendant and Jupiter details were omitted from the initial archive; recover exact ephemeris, house system, coordinates and orb before treating them as verified.
+- **Vedic astrology:** **Virgo/Hasta Moon** and a working **Jupiter/Jupiter period through approximately August 2027**. Verify sidereal ayanamsa, dasha system, birth time and dates against an explicit calculation.
+- **Zi Wei Dou Shu:** Xu-hour working chart and Hai-hour sensitivity are documented separately.
+
+These are meaningful additions to the research scope. The first pass's four-system table was incomplete. Do not infer that the Western tropical Libra Moon and Vedic sidereal Virgo/Hasta Moon conflict; they use different zodiac conventions, and both still need source-level reconciliation.
+
 ## Cross-system themes
 
 Possible *interpretive parallels* discussed: independence and internal standards; inquiry and pattern-seeking; creativity and expression; loyalty, protection and building lasting structures. The contrast between Fire 9's expressive symbolism and Life Path 7's investigative symbolism is a useful narrative lens, **not** statistical cross-validation.
