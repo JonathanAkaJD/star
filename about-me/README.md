@@ -1,6 +1,10 @@
 # About Me | Personal Findings from Star
 
-This is the **human-facing companion** to Star's technical archive: what each system says about the subject, what the calculations actually establish, and what remains uncertain. Start here when returning to the original birthday question. This is a research journal, **not** a scientific personality assessment or a list of predicted events.
+This is the **primary purpose of Star**. The technical archive serves these discoveries: what each system says about the subject, what the calculations actually establish, and what remains uncertain. Start here when returning to the original birthday question. This is a research journal, **not** a scientific personality assessment or a list of predicted events.
+
+## Mission restored: discovery first
+
+Star began with a question about Michio Kushi's birthday mathematics. The goal is to understand the traditions, learn what each says about my birth and life, compare their perspectives, and **catalog the discoveries about me as we explore**. The repository is a living personal encyclopedia, not a chart-engine certification program. Every continuation should prioritize an actual explanation, new personal insight or comparative interpretation and record it here. Technical checks are permitted only when a specific uncertainty blocks an answer; they are not the default next task. Do not introduce new verification phases, CI pipelines or software-provenance investigations without a direct need from the personal exploration. Keep technical evidence as supporting references, not the narrative centerpiece.
 
 ## Read in this order
 
