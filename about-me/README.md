@@ -34,6 +34,8 @@ Star began with a question about Michio Kushi's birthday mathematics. The goal i
 
 - [Duty, ambition and inner fulfillment](duty-ambition-inner-fulfillment.md): how responsibility, possibility-making and curiosity differ in lived experience and the Zi Wei chart.
 
+- [Two Fires: BaZi Ding Fire versus Kushi 9 Fire](bazi-ding-fire-versus-kushi-fire9.md): distinct meanings of Fire, the working four pillars, and a new personal reading of focused inquiry and elemental relationships.
+
 ## Rules for future additions
 
 - Keep **calculation**, **traditional reading**, **personal reflection**, and **empirical claim** visibly separate.
