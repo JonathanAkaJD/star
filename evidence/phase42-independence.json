@@ -1,0 +1,447 @@
+{
+  "phase": "XLII",
+  "status": "PASS",
+  "source": "evidence/phase41-canonical.json",
+  "method": {
+    "scope": "2017–2041; primary Xu and alternative Hai",
+    "qualifying": "Chronological Ke stages 左辅→天机→太阴 with monthly index 10→2→7",
+    "independence": "Maximum number of sequences sharing no calendar milestone dates, exact exhaustive search",
+    "duration": "36 months = 36*365.2425/12 days",
+    "caution": "Date-disjoint does not imply statistical independence; calendar stems and chart cycles are deterministic."
+  },
+  "primary": {
+    "eligibleExact": 9,
+    "qualifyingTriples": [
+      {
+        "dates": [
+          "2017-12-18",
+          "2028-04-25",
+          "2029-09-08"
+        ],
+        "days": 4282,
+        "years": [
+          2017,
+          2028,
+          2029
+        ]
+      },
+      {
+        "dates": [
+          "2017-12-18",
+          "2028-04-25",
+          "2036-01-28"
+        ],
+        "days": 6615,
+        "years": [
+          2017,
+          2028,
+          2036
+        ]
+      },
+      {
+        "dates": [
+          "2017-12-18",
+          "2028-04-25",
+          "2038-01-05"
+        ],
+        "days": 7323,
+        "years": [
+          2017,
+          2028,
+          2037
+        ]
+      },
+      {
+        "dates": [
+          "2017-12-18",
+          "2036-09-20",
+          "2038-01-05"
+        ],
+        "days": 7323,
+        "years": [
+          2017,
+          2036,
+          2037
+        ]
+      },
+      {
+        "dates": [
+          "2027-02-06",
+          "2028-04-25",
+          "2029-09-08"
+        ],
+        "days": 945,
+        "years": [
+          2027,
+          2028,
+          2029
+        ]
+      },
+      {
+        "dates": [
+          "2027-02-06",
+          "2028-04-25",
+          "2036-01-28"
+        ],
+        "days": 3278,
+        "years": [
+          2027,
+          2028,
+          2036
+        ]
+      },
+      {
+        "dates": [
+          "2027-02-06",
+          "2028-04-25",
+          "2038-01-05"
+        ],
+        "days": 3986,
+        "years": [
+          2027,
+          2028,
+          2037
+        ]
+      },
+      {
+        "dates": [
+          "2027-02-06",
+          "2036-09-20",
+          "2038-01-05"
+        ],
+        "days": 3986,
+        "years": [
+          2027,
+          2036,
+          2037
+        ]
+      },
+      {
+        "dates": [
+          "2035-06-06",
+          "2036-09-20",
+          "2038-01-05"
+        ],
+        "days": 944,
+        "years": [
+          2035,
+          2036,
+          2037
+        ]
+      }
+    ],
+    "uniqueMilestoneDates": 8,
+    "milestoneFrequencies": [
+      {
+        "date": "2017-12-18",
+        "occurrences": 4,
+        "stage": "左辅"
+      },
+      {
+        "date": "2027-02-06",
+        "occurrences": 4,
+        "stage": "左辅"
+      },
+      {
+        "date": "2028-04-25",
+        "occurrences": 6,
+        "stage": "天机"
+      },
+      {
+        "date": "2029-09-08",
+        "occurrences": 2,
+        "stage": "太阴"
+      },
+      {
+        "date": "2035-06-06",
+        "occurrences": 1,
+        "stage": "左辅"
+      },
+      {
+        "date": "2036-01-28",
+        "occurrences": 2,
+        "stage": "太阴"
+      },
+      {
+        "date": "2036-09-20",
+        "occurrences": 3,
+        "stage": "天机"
+      },
+      {
+        "date": "2038-01-05",
+        "occurrences": 5,
+        "stage": "太阴"
+      }
+    ],
+    "maximumDateDisjoint": 2,
+    "dateDisjointWitness": [
+      {
+        "dates": [
+          "2017-12-18",
+          "2028-04-25",
+          "2029-09-08"
+        ],
+        "days": 4282,
+        "years": [
+          2017,
+          2028,
+          2029
+        ]
+      },
+      {
+        "dates": [
+          "2027-02-06",
+          "2036-09-20",
+          "2038-01-05"
+        ],
+        "days": 3986,
+        "years": [
+          2027,
+          2036,
+          2037
+        ]
+      }
+    ],
+    "within36Months": 2,
+    "within36MonthsSequences": [
+      {
+        "dates": [
+          "2027-02-06",
+          "2028-04-25",
+          "2029-09-08"
+        ],
+        "days": 945,
+        "years": [
+          2027,
+          2028,
+          2029
+        ]
+      },
+      {
+        "dates": [
+          "2035-06-06",
+          "2036-09-20",
+          "2038-01-05"
+        ],
+        "days": 944,
+        "years": [
+          2035,
+          2036,
+          2037
+        ]
+      }
+    ],
+    "uniqueCompactMilestoneDates": 6
+  },
+  "comparison": {
+    "eligibleExact": 8,
+    "qualifyingTriples": [
+      {
+        "dates": [
+          "2018-10-09",
+          "2019-12-26",
+          "2022-03-03"
+        ],
+        "days": 1241,
+        "years": [
+          2018,
+          2019,
+          2022
+        ]
+      },
+      {
+        "dates": [
+          "2018-10-09",
+          "2019-12-26",
+          "2027-09-30"
+        ],
+        "days": 3278,
+        "years": [
+          2018,
+          2019,
+          2027
+        ]
+      },
+      {
+        "dates": [
+          "2018-10-09",
+          "2019-12-26",
+          "2030-07-01"
+        ],
+        "days": 4283,
+        "years": [
+          2018,
+          2019,
+          2030
+        ]
+      },
+      {
+        "dates": [
+          "2018-10-09",
+          "2019-12-26",
+          "2038-10-28"
+        ],
+        "days": 7324,
+        "years": [
+          2018,
+          2019,
+          2038
+        ]
+      },
+      {
+        "dates": [
+          "2018-10-09",
+          "2029-03-15",
+          "2030-07-01"
+        ],
+        "days": 4283,
+        "years": [
+          2018,
+          2029,
+          2030
+        ]
+      },
+      {
+        "dates": [
+          "2018-10-09",
+          "2029-03-15",
+          "2038-10-28"
+        ],
+        "days": 7324,
+        "years": [
+          2018,
+          2029,
+          2038
+        ]
+      },
+      {
+        "dates": [
+          "2018-10-09",
+          "2037-07-13",
+          "2038-10-28"
+        ],
+        "days": 7324,
+        "years": [
+          2018,
+          2037,
+          2038
+        ]
+      },
+      {
+        "dates": [
+          "2036-03-28",
+          "2037-07-13",
+          "2038-10-28"
+        ],
+        "days": 944,
+        "years": [
+          2036,
+          2037,
+          2038
+        ]
+      }
+    ],
+    "uniqueMilestoneDates": 9,
+    "milestoneFrequencies": [
+      {
+        "date": "2018-10-09",
+        "occurrences": 7,
+        "stage": "左辅"
+      },
+      {
+        "date": "2019-12-26",
+        "occurrences": 4,
+        "stage": "天机"
+      },
+      {
+        "date": "2022-03-03",
+        "occurrences": 1,
+        "stage": "太阴"
+      },
+      {
+        "date": "2027-09-30",
+        "occurrences": 1,
+        "stage": "太阴"
+      },
+      {
+        "date": "2029-03-15",
+        "occurrences": 2,
+        "stage": "天机"
+      },
+      {
+        "date": "2030-07-01",
+        "occurrences": 2,
+        "stage": "太阴"
+      },
+      {
+        "date": "2036-03-28",
+        "occurrences": 1,
+        "stage": "左辅"
+      },
+      {
+        "date": "2037-07-13",
+        "occurrences": 2,
+        "stage": "天机"
+      },
+      {
+        "date": "2038-10-28",
+        "occurrences": 4,
+        "stage": "太阴"
+      }
+    ],
+    "maximumDateDisjoint": 2,
+    "dateDisjointWitness": [
+      {
+        "dates": [
+          "2018-10-09",
+          "2019-12-26",
+          "2022-03-03"
+        ],
+        "days": 1241,
+        "years": [
+          2018,
+          2019,
+          2022
+        ]
+      },
+      {
+        "dates": [
+          "2036-03-28",
+          "2037-07-13",
+          "2038-10-28"
+        ],
+        "days": 944,
+        "years": [
+          2036,
+          2037,
+          2038
+        ]
+      }
+    ],
+    "within36Months": 1,
+    "within36MonthsSequences": [
+      {
+        "dates": [
+          "2036-03-28",
+          "2037-07-13",
+          "2038-10-28"
+        ],
+        "days": 944,
+        "years": [
+          2036,
+          2037,
+          2038
+        ]
+      }
+    ],
+    "uniqueCompactMilestoneDates": 3
+  },
+  "checks": {
+    "canonicalPrimary": true,
+    "canonicalComparison": true,
+    "longRangeCounts": true,
+    "compactCounts": true,
+    "disjointBound": true,
+    "originalPresent": true
+  }
+}
