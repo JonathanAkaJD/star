@@ -1,0 +1,97 @@
+{
+  "phase": "XL",
+  "status": "PASS",
+  "birth": {
+    "date": "1991-07-16",
+    "clock": "21:43",
+    "zone": "America/New_York",
+    "city": "Fayetteville, North Carolina, USA",
+    "longitude": -78.8784,
+    "latitude": 35.0527,
+    "coordinatePrecision": "approximate city center, not birthplace building"
+  },
+  "method": {
+    "primaryPolicy": "local_apparent_solar",
+    "comparisonPolicy": "recorded_civil",
+    "reason": "Explicitly declared location-aware solar convention, not selected from traversal outcome",
+    "timeZone": "America/New_York historical 1991 DST; civil 21:43 EDT = 01:43 UTC next day",
+    "longitude": "City-center approximate longitude; 4 minutes per degree relative to UTC standard meridian -75",
+    "equationOfTime": "NOAA fractional-year trigonometric approximation, day-of-year 197 and civil hour 21; not high-precision ephemeris",
+    "school": "Existing iztro defaults maintained; do not infer a uniquely authoritative historical school from engine API",
+    "boundaries": "No midnight, Zi-hour or leap-month birth ambiguity on 1991-07-16",
+    "limitations": "Apparent solar calculation approximate; precise birth coordinates and school preference not independently established"
+  },
+  "calculations": {
+    "utc": "1991-07-17T01:43:00Z",
+    "utcOffsetMinutes": -240,
+    "dayOfYear": 197,
+    "equationOfTimeMinutes": -5.937982665290594,
+    "longitudeCorrectionMinutes": -15.513599999999997,
+    "conventions": [
+      {
+        "id": "recorded_civil",
+        "time": "21:43",
+        "minutes": 1303,
+        "index": 11,
+        "branch": "亥"
+      },
+      {
+        "id": "standard_clock",
+        "time": "20:43",
+        "minutes": 1243,
+        "index": 10,
+        "branch": "戌"
+      },
+      {
+        "id": "local_mean_solar",
+        "time": "20:27",
+        "minutes": 1227.4864,
+        "index": 10,
+        "branch": "戌"
+      },
+      {
+        "id": "local_apparent_solar",
+        "time": "20:22",
+        "minutes": 1221.5484173347095,
+        "index": 10,
+        "branch": "戌"
+      }
+    ]
+  },
+  "independentLunar": {
+    "lunarLite": "1991-6-5",
+    "lunarLiteRoundtrip": "1991-7-16",
+    "intlChineseCalendar": {
+      "month": "6",
+      "day": "5",
+      "relatedYear": "1991"
+    },
+    "expected": "1991-6-5"
+  },
+  "chartChecks": [
+    {
+      "index": 10,
+      "solarLunarSame": true,
+      "solarLife": 7,
+      "lunarLife": 7
+    },
+    {
+      "index": 11,
+      "solarLunarSame": true,
+      "solarLife": 6,
+      "lunarLife": 6
+    }
+  ],
+  "checks": {
+    "historicalZoneRoundTrip": true,
+    "lunarLiteConversion": true,
+    "lunarLiteRoundTrip": true,
+    "intlChineseMonthDay": true,
+    "civilHai": true,
+    "standardXu": true,
+    "meanSolarXu": true,
+    "apparentSolarXu": true,
+    "engineSolarLunarAgreement": true
+  },
+  "conclusion": "Primary policy yields Xu (10) and civil-clock comparison yields Hai (11); previous phase evidence remains conditional, unchanged."
+}
