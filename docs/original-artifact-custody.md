@@ -85,3 +85,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Flying-transformation source checkpoint, 2026-12-12
 
 **36 of 52 original artifacts deposited with matching Git blob SHA-1; 16 pending.** Added `ziwei_2027_palace_flying_transformations.csv`, verified as Git blob `23a8ada6daf2e55a21eeb3a35fda4251a73c44e5`. Attempts to transfer `ziwei_2027_four_layer_life_centered_activation.csv` through the parsed file reader failed byte-identity checks for both LF and CRLF reconstructions; both attempted GitHub files were deleted. Its original remains in the ZIP archive and is not counted as preserved in GitHub.
+
+## Cross-year and verification audit checkpoint, 2026-12-12
+
+**39/52 original ZIP files deposited and verified by exact Git blob SHA-1; 13 remain.** Added `ziwei_2028_phase28_cross_year_exact_traversals.csv` (`18702d88832e8998cf1c18dea30dfc0604aa6b18`), `ziwei_monthly_2026_2027_verified.csv` (`59eba4a4192717f238d8e8a0bd7d850a44bc7458`), and `ziwei_phase32_execution_audit.csv` (`8bcddb84e3b8a3561c14f2f294dbf8cb7e13ad76`). The last is preserved with its historical blocked-engine audit state, not retrospectively altered. A retry of `ziwei_phase30_60_configuration_baseline.csv` failed exact hash verification and its attempted upload was removed; it remains pending. Repository privacy and release status unchanged.
