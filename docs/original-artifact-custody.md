@@ -101,3 +101,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## San Fang Si Zheng exact recovery, 2026-12-12
 
 **42/52 recovered original artifacts now preserved with exact Git blob SHA-1; 10 remain.** Added `ziwei_2027_san_fang_si_zheng_integrated.csv`, verified SHA `49d19b2f5e89cd711b43ce21b964ecf7d64ef028`. The original uses LF line endings, unlike many other archived CSVs using CRLF. Preserving LF produced the exact source hash. Phase XXX configuration baseline still requires exact-byte recovery.
+
+## Temporal pure-circuit recovery, 2026-12-12
+
+**43/52 originals preserved and verified; 9 remain.** Added `ziwei_2027_temporal_pure_circuit_activation.csv`, matching original Git blob `3e447aff04307c72220a70bec0bb434d8bbf0b24` exactly after restoring original CRLF line endings. No original source was overwritten.
