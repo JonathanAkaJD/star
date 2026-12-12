@@ -145,9 +145,9 @@ Later GitHub `audit/phase32.mjs` and [passing evidence](../evidence/phase32-engi
 
 [Evidence](../evidence/phase43-periodicity.json). Extending through 2051: Xu **23** exact total, only **2** compact; Hai **12** exact total, only **1** compact. Among **572** eligible compact Xu triples, **94** last 944–945 days and **92** of these are not exact palace matches. Both Xu compact traversals share 壬→丁→癸 and 33 monthly ordinal steps. Near-equal durations are not intrinsically exceptional.
 
-## Phase XLIV [B]: Palace rotation constraint audit
+## Phase XLIV [B]: Palace rotation constraint audit — CLOSED, PASS
 
-Script `audit/phase44.mjs` and workflow committed. Tests stem-to-palace index distributions, all chronological stem-stage palace patterns, and 12 uniform modular palace rotations for both Xu and Hai. **The archive inventory did not contain `evidence/phase44-palace-rotation.json` at last inspection.** A successful run was observed, but later run failure and missing archive require reconciliation. Do not claim substantive findings without reading the generated report.
+[Verified evidence](../evidence/phase44-palace-rotation.json) · [successful GitHub Actions run](https://github.com/JonathanAkaJD/star/actions/runs/48953542226). All **6/6** audit checks passed after correcting a denominator mismatch: Phase XLIII counts all exact palace-stage triples, whereas Phase XLIV conditions on the narrower 壬→丁→癸 stem sequence. Xu **23** unrestricted exact versus **16** stem-restricted exact (compact **2**); Hai **12** unrestricted versus **7** stem-restricted (compact **1**). Observed stems do not uniquely fix monthly palace indices. Uniform mod-12 rotations are counterfactual mathematical transformations, not validated alternative natal charts. All twelve rotations yield at least one compact match, so a compact match under one orientation is not itself a strong uniqueness claim. Phase XLIV is closed on reproducible computational evidence, without asserting predictive validity.
 
 ## Cross-cutting research conclusions
 
