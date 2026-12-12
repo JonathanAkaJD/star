@@ -1,0 +1,13 @@
+month,start,end,life,pure_circuits,natal_exact,decade_exact,annual_exact,monthly_exact,decade_cross,all_cross,ji_exact_star,same_star_multi_layer,exact_count,ji_count
+1,2027-2-6,2027-3-7,田宅,C|D,,,C:Annual:天同:Quan|D:Annual:天机:Ke,D:Monthly:左辅:Ke,C:Decade:武曲:Ke,C:Annual:天机:Ke|C:Decade:武曲:Ke|C:Monthly:武曲:Ji|D:Annual:太阴:Lu,C:Monthly:武曲,"C:武曲 Decade=Ke,Monthly=Ji",3,1
+2,2027-3-8,2027-4-6,官禄,A|B,A:Natal:巨门:Lu|B:Natal:太阳:Quan,A:Decade:廉贞:Lu,,A:Monthly:破军:Lu,A:Decade:破军:Quan|B:Decade:太阳:Ji,A:Annual:巨门:Ji|A:Monthly:巨门:Quan|A:Decade:破军:Quan|B:Decade:太阳:Ji|B:Annual:太阴:Lu|B:Monthly:太阴:Ke,A:Annual:巨门|B:Decade:太阳,"A:巨门 Natal=Lu,Annual=Ji,Monthly=Quan|A:破军 Decade=Quan,Monthly=Lu|B:太阳 Natal=Quan,Decade=Ji|B:太阴 Annual=Lu,Monthly=Ke",4,2
+3,2027-4-7,2027-5-5,仆役,None,,,,,,,,,0,0
+4,2027-5-6,2027-6-4,迁移,None,,,,,,,,,0,0
+5,2027-6-5,2027-7-3,疾厄,B|D,B:Natal:太阳:Quan,,D:Annual:天机:Ke,,B:Decade:太阳:Ji,B:Decade:太阳:Ji|B:Annual:太阴:Lu|D:Monthly:天机:Quan|D:Annual:太阴:Lu,B:Decade:太阳,"B:太阳 Natal=Quan,Decade=Ji|D:天机 Annual=Ke,Monthly=Quan",2,1
+6,2027-7-4,2027-8-1,财帛,A,A:Natal:巨门:Lu,A:Decade:廉贞:Lu,,,A:Decade:破军:Quan,A:Annual:巨门:Ji|A:Monthly:巨门:Ji|A:Decade:破军:Quan,A:Annual:巨门|A:Monthly:巨门,"A:巨门 Natal=Lu,Annual=Ji,Monthly=Ji",2,2
+7,2027-8-2,2027-8-31,子女,A,A:Natal:巨门:Lu,A:Decade:廉贞:Lu,,,A:Decade:破军:Quan,A:Annual:巨门:Ji|A:Decade:破军:Quan,A:Annual:巨门,"A:巨门 Natal=Lu,Annual=Ji",2,1
+8,2027-9-1,2027-9-29,夫妻,None,,,,,,,,,0,0
+9,2027-9-30,2027-10-28,兄弟,C,,,C:Annual:天同:Quan,C:Monthly:武曲:Quan,C:Decade:武曲:Ke,C:Monthly:天同:Ji|C:Annual:天机:Ke|C:Decade:武曲:Ke,C:Monthly:天同,"C:天同 Annual=Quan,Monthly=Ji|C:武曲 Decade=Ke,Monthly=Quan",2,1
+10,2027-10-29,2027-11-27,命宫,C|D,,,C:Annual:天同:Quan|D:Annual:天机:Ke,,C:Decade:武曲:Ke,C:Annual:天机:Ke|C:Decade:武曲:Ke|D:Annual:太阴:Lu,,,2,0
+11,2027-11-28,2027-12-27,父母,B,B:Natal:太阳:Quan,,,B:Monthly:紫微:Quan,B:Decade:太阳:Ji,B:Decade:太阳:Ji|B:Annual:太阴:Lu,B:Decade:太阳,"B:太阳 Natal=Quan,Decade=Ji",2,1
+12,2027-12-28,2028-1-25,福德,None,,,,,,,,,0,0
