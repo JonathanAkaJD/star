@@ -74,6 +74,12 @@ This is the cumulative **about-me journal**. Append dated discoveries here and u
 
 **Evidence:** [Empty-palace audit](ziwei-empty-palace-audit.md), [natal placements](../evidence/phase47-palace-adjudication.json).
 
+## 2026-12-12 | Named Zhongzhou borrowing rule identified
+
+**Finding:** A publicly available transcription of Wang Tingzhi's Zhongzhou teaching explicitly instructs borrowing the **whole opposite-palace star system** for an empty-major-star palace, rather than just its major stars. Compared that rule with a simpler instructional reference method across all four Xu/Hai empty-major-palace cases. No invented percentage weight applied.
+
+**Evidence:** [Lineage borrowing comparison](ziwei-borrowing-lineage-comparison.md).
+
 ## Next personal research questions
 
 1. Catalogue the Kushi guidebook edition and, separately, check whether any other Kushi primary source presents an expanded third-number method.
