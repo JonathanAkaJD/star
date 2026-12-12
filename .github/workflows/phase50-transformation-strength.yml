@@ -1,0 +1,25 @@
+name: Phase L transformation and brightness extraction
+on:
+  push:
+    paths:
+      - 'scripts/phase50-transformations-brightness.mjs'
+      - '.github/workflows/phase50-transformation-strength.yml'
+  workflow_dispatch:
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts iztro@2.6.5
+      - name: Extract raw transformation and brightness fields
+        run: node scripts/phase50-transformations-brightness.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: phase50-transformation-strength
+          path: evidence/phase50-transformations-brightness.json
