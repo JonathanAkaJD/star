@@ -40,3 +40,7 @@ Located and directly inspected original project artifacts for Phases XXII–XXXI
 ## Fourth recovery amendment, 2026-12-12
 
 Transcribed original 16-row four-layer transformation crosswalk, 14 auxiliary-star hour comparisons (10 changed, 4 unchanged), exact-edge circuit activation details and the complete Phase XXIX ten-offset summary. Flagged noncomparable historical denominators (Phase XXXI 62 monthly records vs Phase XXXII 64; Phase XXXI 138 Circuit D traversals vs Phase XXXV 107 eligible triples). See [primary artifact details](early-primary-artifact-details.md).
+
+## Fifth recovery amendment, 2026-12-12
+
+Inspected original nested engine-audit bundle and three result ZIPs, recovering the explicit dependency-installation failure, offline formula source functions, separate JavaScript/Python engine runners and original comparator. Indexed 18 unnumbered foundational datasets by schema, row count and logical dependency, without falsely assigning them to Phases I–XXI. See [precision lineage](precision-pre22-lineage.md).
