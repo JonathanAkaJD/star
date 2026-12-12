@@ -77,3 +77,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Verified calendar and matrix deposits, 2026-12-12
 
 **33 of 52 original ZIP members now deposited and byte-verified by Git blob SHA-1; 19 remain.** Added: `ziwei_phase31_dated_lunar_calendar_2027_2031.csv` (`74bcfb6ffcba9106cf2be2e4bb2c5e0d495d2b9a`), `ziwei_dated_monthly_calendar_2026_2027.csv` (`929b4018ab25c9cbebd4110fb144c10a67df4965`), and `ziwei_2027_four_layer_interaction_matrix.csv` (`d203d1bccee7884735d86a50c15bf18d5cd2afcd`). One attempted deposit of `ziwei_phase30_60_configuration_baseline.csv` produced a different Git hash and was immediately deleted rather than retained as an original. The genuine ZIP member remains in the recovered archive, awaiting byte-faithful transfer. No repository visibility changes or releases.
+
+## Original edge datasets checkpoint, 2026-12-12
+
+**35/52 recovered original files have now been committed with verified matching Git blob SHA-1; 17 remain.** This pass added `ziwei_2027_phase24_full_edge_timeline.csv` (blob `5f09aaf90181d418f2467c4b72f4de42c4b0320e`) and `ziwei_phase31_exact_edge_activations.csv` (blob `d5072ff7bbaa70c68cf465d66d79cc216ceaf1df`). For both, the file-reader's synthetic index column was removed and the original CRLF bytes restored; the resulting GitHub blob hashes match the archived originals.
