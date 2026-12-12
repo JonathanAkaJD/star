@@ -97,3 +97,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Phase XXXI traversal original preserved, 2026-12-12
 
 **41/52 original files preserved and verified; 11 remain.** Uploaded `ziwei_phase31_traversals_from_2027.csv` with exact original Git blob `075f4188930b9983de77cca6c4971920283dffc4` and verified it after GitHub fetch. A separate attempted transfer of `ziwei_2027_san_fang_si_zheng_integrated.csv` did not match the archived blob and was deleted; that file remains pending. The recovered ZIP continues to be the source of truth.
+
+## San Fang Si Zheng exact recovery, 2026-12-12
+
+**42/52 recovered original artifacts now preserved with exact Git blob SHA-1; 10 remain.** Added `ziwei_2027_san_fang_si_zheng_integrated.csv`, verified SHA `49d19b2f5e89cd711b43ce21b964ecf7d64ef028`. The original uses LF line endings, unlike many other archived CSVs using CRLF. Preserving LF produced the exact source hash. Phase XXX configuration baseline still requires exact-byte recovery.
