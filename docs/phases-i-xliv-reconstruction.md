@@ -4,7 +4,7 @@
 
 ## Phase I–XXI: historical research and foundations [U/C]
 
-The original investigation began with Michio Kushi's birthday calculation and Nine Star Ki. It expanded to natal astrology, BaZi/Four Pillars, Vedic astrology and Zi Wei Dou Shu. Recoverable historical working details are in [historical-recovery.md](historical-recovery.md). Specific numbered phase titles, tests, inputs and verdicts for **I–XXI remain unavailable**. Do not manufacture them.
+The original investigation began with Michio Kushi's birthday calculation and Nine Star Ki. A later targeted search recovered secondary historical groupings (III–VII natal/decade/annual; VIII–XXI temporal and four-layer network analysis; Phase XXI reportedly no exact four-layer recurrence), but no verbatim original phase headings. See [original-message provenance search](phase-i-xxi-message-provenance.md). It expanded to natal astrology, BaZi/Four Pillars, Vedic astrology and Zi Wei Dou Shu. Recoverable historical working details are in [historical-recovery.md](historical-recovery.md). Specific numbered phase titles, tests, inputs and verdicts for **I–XXI remain unavailable**. Do not manufacture them.
 
 The **un-numbered early Zi Wei artifacts** recovered in the current project establish a substantial foundation before Phase XXII:
 
