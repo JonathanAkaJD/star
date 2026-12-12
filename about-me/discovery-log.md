@@ -113,3 +113,7 @@ Expanded all four Xu/Hai empty-major-star readings using Phase XLIX verified aux
 ## 2026-12-12 | Relationships and collaboration, grounded in known stories
 
 **Finding:** The most individualized comparison of Fire 9 with lived history is not a generic claim of charisma: it is **making a shared direction visible while preserving complementary expertise**. Founding-team roles, Kevin's constructive challenge, the alignment-before-blame doctrine, and collective performance offer distinct examples. The primary Xu Zi Wei Friends palace (文曲化科、天钺, opposite 天同·天梁 and modifiers) supplies a traditional lens of intellectual support alongside discernment/friction. Alternative Hai palace readings remain distinct. **No partner compatibility claim is made.** [Full personal exploration](relationships-collaboration-fire9.md).
+
+## 2026-12-12 | Public visibility and private closeness
+
+**Finding:** Prior accounts of expressive leadership and group performances contrast with personal recollections of Grandma Fitty White, nuanced reflections on a former fiancée, and the desire for personal continuity. Fire 9's expression vocabulary, Cancer's emotional-memory vocabulary, and the Zi Wei Xu Spouse/Friends/Inner Life distinctions provide **different questions**, not a single confirmed trait. **Key distinction:** being seen, admired, accompanied and understood are not interchangeable. Avoid inferred attachment diagnoses or relationship predictions. [Full chapter](public-private-trust-and-closeness.md).
