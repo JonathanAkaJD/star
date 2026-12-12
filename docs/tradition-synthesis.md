@@ -8,7 +8,7 @@ Birth date **July 16, 1991** is safely after the annual solar-year transition ne
 
 **Principal/year star: 9 Fire.** Common calculation: 1+9+9+1=20 → 2; 11−2=9.
 
-**Month/character star: provisionally 9 Fire**, based on a previously consulted table attributed to Michio Kushi placing July 7–August 6, 1991 in the 9 Purple Fire month. The table's bibliographic edition, exact page and independently checkable citation **remain to be archived and verified**. Do not label the month-star attribution independently source-verified until that work is done.
+**Month/character star: 9 Purple Fire**, confirmed by Michio Kushi's *Nine Star Ki*, Figure 10 (printed p. 32), showing July 7–August 6, 1991 as 9 Purple Fire: https://www.baytallaah.com/bookspdf/39.pdf#page=32 . The specific edition's bibliographic metadata should still be catalogued.
 
 **Third/energetic number:** not established. Different schools may define it differently; identify the exact Kushi method before calculating it.
 
