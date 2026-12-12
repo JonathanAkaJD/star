@@ -1,0 +1,4 @@
+circuit,months,first_month,second_month,third_month,span_month_steps,intervening_months,first_gap,second_gap,edge_sequence,star_sequence,transform_sequence,first_date,last_date,all_life_centered
+D,6→9→11,6,9,11,5,3,2,1,Life→Property | Property→Health | Health→Life,天机→太阴→左辅,科→科→科,2027-07-04,2027-12-27,False
+D,1→6→9,1,6,9,8,6,4,2,Health→Life | Life→Property | Property→Health,左辅→天机→太阴,科→科→科,2027-02-06,2027-10-28,False
+D,1→6→12,1,6,12,11,9,4,5,Health→Life | Life→Property | Property→Health,左辅→天机→太阴,科→科→科,2027-02-06,2028-01-25,False
