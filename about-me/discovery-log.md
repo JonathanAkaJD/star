@@ -62,6 +62,12 @@ This is the cumulative **about-me journal**. Append dated discoveries here and u
 
 **Evidence:** [Full 24-row network matrix](ziwei-all-palace-networks.md), [palace adjudication](../evidence/phase47-palace-adjudication.json).
 
+## 2026-12-12 | Classical-source corroboration
+
+**Finding:** *紫微斗數全書* 卷二's 辛-year mnemonic explicitly supports 巨門祿、太陽權、文曲科、文昌忌, corroborated by an independent teaching table. A named modern instructional source confirms the center + trines + opposition rule for 三方四正. Classical assignment and modern symbolism are kept distinct.
+
+**Evidence:** [Classical-source audit](ziwei-classical-source-audit.md).
+
 ## Next personal research questions
 
 1. Catalogue the Kushi guidebook edition and, separately, check whether any other Kushi primary source presents an expanded third-number method.
