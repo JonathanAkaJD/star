@@ -13,6 +13,7 @@ Star is the **private, version-controlled research record** for a personal inves
 - [Phase-by-phase reconstruction I–XLIV](docs/phases-i-xliv-reconstruction.md)
 - [Recovered original transformation and baseline tables](docs/early-primary-artifact-details.md)
 - [Precision reconstruction of pre-XXII computational lineage](docs/precision-pre22-lineage.md)
+- [Phase I–XXI original-message provenance search](docs/phase-i-xxi-message-provenance.md)
 - [Evidence index, verification and maintenance](docs/evidence-index.md)
 
 ## Evidence policy
