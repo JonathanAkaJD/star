@@ -80,6 +80,10 @@ Kushi's 9 Fire year and 9 Fire month describe **visibility, expression and illum
 
 The [1991 辛 four-transformations reading](ziwei-birth-transformations.md) maps 巨门化禄, 太阳化权, 文曲化科 and 文昌化忌 into both charts. The **文昌化忌 Property Palace** placement persists under both birth-hour conventions.
 
+## Life Palace network: 三方四正
+
+The [four-palace Life/Career/Wealth/External World comparison](ziwei-life-trines-opposition.md) derives the Xu and Hai trines and opposite palace from the natal evidence, with separate symbolic interpretations.
+
 ## Next research steps
 
 1. Add primary school-specific references for each star/palace interpretation, including how opposing palaces and four transformations modify the reading.
