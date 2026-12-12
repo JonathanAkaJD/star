@@ -28,3 +28,7 @@ Do not silently rewrite earlier findings. Add dated corrections with old/new cla
 ## Recovery amendment, 2026-12-12
 
 A subsequent historical-context search recovered previously omitted working findings: BaZi 辛未·乙未·丁亥·庚戌; Western Cancer Sun, Libra Moon, Aquarius Ascendant and Jupiter near Descendant; Vedic Virgo/Hasta Moon and Jupiter/Jupiter to approximately August 2027. These were added to the synthesis with explicit unverified status. The complete early conversation transcript, pre-XXXII experiment details and full source provenance are not yet recovered. The archive therefore must not be called exhaustive.
+
+## Second historical recovery amendment, 2026-12-12
+
+Recovered more detailed Western and Vedic chart results, the earlier Zi Wei You/Si/Fire Six descriptors, a four-layer natal/decade/2026/2027 transformation crosswalk, auxiliary-star hour comparisons, and an initially indeterminate Phase XXXII verification attempt caused by npm/DNS failure. The latter was subsequently superseded by successful GitHub engine verification. Full Phase I–XXXI records remain unavailable. See [historical recovery](historical-recovery.md).
