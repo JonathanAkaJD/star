@@ -73,3 +73,7 @@ The six final Git blob hashes were independently calculated from ZIP entry bytes
 ## Next original-file deposit, 2026-12-12
 
 **30/52 original artifacts are now committed and verified by comparison of GitHub blob SHA-1 with the original ZIP entry's Git blob SHA-1; 22 remain pending.** This pass added `ziwei_2028_phase28_exact_edge_calendar.csv`, `ziwei_2027_phase23_exact_edge_four_layer.csv`, and `ziwei_auxiliary_comparison.json`. The JSON trailing newline was removed to match the original bytes. These are verified raw-source deposits, not reconstructed results.
+
+## Verified calendar and matrix deposits, 2026-12-12
+
+**33 of 52 original ZIP members now deposited and byte-verified by Git blob SHA-1; 19 remain.** Added: `ziwei_phase31_dated_lunar_calendar_2027_2031.csv` (`74bcfb6ffcba9106cf2be2e4bb2c5e0d495d2b9a`), `ziwei_dated_monthly_calendar_2026_2027.csv` (`929b4018ab25c9cbebd4110fb144c10a67df4965`), and `ziwei_2027_four_layer_interaction_matrix.csv` (`d203d1bccee7884735d86a50c15bf18d5cd2afcd`). One attempted deposit of `ziwei_phase30_60_configuration_baseline.csv` produced a different Git hash and was immediately deleted rather than retained as an original. The genuine ZIP member remains in the recovered archive, awaiting byte-faithful transfer. No repository visibility changes or releases.
