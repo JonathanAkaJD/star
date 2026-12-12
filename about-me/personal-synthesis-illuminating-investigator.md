@@ -62,3 +62,25 @@ After that, deepen a tradition by asking a genuinely new personal question, such
 ## Evidence boundaries
 
 Source-confirmed Kushi 9/9 and year/season/month distinction: [Kushi source investigation](kushi-third-number-investigation.md). Other calculated/working profiles: [profiles](profiles.md). Zi Wei personal readings: [natal](ziwei-natal-reading.md), [Zhongzhou whole-system](ziwei-zhongzhou-whole-system-reading.md). Working BaZi, Western Moon/Ascendant and Vedic placements have not been promoted into this synthesis as confirmed personal details. This file is a **traditional symbolic synthesis**, not a diagnosis or prediction.
+
+## Lived-experience comparison from established conversations (2026-12-12)
+
+This section draws on the subject's **previously described projects and decisions**, not on new interview questions. It is an interpretation of self-reported behavior, not independent verification of project outcomes.
+
+### A repeated pattern: discover → connect → construct
+
+**Observed in discussions:** In developing KonnectServ's KSMART portfolio, the subject repeatedly sought separate foundational capabilities that become more powerful through interoperability, then translated the connections into a unified ecosystem, commercial suites, and engineering plans. In discussing **STRATA**, the emphasis was on relational attribution and traceability, not simply accumulating data. In **KESTREL**, the idea of an agent-native language and runtime expanded into tools, interfaces, and a broader platform. These conversations show an approach in which inquiry becomes architecture, rather than remaining abstract curiosity.
+
+**What that means for the symbolic comparison:** Life Path 7's conventional *investigation* vocabulary is a useful analogy for the search for underlying relationships; Nine Star Ki Fire 9's *illumination/expression* vocabulary is a useful analogy for making an idea legible and communicable; the Xu Zi Wei Life/Career/Wealth/External network supplies a separate traditional lens on decisive construction and organizing resources. These are interpretive parallels, not independent confirmation of astrology or numerology.
+
+### A crucial correction: not every discovery needs a product
+
+The original Kushi question itself is counterevidence to a reductive “everything becomes a business” portrait. The subject wanted to understand a strange, expansive tradition and how it related to his life, with discoveries catalogued in GitHub. The technical validation program became a distraction precisely because it replaced open exploration with an endless proof task. **Curiosity and possibility are primary; building is one possible expression, not an obligatory outcome.**
+
+### A stronger, more individualized synthesis
+
+**Not simply “an investigator who builds.”** The recurring pattern is *seeking the shape of an idea*, following its connections across domains, and deciding what the expanded understanding enables. The subject favors systems that preserve modular distinctions while allowing them to interoperate, and favors exploration that continues producing insight over repetitive demonstrations of certainty.
+
+**Potential tension to examine without imposing a personality label:** Fire 9's outward visibility versus 7's inward inquiry, and Zi Wei's decisive Xu reading versus its more protective Hai alternative. The available conversation history supports the **process** of curiosity → connections → possible construction; it does not settle every natal symbolism or prove either birth-hour chart.
+
+**Research practice from here:** First compare traditional descriptions against already-known decisions, projects and stories; ask the subject only for genuinely missing material. Record both resonances and mismatches. Do not turn every interesting parallel into a claimed personality fact.
