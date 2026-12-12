@@ -38,6 +38,8 @@ Star began with a question about Michio Kushi's birthday mathematics. The goal i
 
 - [BaZi Ten Gods personal reading](bazi-ten-gods-personal-reading.md): Resource, Wealth, Output, Authority and Peer relationships for the working Ding Fire chart, including hidden stems.
 
+- [Two Spouse Palaces: BaZi and Zi Wei](bazi-ziwei-two-spouse-palaces.md): structure/support in 丁亥, reciprocity in Xu 天相, and communication in alternate Hai 巨门化禄.
+
 ## Rules for future additions
 
 - Keep **calculation**, **traditional reading**, **personal reflection**, and **empirical claim** visibly separate.
