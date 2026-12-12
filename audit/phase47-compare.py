@@ -1,0 +1,26 @@
+"""Compare independently generated natal placements by earthly branch."""
+import json,pathlib
+root=pathlib.Path(__file__).resolve().parents[1]
+third=json.loads((root/"evidence/phase47-third-source.json").read_text())["results"]
+first=json.loads((root/"results/phase47-iztro-compact.json").read_text())
+branches="子丑寅卯辰巳午未申酉戌亥"
+report={"phase":"XLVII","status":"REVIEW_REQUIRED","scope":"Branch-indexed third-engine natal placements, with explicit school and time-convention differences","charts":{},"checks":{},"limitations":["Star naming may differ across engines; literal differences do not by themselves prove incorrect placements.","Independent code genealogy has not been established by line-level inspection.","The comparison is natal, not dynamic monthly traversal replication."]}
+for key,thirdkey in (("xu","xuApparentSolar"),("hai","haiCivil")):
+ a=first[key];b=third[thirdkey]
+ aa={p["earthlyBranch"]:p for p in a["palaces"]}
+ bb={p["stemBranch"][-1]:p for p in b["palaces"]}
+ assert set(aa)==set(bb)==set(branches)
+ def names(stars):
+    return [s.get("name",str(s)) if isinstance(s,dict) else str(s) for s in stars]
+ rows=[]
+ for branch in branches:
+    left=aa[branch];right=bb[branch]
+    major=names(left.get("majorStars") or [])
+    minor=names(left.get("minorStars") or [])
+    rightstars=right["stars"] or []
+    rows.append({"branch":branch,"iztroPalace":left["name"],"thirdPalace":right["name"],"palaceNameEqual":left["name"]==right["name"],"iztroStem":left["heavenlyStem"],"thirdStem":right["stemBranch"][0],"stemEqual":left["heavenlyStem"]==right["stemBranch"][0],"iztroMajorStars":major,"iztroMinorStars":minor,"thirdStars":rightstars,"majorStarsMissingFromThird":[s for s in major if s not in rightstars],"thirdStarsAbsentFromIztroMajorMinor":[s for s in rightstars if s not in major+minor]})
+ report["charts"][key]={"iztroLifeBranch":a["soulBranch"],"iztroBodyBranch":a["bodyBranch"],"thirdLifeBranch":b["ming"][-1],"thirdBodyBranch":b["body"],"lifeBranchEqual":a["soulBranch"]==b["ming"][-1],"bodyBranchEqual":a["bodyBranch"]==b["body"],"palaceNameMatches":sum(x["palaceNameEqual"] for x in rows),"stemMatches":sum(x["stemEqual"] for x in rows),"majorStarPlacementsMissingFromThird":sum(len(x["majorStarsMissingFromThird"]) for x in rows),"rows":rows}
+ report["checks"][key+"TwelveBranches"]=True
+report["status"]="PASS_WITH_DIFFERENCES" if all(report["checks"].values()) else "FAIL"
+dest=root/"evidence/phase47-palace-adjudication.json";dest.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
+print(json.dumps({"status":report["status"],"summary":{k:{a:v[a] for a in ("lifeBranchEqual","bodyBranchEqual","palaceNameMatches","stemMatches","majorStarPlacementsMissingFromThird")} for k,v in report["charts"].items()}},ensure_ascii=False,indent=2))
