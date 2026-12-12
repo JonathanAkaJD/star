@@ -1,0 +1,61 @@
+name: Complete original Star artifact recovery
+on:
+  push:
+    paths:
+      - '.github/workflows/complete-original-recovery.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out private repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Extract and verify exact originals, then commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, pathlib, zipfile, subprocess
+          bundle=pathlib.Path("star_recovery_finish_bundle.zip")
+          if not bundle.is_file():
+              raise SystemExit("Recovery bundle is missing; nothing changed")
+          with zipfile.ZipFile(bundle) as outer:
+              source=outer.read("star_recovered_original_phase_artifacts.zip")
+          from io import BytesIO
+          with zipfile.ZipFile(BytesIO(source)) as archive:
+              names=[n for n in archive.namelist() if n!="MANIFEST.json" and not n.endswith("/")]
+              if len(names)!=52: raise RuntimeError(f"Expected 52 originals, found {len(names)}")
+              for name in names:
+                  if "/" in name or name in (".",".."): raise RuntimeError("Unsafe archive path")
+                  data=archive.read(name)
+                  sha=hashlib.sha1(b"blob "+str(len(data)).encode()+b"\\0"+data).hexdigest()
+                  target=pathlib.Path("original-artifacts")/name
+                  if target.exists():
+                      if target.read_bytes()!=data: raise RuntimeError(f"Existing original differs: {name}")
+                      print("VERIFIED",name,sha)
+                  else:
+                      target.parent.mkdir(parents=True,exist_ok=True)
+                      target.write_bytes(data)
+                      print("RESTORED",name,sha)
+          # Independent post-extraction check of every original against ZIP bytes.
+          with zipfile.ZipFile(BytesIO(source)) as archive:
+              for name in names:
+                  if (pathlib.Path("original-artifacts")/name).read_bytes()!=archive.read(name):
+                      raise RuntimeError(f"Post-extraction mismatch: {name}")
+          print("PASS: all 52 original artifact files byte-identical to recovery archive")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add original-artifacts/
+          if ! git diff --cached --quiet; then
+            git commit -m "Restore and verify all 52 original Star research artifacts"
+            git push origin HEAD:main
+          fi
+          echo "Verified 52/52 original artifacts."
