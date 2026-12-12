@@ -42,6 +42,8 @@ Star began with a question about Michio Kushi's birthday mathematics. The goal i
 
 - [Independence and interdependence](independence-interdependence-connection.md): self-direction, reciprocity, and connection without erasing individuality.
 
+- [Change without erasure: reversible ambition](change-continuity-reversible-ambition.md): decisive transformation, careful adjustments, traceability and continuity.
+
 ## Rules for future additions
 
 - Keep **calculation**, **traditional reading**, **personal reflection**, and **empirical claim** visibly separate.
